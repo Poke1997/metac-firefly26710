@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-11-30T18:09:58.451551Z",
+  "user_id": 312872,
+  "questions": [
+    {
+      "post_id": 45515,
+      "question_id": 45706,
+      "title": "What will be the highest intraday value of the VIX between October 1 and December 24, 2026?",
+      "url": "https://www.metaculus.com/questions/45515/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "above_upper_bound",
+      "actual_resolve_time": "2026-11-20T09:30:00Z",
+      "spot_scoring_time": "2026-09-30T17:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 40.0
+      },
+      "forecast_time": "2026-11-22T15:26:23.731884Z",
+      "scores": {
+        "peer_score": 2.694923534558592,
+        "baseline_score": 3.6436390031734915,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.025151328199000608,
+        "weighted_coverage": 0.03202717111125201,
+        "relative_legacy_score": 0.0017481027886780103
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351342,
+          "run_time": "2026-11-22T15:26:28.240645Z",
+          "question_text": "What will be the highest intraday value of the VIX between October 1 and December 24, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 40.01\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.15\n- 60.00% chance of value below 42.8\n- 80.00% chance of value below 49.5\n- 90.00% chance of value below 57.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 40.01\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.15\n- 60.00% chance of value below 42.5\n- 80.00% chance of value below 48.5\n- 90.00% chance of value below 55.5"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 39.95\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.06\n- 60.00% chance of value below 42.6\n- 80.00% chance of value below 49.5\n- 90.00% chance of value below 57.0"
+            }
+          ],
+          "cost": 1.8794,
+          "minutes": 12.12,
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "project_id": null,
+  "project_slug": null,
+  "project_name": "questions resolved in the last 30 days",
+  "leaderboard": null
+}
