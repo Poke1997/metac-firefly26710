@@ -1,6 +1,6 @@
 # Slot scores
 
-Scored 2026-12-02T16:58:46+00:00. Questions logged: 139; resolved and scored: 3; annulled: 0; not resolved yet: 136.
+Scored 2026-12-03T21:08:33+00:00. Questions logged: 140; resolved and scored: 4; annulled: 0; not resolved yet: 136.
 Challenger variant(s) in the data: base_rate_first.
 Rule: adopt only with at least 100 scored questions and a gain above 2 standard errors.
 
@@ -8,30 +8,34 @@ Score: 0 = no better than an uninformed forecast; higher is better (see score_sl
 
 | Slot | Questions | Mean score |
 |---|---|---|
-| challenger | 3 | 23.95 |
-| control_1 | 3 | 27.16 |
-| control_2 | 3 | 26.94 |
-| lineup_1_forecaster_2_economy | 2 | 55.64 |
-| lineup_submitted | 3 | 26.64 |
-| shadow_economy_1 | 2 | 55.64 |
-| shadow_economy_2 | 2 | 55.64 |
-| shadow_forecaster_medium_1 | 2 | 56.44 |
-| shadow_helper_1 | 2 | 57.24 |
+| challenger | 4 | 25.72 |
+| control_1 | 4 | 14.08 |
+| control_2 | 4 | 27.97 |
+| lineup_1_forecaster_2_economy | 3 | 48.96 |
+| lineup_submitted | 4 | 27.74 |
+| shadow_economy_1 | 3 | 53.27 |
+| shadow_economy_2 | 3 | 48.96 |
+| shadow_forecaster_medium_1 | 3 | 55.83 |
+| shadow_helper_1 | 3 | 58.29 |
 
 ## Comparisons: tournament and MiniBench only
 
 | Comparison | Questions | Mean difference | Standard error | Reading |
 |---|---|---|---|---|
-| challenger vs controls | 1 | 0.0 | - | too early (1 question) |
-| control_1 vs control_2 (noise check) | 1 | 0.0 | - | too early (1 question) |
+| challenger vs controls | 2 | 14.05 | 14.05 | provisional, 2 of 100 questions: no detectable difference |
+| control_1 vs control_2 (noise check) | 2 | -28.09 | 28.09 | provisional, 2 of 100 questions: no detectable difference |
+| economy model vs controls | 1 | 39.14 | - | too early (1 question) |
+| helper model vs controls | 1 | 57.47 | - | too early (1 question) |
+| forecaster at medium effort vs controls | 1 | 51.66 | - | too early (1 question) |
+| 1 forecaster + 2 economy vs submitted line-up | 1 | 4.58 | - | too early (1 question) |
 
 ## Comparisons: all logged questions
 
 | Comparison | Questions | Mean difference | Standard error | Reading |
 |---|---|---|---|---|
-| challenger vs controls | 3 | -3.1 | 2.87 | provisional, 3 of 100 questions: no detectable difference |
-| control_1 vs control_2 (noise check) | 3 | 0.22 | 0.72 | provisional, 3 of 100 questions: no detectable difference |
-| economy model vs controls | 2 | 59.76 | 65.32 | provisional, 2 of 100 questions: no detectable difference |
-| helper model vs controls | 2 | 61.36 | 63.72 | provisional, 2 of 100 questions: no detectable difference |
-| forecaster at medium effort vs controls | 2 | 60.56 | 64.51 | provisional, 2 of 100 questions: no detectable difference |
-| 1 forecaster + 2 economy vs submitted line-up | 2 | 60.37 | 65.16 | provisional, 2 of 100 questions: no detectable difference |
+| challenger vs controls | 4 | 4.7 | 8.06 | provisional, 4 of 100 questions: no detectable difference |
+| control_1 vs control_2 (noise check) | 4 | -13.89 | 14.11 | provisional, 4 of 100 questions: no detectable difference |
+| economy model vs controls | 3 | 52.88 | 38.33 | provisional, 3 of 100 questions: no detectable difference |
+| helper model vs controls | 3 | 60.06 | 36.81 | provisional, 3 of 100 questions: no detectable difference |
+| forecaster at medium effort vs controls | 3 | 57.59 | 37.36 | provisional, 3 of 100 questions: no detectable difference |
+| 1 forecaster + 2 economy vs submitted line-up | 3 | 41.78 | 41.97 | provisional, 3 of 100 questions: no detectable difference |
