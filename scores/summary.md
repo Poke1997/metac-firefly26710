@@ -1,6 +1,6 @@
 # Slot scores
 
-Scored 2026-12-03T21:08:33+00:00. Questions logged: 140; resolved and scored: 4; annulled: 0; not resolved yet: 136.
+Scored 2026-12-04T10:49:12+00:00. Questions logged: 145; resolved and scored: 4; annulled: 0; not resolved yet: 141.
 Challenger variant(s) in the data: base_rate_first.
 Rule: adopt only with at least 100 scored questions and a gain above 2 standard errors.
 
