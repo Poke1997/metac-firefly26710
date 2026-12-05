@@ -12,7 +12,7 @@ A hobbyist forecasting bot for the Metaculus FutureEval bot tournaments, forked 
 
 ## Experiments
 
-The three submitted forecasts are control, control, challenger (`experiment.py`). The controls use the unchanged template prompt; the challenger uses the prompt variant under test (`CHALLENGER_VARIANT`). The median of the three always lies within the two controls' range, so a test cannot push the submitted forecast outside what the controls said. Shadow forecasts from cheaper models can be switched on (`SHADOW_FORECASTS`, `SHADOWS_UNTIL`); they are logged and never submitted.
+The three submitted forecasts are control, control, challenger (`experiment.py`). The controls use the unchanged template prompt; the challenger uses the prompt variant under test (`CHALLENGER_VARIANT`). The median of the three always lies within the two controls' range, so a test cannot push the submitted forecast outside what the controls said. Shadow forecasts are logged and scored but never submitted (`SHADOW_FORECASTS`, `SHADOW_EXPERIMENTS`, `SHADOWS_UNTIL`). Until 2027-02-27 each question also gets two forecasts from the cheaper model, and two shadow experiments that run in parallel with the challenger: `resolution_source` (an extra research call that reads the source the question resolves from) and `market_anchor` (numeric questions only: an extra research call for market-implied figures and historical variability). Shadows come last in the budget: they run only while the remaining credit exceeds what the main tournament and MiniBench are expected to need.
 
 ## Records and track record
 

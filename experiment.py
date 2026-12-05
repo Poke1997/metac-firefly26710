@@ -11,7 +11,11 @@ challenger cannot move the submitted forecast outside the controls' range. The
 gap between the two controls also shows how much two runs of the same prompt
 differ by chance.
 
-Shadow slots are never submitted.
+Shadow slots are never submitted. Two kinds exist: the template prompt on a
+cheaper model (to price a cheaper line-up), and shadow experiments, which test
+a further variant on the forecaster model while the challenger slot is busy
+with another one. A shadow experiment may add its own research section, made
+by one extra research call, to the research its slot sees.
 """
 
 from __future__ import annotations
@@ -35,15 +39,46 @@ Then write an INSIDE VIEW section using the steps below. For each piece of curre
 """
 
 
+RESOLUTION_SOURCE_PREFACE = """The research ends with a RESOLUTION SOURCE CHECK, made by reading the source this question resolves from. Before anything else, restate the latest value or statement it reports and its date, and say how far that is from each outcome or threshold in the question. Treat it as the most reliable evidence about the current state, and let later steps move you from it only for reasons you name.
+
+"""
+
+MARKET_ANCHOR_PREFACE = """The research ends with a QUANTITATIVE ANCHORS section. Build your distribution from it before you use the steps below:
+- Centre: the market-implied or consensus figure for the resolution date if one is given, otherwise the latest value adjusted for its recent trend.
+- Width: the historical variability over a period as long as the time left. Widen it only for risks you name.
+- State the centre and the 10th to 90th percentile range you derive, then check them against the rest of the research.
+
+"""
+
+
+@dataclass(frozen=True)
+class ShadowExperiment:
+    variant: str
+    preface: str
+    research_heading: str  # heading of the extra research section this variant adds
+    question_types: tuple[str, ...] | None  # class names it applies to; None = every type
+
+
+SHADOW_EXPERIMENTS = {
+    "resolution_source": ShadowExperiment(
+        "resolution_source", RESOLUTION_SOURCE_PREFACE, "RESOLUTION SOURCE CHECK", None
+    ),
+    "market_anchor": ShadowExperiment(
+        "market_anchor", MARKET_ANCHOR_PREFACE, "QUANTITATIVE ANCHORS", ("NumericQuestion", "DiscreteQuestion")
+    ),
+}
+
+
 @dataclass(frozen=True)
 class Slot:
     name: str
     submitted: bool
     llm_key: str  # key into the bot's slot LLMs: forecaster, economy, helper, forecaster_medium
-    variant: str  # template or base_rate_first
+    variant: str  # template, base_rate_first, or a shadow experiment's name
+    extra_research: str | None = None  # shadow experiment whose research section this slot also sees
 
 
-def build_slots(tier: budget.Tier) -> list[Slot]:
+def build_slots(tier: budget.Tier, shadows_affordable: bool = True) -> list[Slot]:
     if tier.predictions_per_report <= 1:
         return [Slot("control_1", True, "forecaster", "template")]
 
@@ -52,11 +87,25 @@ def build_slots(tier: budget.Tier) -> list[Slot]:
         Slot("control_2", True, "forecaster", "template"),
         Slot("challenger", True, "forecaster", bot_config.CHALLENGER_VARIANT),
     ]
-    if tier.name == "full" and bot_config.shadows_active():
+    if tier.name == "full" and shadows_affordable and bot_config.shadows_active():
         for kind, count in bot_config.shadow_counts().items():
             for number in range(1, count + 1):
                 slots.append(Slot(f"shadow_{kind}_{number}", False, kind, "template"))
+        for name in bot_config.shadow_experiments():
+            if name in SHADOW_EXPERIMENTS:
+                slots.append(Slot(f"shadow_x_{name}", False, "forecaster", name, extra_research=name))
     return slots
+
+
+def slots_for_question(slots: list[Slot], question_type: str) -> list[Slot]:
+    """Drop shadow experiments that do not apply to this type of question."""
+    kept = []
+    for slot in slots:
+        spec = SHADOW_EXPERIMENTS.get(slot.extra_research or "")
+        if spec and spec.question_types is not None and question_type not in spec.question_types:
+            continue
+        kept.append(slot)
+    return kept
 
 
 def split_prompt(prompt: str) -> tuple[str, str]:
@@ -70,4 +119,6 @@ def split_prompt(prompt: str) -> tuple[str, str]:
 def apply_variant(instructions: str, variant: str) -> str:
     if variant == "base_rate_first":
         return BASE_RATE_FIRST_PREFACE + instructions
+    if variant in SHADOW_EXPERIMENTS:
+        return SHADOW_EXPERIMENTS[variant].preface + instructions
     return instructions
