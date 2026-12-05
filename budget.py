@@ -11,10 +11,20 @@ and saves that folder through the Actions cache, because each run starts on a
 fresh machine. The ledger only counts what this bot spends; other use of the
 same API organization is not visible to it.
 
+The tier follows the pace of spending, not a fixed share of the budget: the bot
+stays on the full tier for as long as the credit that is left covers the main
+tournament at full cost until the credit renews. If it does not, it steps down
+to the first cheaper tier that does. MiniBench comes second: its questions are
+forecast only with credit the main tournament is not expected to need.
+
 Settings (environment variables, all optional):
-    BUDGET_USD          credit per cycle in USD (default 200)
-    BUDGET_CYCLE_DAY    day of month the credit renews, in UTC (default 27)
-    BUDGET_PER_RUN_USD  hard cap for one run in USD (default 25)
+    BUDGET_USD               credit per cycle in USD (default 190: $200 of credit less a margin)
+    BUDGET_CYCLE_DAY         day of month the credit renews, in UTC (default 27)
+    BUDGET_PER_RUN_USD       hard cap for one run in USD (default 25)
+    MAIN_QUESTIONS_PER_DAY   questions the main tournament is expected to open per day (default 4.5)
+    COST_FULL_USD            expected cost of one question on the full tier (default 1.15)
+    COST_ECONOMY_USD         same, economy tier (default 0.80)
+    COST_MINIMAL_USD         same, minimal tier (default 0.50)
 """
 
 from __future__ import annotations
@@ -23,7 +33,7 @@ import json
 import logging
 import os
 from dataclasses import dataclass
-from datetime import date, datetime, timezone
+from datetime import date, datetime, time, timezone
 from pathlib import Path
 
 import bot_config
@@ -31,12 +41,6 @@ import bot_config
 logger = logging.getLogger(__name__)
 
 LEDGER_PATH = Path(".budget") / "ledger.json"
-
-# Share of the cycle budget already spent at which each tier starts.
-ECONOMY_FROM = 0.70
-MINIMAL_FROM = 0.90
-STOP_FROM = 1.00
-
 
 @dataclass(frozen=True)
 class Tier:
@@ -63,7 +67,7 @@ def _env_float(name: str, default: float) -> float:
 
 
 def budget_usd() -> float:
-    return _env_float("BUDGET_USD", 200.0)
+    return _env_float("BUDGET_USD", 190.0)
 
 
 def per_run_cap_usd() -> float:
@@ -117,15 +121,44 @@ def record_spend(amount_usd: float, today: date | None = None) -> float:
     return total
 
 
-def pick_tier(spent_usd: float) -> Tier:
-    share = spent_usd / budget_usd() if budget_usd() > 0 else 1.0
-    if share >= STOP_FROM:
+def next_cycle_start(today: date | None = None) -> date:
+    start = cycle_start(today)
+    year, month = (start.year, start.month + 1) if start.month < 12 else (start.year + 1, 1)
+    return date(year, month, start.day)
+
+
+def days_left_in_cycle(now: datetime | None = None) -> float:
+    now = now or datetime.now(timezone.utc)
+    renewal = datetime.combine(next_cycle_start(now.date()), time(0), tzinfo=timezone.utc)
+    return max(0.0, (renewal - now).total_seconds() / 86400)
+
+
+def cost_per_question_usd(tier_name: str) -> float:
+    defaults = {"full": 1.15, "economy": 0.80, "minimal": 0.50}
+    return _env_float(f"COST_{tier_name.upper()}_USD", defaults[tier_name])
+
+
+def main_reserve_usd(tier_name: str, now: datetime | None = None) -> float:
+    """Credit the main tournament is expected to need on this tier until the credit renews."""
+    per_day = _env_float("MAIN_QUESTIONS_PER_DAY", 4.5)
+    return days_left_in_cycle(now) * per_day * cost_per_question_usd(tier_name)
+
+
+def pick_tier(spent_usd: float, now: datetime | None = None) -> Tier:
+    """The best tier the remaining credit can keep up for the main tournament until renewal."""
+    remaining = budget_usd() - spent_usd
+    if remaining <= 0:
         return TIERS["stop"]
-    if share >= MINIMAL_FROM:
-        return TIERS["minimal"]
-    if share >= ECONOMY_FROM:
-        return TIERS["economy"]
-    return TIERS["full"]
+    for name in ("full", "economy"):
+        if remaining >= main_reserve_usd(name, now):
+            return TIERS[name]
+    return TIERS["minimal"]
+
+
+def minibench_question_allowance(spent_usd: float, now: datetime | None = None) -> int:
+    """How many MiniBench questions can be forecast with credit the main tournament will not need."""
+    spare = budget_usd() - spent_usd - main_reserve_usd("full", now)
+    return max(0, int(spare // cost_per_question_usd("full")))
 
 
 def run_cap_usd(spent_usd: float) -> float:
