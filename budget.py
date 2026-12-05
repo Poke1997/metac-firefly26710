@@ -20,12 +20,24 @@ forecast only with credit the main tournament is not expected to need.
 Settings (environment variables, all optional):
     BUDGET_USD               credit per cycle in USD (default 190: $200 of credit less a margin)
     BUDGET_CYCLE_DAY         day of month the credit renews, in UTC (default 27)
-    BUDGET_PER_RUN_USD       hard cap for one run in USD (default 25)
+    BUDGET_PER_RUN_USD       hard cap for one run, in the tracker's dollars (default 40, about 22 billed)
     MAIN_QUESTIONS_PER_DAY   questions the main tournament is expected to open per day (default 4.5)
     COST_FULL_USD            expected cost of one question on the full tier (default 0.65)
     COST_ECONOMY_USD         same, economy tier (default 0.45)
     COST_MINIMAL_USD         same, minimal tier (default 0.30)
     COST_ESTIMATE_FACTOR     billed cost divided by the cost the run-time tracker reports (default 0.55)
+    MINIBENCH_USD_PER_DAY    credit MiniBench is expected to need per day, averaged (default 2.4)
+    PREPAID_EXTRA_USD        added to the budget until PREPAID_UNTIL, to use up a prepaid balance (default 60)
+    PREPAID_UNTIL            UTC date from which the extra no longer applies (default 2027-02-27)
+
+Shadow forecasts come third, after the main tournament and MiniBench: they run
+only while the remaining credit exceeds what those two are expected to need.
+
+The prepaid extra: the owner's prepaid API balance (82 USD) expires on
+2027-03-01 and is drawn only after a cycle's 200 USD free credit is used up.
+A budget of 190 + 60 = 250 ledger dollars is about 227 billed dollars at the
+measured factor, so each cycle that uses its whole budget takes about 27 USD
+from the prepaid balance. Auto-reload is off, so no new money can be charged.
 
 The run-time cost tracker over-reports. Measured against the Claude Console on
 2026-12-05, the billed cost was 0.50 of what the tracker reported, over both
@@ -83,12 +95,21 @@ def billed(tracker_usd: float) -> float:
     return max(0.0, tracker_usd) * estimate_factor()
 
 
-def budget_usd() -> float:
-    return _env_float("BUDGET_USD", 190.0)
+def prepaid_extra_usd(today: date | None = None) -> float:
+    today = today or datetime.now(timezone.utc).date()
+    try:
+        until = date.fromisoformat(os.getenv("PREPAID_UNTIL", "").strip() or "2027-02-27")
+    except ValueError:
+        return 0.0
+    return _env_float("PREPAID_EXTRA_USD", 60.0) if today < until else 0.0
+
+
+def budget_usd(today: date | None = None) -> float:
+    return _env_float("BUDGET_USD", 190.0) + prepaid_extra_usd(today)
 
 
 def per_run_cap_usd() -> float:
-    return _env_float("BUDGET_PER_RUN_USD", 25.0)
+    return _env_float("BUDGET_PER_RUN_USD", 40.0)
 
 
 def cycle_day() -> int:
@@ -173,6 +194,12 @@ def pick_tier(spent_usd: float, now: datetime | None = None) -> Tier:
         if remaining >= main_reserve_usd(name, now):
             return TIERS[name]
     return TIERS["minimal"]
+
+
+def shadows_affordable(spent_usd: float, now: datetime | None = None) -> bool:
+    """True while the remaining credit exceeds what the main tournament and MiniBench are expected to need."""
+    minibench_reserve = days_left_in_cycle(now) * _env_float("MINIBENCH_USD_PER_DAY", 2.4)
+    return budget_usd() - spent_usd > main_reserve_usd("full", now) + minibench_reserve
 
 
 def minibench_question_allowance(spent_usd: float, now: datetime | None = None) -> int:

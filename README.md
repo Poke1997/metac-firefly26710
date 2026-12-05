@@ -12,7 +12,7 @@ A hobbyist forecasting bot for the Metaculus FutureEval bot tournaments, forked 
 
 ## Experiments
 
-The three submitted forecasts are control, control, challenger (`experiment.py`). The controls use the unchanged template prompt; the challenger uses the prompt variant under test (`CHALLENGER_VARIANT`). The median of the three always lies within the two controls' range, so a test cannot push the submitted forecast outside what the controls said. Shadow forecasts from cheaper models can be switched on (`SHADOW_FORECASTS`, `SHADOWS_UNTIL`); they are logged and never submitted.
+The three submitted forecasts are control, control, challenger (`experiment.py`). The controls use the unchanged template prompt; the challenger uses the prompt variant under test (`CHALLENGER_VARIANT`). The median of the three always lies within the two controls' range, so a test cannot push the submitted forecast outside what the controls said. Shadow forecasts are logged and scored but never submitted (`SHADOW_FORECASTS`, `SHADOW_EXPERIMENTS`, `SHADOWS_UNTIL`). Until 2027-02-27 each question also gets two forecasts from the cheaper model, and two shadow experiments that run in parallel with the challenger: `resolution_source` (an extra research call that reads the source the question resolves from) and `market_anchor` (numeric questions only: an extra research call for market-implied figures and historical variability). Shadows come last in the budget: they run only while the remaining credit exceeds what the main tournament and MiniBench are expected to need.
 
 ## Records and track record
 
@@ -26,7 +26,7 @@ Everything the bot does is saved to the [`bot-data` branch](../../tree/bot-data)
 
 ## Budget guard
 
-`budget.py` tracks the bot's spend per API credit cycle and follows its pace. The bot stays on the full models for as long as the remaining credit covers the main tournament until the credit renews; otherwise it steps down to cheaper models, and it stops when the budget is used up. MiniBench comes second: its questions are forecast only with credit the main tournament is not expected to need, and the rest are skipped. The run-time cost tracker over-reports (billed cost was half of it when measured against the Claude Console on 2026-12-05), so the ledger stores the tracker's figure times `COST_ESTIMATE_FACTOR` (0.55). Defaults: $190 per cycle renewing on the 27th (UTC), $25 per run in tracker dollars. Override with `BUDGET_USD`, `BUDGET_CYCLE_DAY`, `BUDGET_PER_RUN_USD`, `MAIN_QUESTIONS_PER_DAY`.
+`budget.py` tracks the bot's spend per API credit cycle and follows its pace. The bot stays on the full models for as long as the remaining credit covers the main tournament until the credit renews; otherwise it steps down to cheaper models, and it stops when the budget is used up. MiniBench comes second: its questions are forecast only with credit the main tournament is not expected to need, and the rest are skipped. The run-time cost tracker over-reports (billed cost was half of it when measured against the Claude Console on 2026-12-05), so the ledger stores the tracker's figure times `COST_ESTIMATE_FACTOR` (0.55). Defaults: $190 per cycle renewing on the 27th (UTC), $40 per run in tracker dollars (about $22 billed). Override with `BUDGET_USD`, `BUDGET_CYCLE_DAY`, `BUDGET_PER_RUN_USD`, `MAIN_QUESTIONS_PER_DAY`.
 
 Everything below is the original template README.
 

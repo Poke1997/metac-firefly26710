@@ -230,7 +230,17 @@ class FireflyBot(ForecastBot):
             summary_report if self.use_research_summary_to_forecast else research
         )
 
-        slots = self.slots or [experiment.Slot("control_1", True, "forecaster", "template")]
+        slots = experiment.slots_for_question(
+            self.slots or [experiment.Slot("control_1", True, "forecaster", "template")],
+            type(question).__name__,
+        )
+        # Shadow experiments may add their own research section, one extra research call each.
+        extra_kinds = sorted({slot.extra_research for slot in slots if slot.extra_research})
+        extra_results = await asyncio.gather(
+            *(self._run_extra_research(question, kind) for kind in extra_kinds),
+            return_exceptions=True,
+        )
+        extra_research: dict[str, str | BaseException] = dict(zip(extra_kinds, extra_results))
         first_wave: list[experiment.Slot] = []
         second_wave: list[experiment.Slot] = []
         models_started: set[str] = set()
@@ -246,7 +256,7 @@ class FireflyBot(ForecastBot):
             if not wave:
                 continue
             results = await asyncio.gather(
-                *(self._predict_in_slot(question, research_to_use, slot) for slot in wave),
+                *(self._predict_in_slot(question, research_to_use, slot, extra_research) for slot in wave),
                 return_exceptions=True,
             )
             for slot, result in zip(wave, results):
@@ -278,7 +288,13 @@ class FireflyBot(ForecastBot):
                 if slot.submitted:
                     predictions.append(result)
             slot_results.append(entry)
-        run_log.record_question(self.run_mode, question, research, slot_results)
+        run_log.record_question(
+            self.run_mode,
+            question,
+            research,
+            slot_results,
+            {kind: (text if isinstance(text, str) else f"error: {text}") for kind, text in extra_research.items()},
+        )
 
         if errors:
             logger.warning(f"Encountered errors while predicting: {errors}")
@@ -294,10 +310,72 @@ class FireflyBot(ForecastBot):
         )
 
     async def _predict_in_slot(
-        self, question: MetaculusQuestion, research: str, slot: experiment.Slot
+        self,
+        question: MetaculusQuestion,
+        research: str,
+        slot: experiment.Slot,
+        extra_research: dict[str, str | BaseException] | None = None,
     ) -> ReasonedPrediction:
         _CURRENT_SLOT.set(slot)
+        if slot.extra_research:
+            extra = (extra_research or {}).get(slot.extra_research)
+            if not isinstance(extra, str) or not extra.strip():
+                raise RuntimeError(f"No {slot.extra_research} research for this slot: {extra}")
+            heading = experiment.SHADOW_EXPERIMENTS[slot.extra_research].research_heading
+            research = f"{research}\n\n## {heading}\n{extra}"
         return await self._make_prediction(question, research)
+
+    async def _run_extra_research(self, question: MetaculusQuestion, kind: str) -> str:
+        """One extra web-research call for a shadow experiment. Raises on failure; only that experiment's slot is lost."""
+        researcher = self.get_llm("researcher")
+        if not isinstance(researcher, GeneralLlm):
+            raise RuntimeError("No researcher model configured")
+        async with self._concurrency_limiter:
+            return await researcher.invoke(self._get_extra_research_prompt(question, kind))
+
+    @staticmethod
+    def _get_extra_research_prompt(question: MetaculusQuestion, kind: str) -> str:
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        header = clean_indents(
+            f"""
+            You are a research assistant to a superforecaster. Today is {today}.
+            You do not produce a forecast yourself.
+
+            Question:
+            {question.question_text}
+
+            This question's outcome will be determined by the specific criteria below:
+            {question.resolution_criteria}
+
+            {question.fine_print}
+
+            The question is scheduled to resolve on {question.scheduled_resolution_time}.
+            """
+        )
+        if kind == "resolution_source":
+            task = clean_indents(
+                """
+                Your only task is to check the source this question resolves from. Search the web and report, in under 300 words:
+                1. The exact source and data series, page or statement that decides the question.
+                2. What that source shows right now: the most recent published value or statement, with its date and the URL you read it from. Quote figures exactly.
+                3. When the source is next expected to publish or update before the resolution date.
+                4. Any detail of the source that could change how the question resolves: revisions, rounding, units, time zone, which edition or table counts.
+                If you could not open the source itself, say so plainly and give the closest reliable figure and where it comes from. Do not guess.
+                """
+            )
+        elif kind == "market_anchor":
+            task = clean_indents(
+                """
+                Your only task is to find quantitative anchors for the number this question asks about. Search the web and report, in under 300 words, each figure with its date and source:
+                1. The latest value.
+                2. Any forward-looking figure for the resolution date: futures or forward prices, options-implied ranges, prediction-market prices, analyst consensus, official projections or guidance.
+                3. Historical variability: how much this number has typically changed over a period as long as the time left until resolution (for example the standard deviation or the usual range of changes over that many days, taken from the past few years). Give numbers.
+                If the quantity is not a market or economic one, give the closest equivalents: the recent trend and the typical variation between comparable periods. If you could not find something, say so instead of guessing.
+                """
+            )
+        else:
+            raise ValueError(f"Unknown extra research kind: {kind}")
+        return header + "\n\n" + task
 
     async def _invoke_forecaster(self, prompt: str) -> str:
         """
@@ -945,7 +1023,8 @@ if __name__ == "__main__":
         extra_metadata_in_explanation=True,
         llms=build_llms(tier),
     )
-    bot.slots = experiment.build_slots(tier)
+    shadows_affordable = budget.shadows_affordable(spent_before)
+    bot.slots = experiment.build_slots(tier, shadows_affordable)
     bot.slot_llms = build_slot_llms(tier)
     bot.run_mode = run_mode
     logger.info("Slots: " + ", ".join(
@@ -1052,6 +1131,7 @@ if __name__ == "__main__":
             ),
             "errors": report_errors,
             "minibench_skipped_for_budget": minibench_skipped,
+            "shadows_affordable": shadows_affordable,
             "run_cost_usd": round(budget.billed(run_cost), 4),
             "run_cost_tracker_usd": round(run_cost, 4),
             "cost_unit": "billed estimate (tracker x COST_ESTIMATE_FACTOR)",

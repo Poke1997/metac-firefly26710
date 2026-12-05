@@ -38,7 +38,13 @@ def _to_jsonable(value: Any) -> Any:
     return str(value)
 
 
-def record_question(mode: str, question: Any, research: str, slot_results: list[dict[str, Any]]) -> None:
+def record_question(
+    mode: str,
+    question: Any,
+    research: str,
+    slot_results: list[dict[str, Any]],
+    extra_research: dict[str, str] | None = None,
+) -> None:
     """Append one question's research and every slot's forecast to this run's file. Never raises."""
     try:
         record = {
@@ -58,6 +64,7 @@ def record_question(mode: str, question: Any, research: str, slot_results: list[
                 "tournament_slugs": _to_jsonable(getattr(question, "tournament_slugs", None)),
             },
             "research": research,
+            "extra_research": extra_research or {},
             "slots": [_to_jsonable(result) for result in slot_results],
         }
         folder = Path(bot_config.DATA_DIR) / "runs" / _RUN_STARTED.strftime("%Y-%m")

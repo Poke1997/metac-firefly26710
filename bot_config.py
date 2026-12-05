@@ -20,9 +20,9 @@ def _env(name: str, default: str) -> str:
 
 # Models (litellm names). FORECASTER_MODEL makes the submitted forecasts.
 FORECASTER_MODEL = _env("FORECASTER_MODEL", "anthropic/claude-fable-5-2")
-# Used instead of the forecaster once 70% of the cycle budget is spent.
+# Used instead of the forecaster when the credit cannot keep the full tier up (see budget.py).
 ECONOMY_MODEL = _env("ECONOMY_MODEL", "anthropic/claude-opus-5-5")
-# Research, summaries, output parsing, and the forecaster once 90% is spent.
+# Research, summaries, output parsing, and the forecaster on the minimal tier.
 HELPER_MODEL = _env("HELPER_MODEL", "anthropic/claude-sonnet-5-5")
 
 # Prompt used by the third submitted forecast. "template" turns the experiment off.
@@ -31,10 +31,13 @@ CHALLENGER_VARIANT = _env("CHALLENGER_VARIANT", "base_rate_first")
 # Shadow forecasts are made and logged but never submitted. They exist to
 # compare cheaper setups against the forecaster on the same research.
 # Format: comma-separated "kind:count"; kinds are economy, helper, forecaster_medium.
-SHADOW_FORECASTS = _env("SHADOW_FORECASTS", "economy:2,helper:1,forecaster_medium:1")
+SHADOW_FORECASTS = _env("SHADOW_FORECASTS", "economy:2")
+# Experiments that run in parallel with the challenger as shadow forecasts
+# (see experiment.py). Comma-separated variant names; "none" turns them off.
+SHADOW_EXPERIMENTS = _env("SHADOW_EXPERIMENTS", "resolution_source,market_anchor")
 # Shadows stop by themselves at the start of this UTC date. The default is the
-# day the first API credit cycle ended; set a later date to run them again.
-SHADOWS_UNTIL = _env("SHADOWS_UNTIL", "2026-11-27")
+# last credit renewal before the prepaid API balance expires (2027-03-01).
+SHADOWS_UNTIL = _env("SHADOWS_UNTIL", "2027-02-27")
 
 # Where a run writes its records before the workflow pushes them to the bot-data branch.
 DATA_DIR = _env("BOT_DATA_DIR", ".bot_data")
@@ -46,6 +49,10 @@ def shadows_active(today: date | None = None) -> bool:
         return today < date.fromisoformat(SHADOWS_UNTIL)
     except ValueError:
         return False
+
+
+def shadow_experiments() -> list[str]:
+    return [name.strip() for name in SHADOW_EXPERIMENTS.split(",") if name.strip() and name.strip() != "none"]
 
 
 def shadow_counts() -> dict[str, int]:
