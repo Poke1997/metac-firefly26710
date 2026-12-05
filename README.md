@@ -26,7 +26,7 @@ Everything the bot does is saved to the [`bot-data` branch](../../tree/bot-data)
 
 ## Budget guard
 
-`budget.py` tracks the bot's spend per API credit cycle. It steps down to cheaper models at 70% and 90% of the budget and stops at 100%. Defaults: $200 per cycle renewing on the 27th (UTC), $25 per run. Override with `BUDGET_USD`, `BUDGET_CYCLE_DAY`, `BUDGET_PER_RUN_USD`.
+`budget.py` tracks the bot's spend per API credit cycle and follows its pace. The bot stays on the full models for as long as the remaining credit covers the main tournament until the credit renews; otherwise it steps down to cheaper models, and it stops when the budget is used up. MiniBench comes second: its questions are forecast only with credit the main tournament is not expected to need, and the rest are skipped. The run-time cost tracker over-reports (billed cost was half of it when measured against the Claude Console on 2026-12-05), so the ledger stores the tracker's figure times `COST_ESTIMATE_FACTOR` (0.55). Defaults: $190 per cycle renewing on the 27th (UTC), $25 per run in tracker dollars. Override with `BUDGET_USD`, `BUDGET_CYCLE_DAY`, `BUDGET_PER_RUN_USD`, `MAIN_QUESTIONS_PER_DAY`.
 
 Everything below is the original template README.
 

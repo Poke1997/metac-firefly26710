@@ -968,6 +968,7 @@ if __name__ == "__main__":
     client = MetaculusClient()
     forecast_reports: list = []
     run_error: BaseException | None = None
+    minibench_skipped = 0
     with MonetaryCostManager(run_cap) as cost_manager:
         try:
             if run_mode == "tournament":
@@ -977,11 +978,31 @@ if __name__ == "__main__":
                     )
                 )
                 if os.getenv("INCLUDE_MINIBENCH", "true").lower() != "false":
-                    forecast_reports += asyncio.run(
-                        bot.forecast_on_tournament(
-                            client.CURRENT_MINIBENCH_ID, return_exceptions=True
+                    # Main tournament first: MiniBench only gets credit the main
+                    # tournament is not expected to need before the credit renews.
+                    minibench_open = [
+                        question
+                        for question in client.get_all_open_questions_from_tournament(
+                            client.CURRENT_MINIBENCH_ID
                         )
+                        if not question.already_forecasted
+                    ]
+                    minibench_allowance = (
+                        budget.minibench_question_allowance(spent_before + budget.billed(cost_manager.current_usage))
+                        if tier.name == "full"
+                        else 0
                     )
+                    minibench_chosen = minibench_open[:minibench_allowance]
+                    minibench_skipped = len(minibench_open) - len(minibench_chosen)
+                    if minibench_skipped:
+                        logger.info(
+                            f"MiniBench: {len(minibench_open)} open, forecasting {len(minibench_chosen)}; "
+                            f"{minibench_skipped} skipped to keep credit for the main tournament"
+                        )
+                    if minibench_chosen:
+                        forecast_reports += asyncio.run(
+                            bot.forecast_questions(minibench_chosen, return_exceptions=True)
+                        )
             elif run_mode == "metaculus_cup":
                 # The Metaculus Cup may be uninitialized near the start of a season
                 # (Jan/May/Sep). MetaculusClient.ACX_2025_TOURNAMENT = 32564 and
@@ -1010,7 +1031,7 @@ if __name__ == "__main__":
     spent_after = budget.record_spend(run_cost) if run_cost > 0 else spent_before
     _write_github_output("ledger_changed", "true" if run_cost > 0 else "false")
     logger.info(
-        f"Budget: this run cost ${run_cost:.2f}; ${spent_after:.2f} of "
+        f"Budget: this run cost about ${budget.billed(run_cost):.2f} (tracker ${run_cost:.2f}); ${spent_after:.2f} of "
         f"${budget.budget_usd():.2f} spent this cycle"
     )
     report_errors = [
@@ -1030,7 +1051,10 @@ if __name__ == "__main__":
                 1 for report in forecast_reports if not isinstance(report, BaseException)
             ),
             "errors": report_errors,
-            "run_cost_usd": round(run_cost, 4),
+            "minibench_skipped_for_budget": minibench_skipped,
+            "run_cost_usd": round(budget.billed(run_cost), 4),
+            "run_cost_tracker_usd": round(run_cost, 4),
+            "cost_unit": "billed estimate (tracker x COST_ESTIMATE_FACTOR)",
             "cycle_spent_usd": round(spent_after, 4),
             "cycle_budget_usd": budget.budget_usd(),
             "cycle_start": budget.cycle_start().isoformat(),
