@@ -988,7 +988,7 @@ if __name__ == "__main__":
                         if not question.already_forecasted
                     ]
                     minibench_allowance = (
-                        budget.minibench_question_allowance(spent_before + cost_manager.current_usage)
+                        budget.minibench_question_allowance(spent_before + budget.billed(cost_manager.current_usage))
                         if tier.name == "full"
                         else 0
                     )
@@ -1031,7 +1031,7 @@ if __name__ == "__main__":
     spent_after = budget.record_spend(run_cost) if run_cost > 0 else spent_before
     _write_github_output("ledger_changed", "true" if run_cost > 0 else "false")
     logger.info(
-        f"Budget: this run cost ${run_cost:.2f}; ${spent_after:.2f} of "
+        f"Budget: this run cost about ${budget.billed(run_cost):.2f} (tracker ${run_cost:.2f}); ${spent_after:.2f} of "
         f"${budget.budget_usd():.2f} spent this cycle"
     )
     report_errors = [
@@ -1052,7 +1052,9 @@ if __name__ == "__main__":
             ),
             "errors": report_errors,
             "minibench_skipped_for_budget": minibench_skipped,
-            "run_cost_usd": round(run_cost, 4),
+            "run_cost_usd": round(budget.billed(run_cost), 4),
+            "run_cost_tracker_usd": round(run_cost, 4),
+            "cost_unit": "billed estimate (tracker x COST_ESTIMATE_FACTOR)",
             "cycle_spent_usd": round(spent_after, 4),
             "cycle_budget_usd": budget.budget_usd(),
             "cycle_start": budget.cycle_start().isoformat(),

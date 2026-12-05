@@ -22,9 +22,17 @@ Settings (environment variables, all optional):
     BUDGET_CYCLE_DAY         day of month the credit renews, in UTC (default 27)
     BUDGET_PER_RUN_USD       hard cap for one run in USD (default 25)
     MAIN_QUESTIONS_PER_DAY   questions the main tournament is expected to open per day (default 4.5)
-    COST_FULL_USD            expected cost of one question on the full tier (default 1.15)
-    COST_ECONOMY_USD         same, economy tier (default 0.80)
-    COST_MINIMAL_USD         same, minimal tier (default 0.50)
+    COST_FULL_USD            expected cost of one question on the full tier (default 0.65)
+    COST_ECONOMY_USD         same, economy tier (default 0.45)
+    COST_MINIMAL_USD         same, minimal tier (default 0.30)
+    COST_ESTIMATE_FACTOR     billed cost divided by the cost the run-time tracker reports (default 0.55)
+
+The run-time cost tracker over-reports. Measured against the Claude Console on
+2026-12-05, the billed cost was 0.50 of what the tracker reported, over both
+the last 30 days and the current credit cycle. The ledger therefore stores the
+tracker's figure times COST_ESTIMATE_FACTOR (0.55, a little above the measured
+0.50 as a margin), and every amount in this module is in billed dollars unless
+it says otherwise. Re-measure the factor when models or the library change.
 """
 
 from __future__ import annotations
@@ -66,6 +74,15 @@ def _env_float(name: str, default: float) -> float:
         return default
 
 
+def estimate_factor() -> float:
+    return _env_float("COST_ESTIMATE_FACTOR", 0.55)
+
+
+def billed(tracker_usd: float) -> float:
+    """Convert a cost reported by the run-time tracker into expected billed dollars."""
+    return max(0.0, tracker_usd) * estimate_factor()
+
+
 def budget_usd() -> float:
     return _env_float("BUDGET_USD", 190.0)
 
@@ -100,19 +117,22 @@ def load_spent(today: date | None = None) -> float:
         return 0.0
     if data.get("cycle_start") != start:
         return 0.0
-    return float(data.get("spent_usd", 0.0))
+    spent = float(data.get("spent_usd", 0.0))
+    # Ledgers written before 2026-12-05 hold the tracker's uncorrected figure.
+    return spent if data.get("unit") == "billed" else billed(spent)
 
 
-def record_spend(amount_usd: float, today: date | None = None) -> float:
-    """Add `amount_usd` to the current cycle's ledger and return the new total."""
+def record_spend(tracker_usd: float, today: date | None = None) -> float:
+    """Add a run's cost, as the run-time tracker reported it, to the ledger. Returns the new billed total."""
     start = cycle_start(today).isoformat()
-    total = load_spent(today) + max(0.0, amount_usd)
+    total = load_spent(today) + billed(tracker_usd)
     LEDGER_PATH.parent.mkdir(parents=True, exist_ok=True)
     LEDGER_PATH.write_text(
         json.dumps(
             {
                 "cycle_start": start,
                 "spent_usd": round(total, 4),
+                "unit": "billed",
                 "updated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             },
             indent=2,
@@ -134,7 +154,7 @@ def days_left_in_cycle(now: datetime | None = None) -> float:
 
 
 def cost_per_question_usd(tier_name: str) -> float:
-    defaults = {"full": 1.15, "economy": 0.80, "minimal": 0.50}
+    defaults = {"full": 0.65, "economy": 0.45, "minimal": 0.30}
     return _env_float(f"COST_{tier_name.upper()}_USD", defaults[tier_name])
 
 
@@ -162,6 +182,6 @@ def minibench_question_allowance(spent_usd: float, now: datetime | None = None) 
 
 
 def run_cap_usd(spent_usd: float) -> float:
-    """Most this run may spend: the per-run cap, or what is left of the cycle budget if that is less."""
+    """Most this run may spend, in the run-time tracker's dollars: the per-run cap, or what is left of the cycle budget if that is less."""
     remaining = max(0.0, budget_usd() - spent_usd)
-    return max(0.01, min(per_run_cap_usd(), remaining))
+    return max(0.01, min(per_run_cap_usd(), remaining / estimate_factor()))
