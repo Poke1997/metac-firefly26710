@@ -20,7 +20,7 @@ forecast only with credit the main tournament is not expected to need.
 Settings (environment variables, all optional):
     BUDGET_USD               credit per cycle in USD (default 190: $200 of credit less a margin)
     BUDGET_CYCLE_DAY         day of month the credit renews, in UTC (default 27)
-    BUDGET_PER_RUN_USD       hard cap for one run in USD (default 25)
+    BUDGET_PER_RUN_USD       hard cap for one run, in the tracker's dollars (default 40, about 22 billed)
     MAIN_QUESTIONS_PER_DAY   questions the main tournament is expected to open per day (default 4.5)
     COST_FULL_USD            expected cost of one question on the full tier (default 0.65)
     COST_ECONOMY_USD         same, economy tier (default 0.45)
@@ -109,7 +109,7 @@ def budget_usd(today: date | None = None) -> float:
 
 
 def per_run_cap_usd() -> float:
-    return _env_float("BUDGET_PER_RUN_USD", 25.0)
+    return _env_float("BUDGET_PER_RUN_USD", 40.0)
 
 
 def cycle_day() -> int:
