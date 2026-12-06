@@ -1,11 +1,11 @@
 {
-  "scored_utc": "2026-12-05T03:04:55+00:00",
+  "scored_utc": "2026-12-06T02:33:58+00:00",
   "counts": {
-    "logged": 153,
+    "logged": 158,
     "resolved": 4,
     "canceled": 0,
     "scored": 4,
-    "waiting": 149
+    "waiting": 154
   },
   "challenger_variants_in_data": [
     "base_rate_first"
