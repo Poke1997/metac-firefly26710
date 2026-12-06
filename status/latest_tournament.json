@@ -1,8 +1,8 @@
 {
-  "run_id": "20261205T211530Z_47570114075",
+  "run_id": "20261206T084532Z_47629507430",
   "mode": "tournament",
-  "started_utc": "2026-12-05T21:15:30+00:00",
-  "finished_utc": "2026-12-05T21:15:44+00:00",
+  "started_utc": "2026-12-06T08:45:32+00:00",
+  "finished_utc": "2026-12-06T08:45:46+00:00",
   "tier": "full",
   "forecaster_model": "anthropic/claude-fable-5-2",
   "slots": [
