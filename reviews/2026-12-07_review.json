@@ -1,0 +1,293 @@
+{
+  "generated_at": "2026-12-07T18:16:30.600896Z",
+  "user_id": 312872,
+  "questions": [
+    {
+      "post_id": 46770,
+      "question_id": 47027,
+      "title": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+      "url": "https://www.metaculus.com/questions/46770/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "Chuck Schumer",
+      "actual_resolve_time": "2026-12-01T16:26:00Z",
+      "spot_scoring_time": "2026-11-28T18:00:00Z",
+      "options": [
+        "Chuck Schumer",
+        "Chris Van Hollen",
+        "Other"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Chuck Schumer": 0.89,
+          "Chris Van Hollen": 0.08,
+          "Other": 0.03
+        }
+      },
+      "forecast_time": "2026-11-28T15:02:28.968936Z",
+      "scores": {
+        "peer_score": 11.757220490031383,
+        "baseline_score": 88.15960476342887,
+        "spot_peer_score": 12.12020090612548,
+        "spot_baseline_score": 89.39263492153087,
+        "coverage": 0.986206580003103,
+        "weighted_coverage": 0.986206580003103,
+        "relative_legacy_score": 0.13815792817810743
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1370892,
+          "run_time": "2026-11-28T15:02:33.642789Z",
+          "question_text": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Chuck Schumer: 89.0%\n- Chris Van Hollen: 8.0%\n- Other: 3.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Chuck Schumer: 89.0%\n- Chris Van Hollen: 8.0%\n- Other: 3.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Chuck Schumer: 89.0%\n- Chris Van Hollen: 8.0%\n- Other: 3.0%"
+            }
+          ],
+          "cost": 0.8863,
+          "minutes": 1.42,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46753,
+      "question_id": 47010,
+      "title": "Will the fuel loading of the Palisades Nuclear Generating Station's reactor core be completed before December 16, 2026?",
+      "url": "https://www.metaculus.com/questions/46753/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-03T19:01:00Z",
+      "spot_scoring_time": "2026-11-26T06:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.62
+      },
+      "forecast_time": "2026-11-26T03:02:23.044086Z",
+      "scores": {
+        "peer_score": 23.256426042727895,
+        "baseline_score": 30.622972071439854,
+        "spot_peer_score": 22.941222673369904,
+        "spot_baseline_score": 31.034012061215048,
+        "coverage": 0.9867551772241236,
+        "weighted_coverage": 0.9867551772241236,
+        "relative_legacy_score": 0.015886802468652955
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1364284,
+          "run_time": "2026-11-26T03:02:27.689008Z",
+          "question_text": "Will the fuel loading of the Palisades Nuclear Generating Station's reactor core be completed before December 16, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "42.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "62.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "62.0%"
+            }
+          ],
+          "cost": 1.469,
+          "minutes": 1.3,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46435,
+      "question_id": 46666,
+      "title": "How much US online spending will Adobe report for Cyber Monday 2026?",
+      "url": "https://www.metaculus.com/questions/46435/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "15.6",
+      "actual_resolve_time": "2026-12-01T21:39:00Z",
+      "spot_scoring_time": "2026-11-09T00:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 15.199666690064554
+      },
+      "forecast_time": "2026-11-22T15:18:07.136572Z",
+      "scores": {
+        "peer_score": -36.2056721218406,
+        "baseline_score": -25.46390897877678,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.26909183989017393,
+        "weighted_coverage": 0.26909183989017393,
+        "relative_legacy_score": -1.1681996390337102
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351323,
+          "run_time": "2026-11-22T15:18:10.829070Z",
+          "question_text": "How much US online spending will Adobe report for Cyber Monday 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 14.95\n- 20.00% chance of value below 15.05\n- 40.00% chance of value below 15.15\n- 60.00% chance of value below 15.25\n- 80.00% chance of value below 15.4\n- 90.00% chance of value below 15.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 14.9\n- 20.00% chance of value below 15.0\n- 40.00% chance of value below 15.15\n- 60.00% chance of value below 15.25\n- 80.00% chance of value below 15.4\n- 90.00% chance of value below 15.55"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 14.9\n- 20.00% chance of value below 15.0\n- 40.00% chance of value below 15.1\n- 60.00% chance of value below 15.2\n- 80.00% chance of value below 15.4\n- 90.00% chance of value below 15.5"
+            }
+          ],
+          "cost": 1.535,
+          "minutes": 3.83,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46325,
+      "question_id": 46553,
+      "title": "Will the U.S. and Iran return to war before December 2026?",
+      "url": "https://www.metaculus.com/questions/46325/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-01T21:50:00Z",
+      "spot_scoring_time": "2026-11-07T23:30:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.08
+      },
+      "forecast_time": "2026-11-22T15:19:07.719575Z",
+      "scores": {
+        "peer_score": 20.2125633250445,
+        "baseline_score": 25.3923187466224,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.2880724812240905,
+        "weighted_coverage": 0.2880724812240905,
+        "relative_legacy_score": 0.052597957807109616
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351325,
+          "run_time": "2026-11-22T15:19:11.998629Z",
+          "question_text": "Will the U.S. and Iran return to war before December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "7.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "8.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "13.0%"
+            }
+          ],
+          "cost": 1.338,
+          "minutes": 4.85,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 45515,
+      "question_id": 45706,
+      "title": "What will be the highest intraday value of the VIX between October 1 and December 24, 2026?",
+      "url": "https://www.metaculus.com/questions/45515/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "above_upper_bound",
+      "actual_resolve_time": "2026-11-20T09:30:00Z",
+      "spot_scoring_time": "2026-09-30T17:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 40.0
+      },
+      "forecast_time": "2026-11-22T15:26:23.731884Z",
+      "scores": {
+        "peer_score": 2.694923534558592,
+        "baseline_score": 3.6436390031734915,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.025151328199000608,
+        "weighted_coverage": 0.03202717111125201,
+        "relative_legacy_score": 0.0017481027886780103
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351342,
+          "run_time": "2026-11-22T15:26:28.240645Z",
+          "question_text": "What will be the highest intraday value of the VIX between October 1 and December 24, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 40.01\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.15\n- 60.00% chance of value below 42.8\n- 80.00% chance of value below 49.5\n- 90.00% chance of value below 57.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 40.01\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.15\n- 60.00% chance of value below 42.5\n- 80.00% chance of value below 48.5\n- 90.00% chance of value below 55.5"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 39.95\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.06\n- 60.00% chance of value below 42.6\n- 80.00% chance of value below 49.5\n- 90.00% chance of value below 57.0"
+            }
+          ],
+          "cost": 1.8794,
+          "minutes": 12.12,
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "project_id": null,
+  "project_slug": null,
+  "project_name": "questions resolved in the last 30 days",
+  "leaderboard": null
+}
