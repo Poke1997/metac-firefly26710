@@ -30,3 +30,7 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 47027,46770,tournament,MultipleChoiceQuestion,2026-11-28T15:02:24+00:00,Chuck Schumer,control_2,template,anthropic/claude-fable-5-2,89.393
 47027,46770,tournament,MultipleChoiceQuestion,2026-11-28T15:02:24+00:00,Chuck Schumer,challenger,base_rate_first,anthropic/claude-fable-5-2,89.393
 47027,46770,tournament,MultipleChoiceQuestion,2026-11-28T15:02:24+00:00,Chuck Schumer,lineup_submitted,,,89.393
+47071,46813,tournament,MultipleChoiceQuestion,2026-12-02T18:02:23+00:00,3,control_1,template,anthropic/claude-fable-5-2,37.264
+47071,46813,tournament,MultipleChoiceQuestion,2026-12-02T18:02:23+00:00,3,control_2,template,anthropic/claude-fable-5-2,34.583
+47071,46813,tournament,MultipleChoiceQuestion,2026-12-02T18:02:23+00:00,3,challenger,base_rate_first,anthropic/claude-fable-5-2,37.264
+47071,46813,tournament,MultipleChoiceQuestion,2026-12-02T18:02:23+00:00,3,lineup_submitted,,,37.162

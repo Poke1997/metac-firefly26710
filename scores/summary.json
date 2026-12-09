@@ -1,11 +1,11 @@
 {
-  "scored_utc": "2026-12-08T07:18:54+00:00",
+  "scored_utc": "2026-12-09T06:02:30+00:00",
   "counts": {
-    "logged": 162,
-    "resolved": 4,
+    "logged": 167,
+    "resolved": 5,
     "canceled": 0,
-    "scored": 4,
-    "waiting": 158
+    "scored": 5,
+    "waiting": 162
   },
   "challenger_variants_in_data": [
     "base_rate_first"
@@ -13,24 +13,24 @@
   "rule": "adopt only with at least 100 scored questions and a gain above 2 standard errors",
   "slots": {
     "challenger": {
-      "questions": 4,
-      "mean_score": 25.72
+      "questions": 5,
+      "mean_score": 28.03
     },
     "control_1": {
-      "questions": 4,
-      "mean_score": 14.08
+      "questions": 5,
+      "mean_score": 18.72
     },
     "control_2": {
-      "questions": 4,
-      "mean_score": 27.97
+      "questions": 5,
+      "mean_score": 29.29
     },
     "lineup_1_forecaster_2_economy": {
       "questions": 3,
       "mean_score": 48.96
     },
     "lineup_submitted": {
-      "questions": 4,
-      "mean_score": 27.74
+      "questions": 5,
+      "mean_score": 29.62
     },
     "shadow_economy_1": {
       "questions": 3,
@@ -52,16 +52,16 @@
   "comparisons": {
     "tournament and MiniBench only": {
       "challenger vs controls": {
-        "questions": 2,
-        "mean_difference": 14.05,
-        "standard_error": 14.05,
-        "verdict": "provisional, 2 of 100 questions: no detectable difference"
+        "questions": 3,
+        "mean_difference": 9.81,
+        "standard_error": 9.15,
+        "verdict": "provisional, 3 of 100 questions: no detectable difference"
       },
       "control_1 vs control_2 (noise check)": {
-        "questions": 2,
-        "mean_difference": -28.09,
-        "standard_error": 28.09,
-        "verdict": "provisional, 2 of 100 questions: no detectable difference"
+        "questions": 3,
+        "mean_difference": -17.84,
+        "standard_error": 19.19,
+        "verdict": "provisional, 3 of 100 questions: no detectable difference"
       },
       "economy model vs controls": {
         "questions": 1,
@@ -90,16 +90,16 @@
     },
     "all logged questions": {
       "challenger vs controls": {
-        "questions": 4,
-        "mean_difference": 4.7,
-        "standard_error": 8.06,
-        "verdict": "provisional, 4 of 100 questions: no detectable difference"
+        "questions": 5,
+        "mean_difference": 4.03,
+        "standard_error": 6.28,
+        "verdict": "provisional, 5 of 100 questions: no detectable difference"
       },
       "control_1 vs control_2 (noise check)": {
-        "questions": 4,
-        "mean_difference": -13.89,
-        "standard_error": 14.11,
-        "verdict": "provisional, 4 of 100 questions: no detectable difference"
+        "questions": 5,
+        "mean_difference": -10.57,
+        "standard_error": 11.42,
+        "verdict": "provisional, 5 of 100 questions: no detectable difference"
       },
       "economy model vs controls": {
         "questions": 3,
