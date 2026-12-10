@@ -17,6 +17,15 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,84.8
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,lineup_submitted,,,87.971
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,lineup_1_forecaster_2_economy,,,83.188
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,control_1,template,anthropic/claude-fable-5-2,143.972
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,control_2,template,anthropic/claude-fable-5-2,143.972
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,challenger,base_rate_first,anthropic/claude-fable-5-2,140.377
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,shadow_economy_1,template,anthropic/claude-opus-5-5,143.971
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,shadow_economy_2,template,anthropic/claude-opus-5-5,143.971
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,shadow_helper_1,template,anthropic/claude-sonnet-5-5,143.971
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,140.377
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,lineup_submitted,,,143.972
+45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,lineup_1_forecaster_2_economy,,,143.971
 47010,46753,tournament,BinaryQuestion,2026-11-26T03:02:19+00:00,yes,control_1,template,anthropic/claude-fable-5-2,-25.154
 47010,46753,tournament,BinaryQuestion,2026-11-26T03:02:19+00:00,yes,control_2,template,anthropic/claude-fable-5-2,31.034
 47010,46753,tournament,BinaryQuestion,2026-11-26T03:02:19+00:00,yes,challenger,base_rate_first,anthropic/claude-fable-5-2,31.034
