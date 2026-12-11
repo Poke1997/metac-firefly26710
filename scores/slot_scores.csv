@@ -17,6 +17,15 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,84.8
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,lineup_submitted,,,87.971
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,lineup_1_forecaster_2_economy,,,83.188
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,control_1,template,anthropic/claude-fable-5-2,-41.114
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,control_2,template,anthropic/claude-fable-5-2,-29.537
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,challenger,base_rate_first,anthropic/claude-fable-5-2,-41.114
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,shadow_economy_1,template,anthropic/claude-opus-5-5,-57.431
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,shadow_economy_2,template,anthropic/claude-opus-5-5,-41.114
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,shadow_helper_1,template,anthropic/claude-sonnet-5-5,-57.351
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,-41.114
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,lineup_submitted,,,-41.114
+45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,lineup_1_forecaster_2_economy,,,-41.114
 45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,control_1,template,anthropic/claude-fable-5-2,143.972
 45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,control_2,template,anthropic/claude-fable-5-2,143.972
 45706,45515,metaculus_cup,NumericQuestion,2026-11-22T15:26:19+00:00,above_upper_bound,challenger,base_rate_first,anthropic/claude-fable-5-2,140.377
