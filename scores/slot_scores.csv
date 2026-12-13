@@ -44,6 +44,15 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 45444,45255,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:28:53+00:00,More than 41,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,-3.187
 45444,45255,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:28:53+00:00,More than 41,lineup_submitted,,,29.203
 45444,45255,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:28:53+00:00,More than 41,lineup_1_forecaster_2_economy,,,25.193
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,control_1,template,anthropic/claude-fable-5-2,35.614
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,control_2,template,anthropic/claude-fable-5-2,26.303
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,challenger,base_rate_first,anthropic/claude-fable-5-2,31.034
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,shadow_economy_1,template,anthropic/claude-opus-5-5,40.054
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,shadow_economy_2,template,anthropic/claude-opus-5-5,26.303
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,shadow_helper_1,template,anthropic/claude-sonnet-5-5,-5.889
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,40.054
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,lineup_submitted,,,31.034
+47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,lineup_1_forecaster_2_economy,,,35.614
 47009,46752,tournament,DiscreteQuestion,2026-11-25T21:02:27+00:00,3.22,control_1,template,anthropic/claude-fable-5-2,99.762
 47009,46752,tournament,DiscreteQuestion,2026-11-25T21:02:27+00:00,3.22,control_2,template,anthropic/claude-fable-5-2,96.54
 47009,46752,tournament,DiscreteQuestion,2026-11-25T21:02:27+00:00,3.22,challenger,base_rate_first,anthropic/claude-fable-5-2,85.403
@@ -78,6 +87,14 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 47072,46814,tournament,MultipleChoiceQuestion,2026-12-03T21:02:21+00:00,Zero,control_2,template,anthropic/claude-fable-5-2,68.261
 47072,46814,tournament,MultipleChoiceQuestion,2026-12-03T21:02:21+00:00,Zero,challenger,base_rate_first,anthropic/claude-fable-5-2,66.154
 47072,46814,tournament,MultipleChoiceQuestion,2026-12-03T21:02:21+00:00,Zero,lineup_submitted,,,66.154
+47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,control_1,template,anthropic/claude-fable-5-2,5.824
+47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,control_2,template,anthropic/claude-fable-5-2,8.939
+47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,challenger,base_rate_first,anthropic/claude-fable-5-2,11.877
+47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,shadow_economy_1,template,anthropic/claude-opus-5-5,8.939
+47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,shadow_economy_2,template,anthropic/claude-opus-5-5,5.824
+47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,8.939
+47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,lineup_submitted,,,9.197
+47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,lineup_1_forecaster_2_economy,,,5.927
 47065,46804,tournament,MultipleChoiceQuestion,2026-12-05T15:03:20+00:00,7,control_1,template,anthropic/claude-fable-5-2,15.495
 47065,46804,tournament,MultipleChoiceQuestion,2026-12-05T15:03:20+00:00,7,control_2,template,anthropic/claude-fable-5-2,22.629
 47065,46804,tournament,MultipleChoiceQuestion,2026-12-05T15:03:20+00:00,7,challenger,base_rate_first,anthropic/claude-fable-5-2,7.313
