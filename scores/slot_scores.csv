@@ -17,6 +17,24 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,84.8
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,lineup_submitted,,,87.971
 46553,46325,metaculus_cup,BinaryQuestion,2026-11-22T15:19:03+00:00,no,lineup_1_forecaster_2_economy,,,83.188
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,control_1,template,anthropic/claude-fable-5-2,50.204
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,control_2,template,anthropic/claude-fable-5-2,51.688
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,challenger,base_rate_first,anthropic/claude-fable-5-2,53.61
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,shadow_economy_1,template,anthropic/claude-opus-5-5,62.98
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,shadow_economy_2,template,anthropic/claude-opus-5-5,48.648
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,shadow_helper_1,template,anthropic/claude-sonnet-5-5,48.648
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,51.688
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,lineup_submitted,,,53.61
+46345,46108,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:23+00:00,11.0,lineup_1_forecaster_2_economy,,,55.299
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,control_1,template,anthropic/claude-fable-5-2,23.834
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,control_2,template,anthropic/claude-fable-5-2,23.834
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,challenger,base_rate_first,anthropic/claude-fable-5-2,31.493
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,shadow_economy_1,template,anthropic/claude-opus-5-5,17.207
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,shadow_economy_2,template,anthropic/claude-opus-5-5,23.834
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,shadow_helper_1,template,anthropic/claude-sonnet-5-5,40.559
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,23.834
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,lineup_submitted,,,31.493
+46278,46036,metaculus_cup,DiscreteQuestion,2026-11-22T15:21:40+00:00,184.0,lineup_1_forecaster_2_economy,,,17.207
 45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,control_1,template,anthropic/claude-fable-5-2,-41.114
 45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,control_2,template,anthropic/claude-fable-5-2,-29.537
 45915,45729,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:24:38+00:00,Dario Amodei,challenger,base_rate_first,anthropic/claude-fable-5-2,-41.114
@@ -44,6 +62,15 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 45444,45255,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:28:53+00:00,More than 41,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,-3.187
 45444,45255,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:28:53+00:00,More than 41,lineup_submitted,,,29.203
 45444,45255,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:28:53+00:00,More than 41,lineup_1_forecaster_2_economy,,,25.193
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,control_1,template,anthropic/claude-fable-5-2,58.496
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,control_2,template,anthropic/claude-fable-5-2,56.56
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,challenger,base_rate_first,anthropic/claude-fable-5-2,58.496
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,shadow_economy_1,template,anthropic/claude-opus-5-5,56.56
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,shadow_economy_2,template,anthropic/claude-opus-5-5,56.56
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,shadow_helper_1,template,anthropic/claude-sonnet-5-5,54.597
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,56.56
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,lineup_submitted,,,58.496
+45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,lineup_1_forecaster_2_economy,,,56.56
 47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,control_1,template,anthropic/claude-fable-5-2,35.614
 47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,control_2,template,anthropic/claude-fable-5-2,26.303
 47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,challenger,base_rate_first,anthropic/claude-fable-5-2,31.034
@@ -323,6 +350,14 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 47072,46814,tournament,MultipleChoiceQuestion,2026-12-03T21:02:21+00:00,Zero,control_2,template,anthropic/claude-fable-5-2,68.261
 47072,46814,tournament,MultipleChoiceQuestion,2026-12-03T21:02:21+00:00,Zero,challenger,base_rate_first,anthropic/claude-fable-5-2,66.154
 47072,46814,tournament,MultipleChoiceQuestion,2026-12-03T21:02:21+00:00,Zero,lineup_submitted,,,66.154
+47073,46815,tournament,NumericQuestion,2026-12-04T00:03:32+00:00,17.12,control_1,template,anthropic/claude-fable-5-2,28.48
+47073,46815,tournament,NumericQuestion,2026-12-04T00:03:32+00:00,17.12,control_2,template,anthropic/claude-fable-5-2,39.574
+47073,46815,tournament,NumericQuestion,2026-12-04T00:03:32+00:00,17.12,challenger,base_rate_first,anthropic/claude-fable-5-2,50.681
+47073,46815,tournament,NumericQuestion,2026-12-04T00:03:32+00:00,17.12,lineup_submitted,,,39.574
+47074,46816,tournament,NumericQuestion,2026-12-04T03:02:30+00:00,below_lower_bound,control_1,template,anthropic/claude-fable-5-2,47.012
+47074,46816,tournament,NumericQuestion,2026-12-04T03:02:30+00:00,below_lower_bound,control_2,template,anthropic/claude-fable-5-2,48.035
+47074,46816,tournament,NumericQuestion,2026-12-04T03:02:30+00:00,below_lower_bound,challenger,base_rate_first,anthropic/claude-fable-5-2,34.557
+47074,46816,tournament,NumericQuestion,2026-12-04T03:02:30+00:00,below_lower_bound,lineup_submitted,,,47.012
 47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,control_1,template,anthropic/claude-fable-5-2,5.824
 47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,control_2,template,anthropic/claude-fable-5-2,8.939
 47064,46803,tournament,MultipleChoiceQuestion,2026-12-05T15:03:07+00:00,Boston Celtics,challenger,base_rate_first,anthropic/claude-fable-5-2,11.877
@@ -339,3 +374,11 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 47065,46804,tournament,MultipleChoiceQuestion,2026-12-05T15:03:20+00:00,7,shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,20.351
 47065,46804,tournament,MultipleChoiceQuestion,2026-12-05T15:03:20+00:00,7,lineup_submitted,,,15.495
 47065,46804,tournament,MultipleChoiceQuestion,2026-12-05T15:03:20+00:00,7,lineup_1_forecaster_2_economy,,,14.94
+47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,control_1,template,anthropic/claude-fable-5-2,-43.44
+47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,control_2,template,anthropic/claude-fable-5-2,-32.193
+47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,challenger,base_rate_first,anthropic/claude-fable-5-2,-43.44
+47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,shadow_economy_1,template,anthropic/claude-opus-5-5,-43.44
+47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,shadow_economy_2,template,anthropic/claude-opus-5-5,-73.697
+47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,-51.457
+47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,lineup_submitted,,,-43.44
+47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,lineup_1_forecaster_2_economy,,,-43.44
