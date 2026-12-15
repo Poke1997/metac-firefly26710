@@ -1,0 +1,4435 @@
+{
+  "generated_at": "2026-12-15T00:20:04.790910Z",
+  "user_id": 312872,
+  "questions": [
+    {
+      "post_id": 46902,
+      "question_id": 47160,
+      "title": "Will a federal funding lapse (shutdown) be in effect at 12:00 p.m. EST on December 12, 2026?",
+      "url": "https://www.metaculus.com/questions/46902/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-12T17:00:00Z",
+      "spot_scoring_time": "2026-12-02T13:08:08Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.23
+      },
+      "forecast_time": "2026-12-02T10:17:15.179202Z",
+      "scores": {
+        "peer_score": -16.73103141974457,
+        "baseline_score": -106.35348165973203,
+        "spot_peer_score": -18.68927515752622,
+        "spot_baseline_score": -112.02942337177117,
+        "coverage": 0.9493352590666874,
+        "weighted_coverage": 0.9493352590666874,
+        "relative_legacy_score": -0.28365374948281163
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1419229,
+          "run_time": "2026-12-02T10:17:19.552181Z",
+          "question_text": "Will a federal funding lapse (shutdown) be in effect at 12:00 p.m. EST on December 12, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "22.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "23.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "23.0%"
+            }
+          ],
+          "cost": 1.0802,
+          "minutes": 1.28,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46901,
+      "question_id": 47159,
+      "title": "Will the Constitutional Court of Korea publicly designate a lead justice (주심 재판관) for the impeachment of Supreme Court Chief Justice Cho Hee-dae by December 12, 2026?",
+      "url": "https://www.metaculus.com/questions/46901/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-12T15:00:00Z",
+      "spot_scoring_time": "2026-12-02T09:27:34Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.19
+      },
+      "forecast_time": "2026-12-02T06:32:27.414732Z",
+      "scores": {
+        "peer_score": 23.77987635647964,
+        "baseline_score": 67.70850318012944,
+        "spot_peer_score": 24.189968369715398,
+        "spot_baseline_score": 69.59938131099001,
+        "coverage": 0.9728319692611691,
+        "weighted_coverage": 0.9728319692611691,
+        "relative_legacy_score": 0.26054769714474285
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1417772,
+          "run_time": "2026-12-02T06:32:32.279038Z",
+          "question_text": "Will the Constitutional Court of Korea publicly designate a lead justice (주심 재판관) for the impeachment of Supreme Court Chief Justice Cho Hee-dae by December 12, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "19.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "18.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "20.0%"
+            }
+          ],
+          "cost": 1.3344,
+          "minutes": 1.39,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46900,
+      "question_id": 47158,
+      "title": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46900/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+      "actual_resolve_time": "2026-12-12T00:01:00Z",
+      "spot_scoring_time": "2026-12-02T03:41:09Z",
+      "options": [
+        "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)",
+        "December 12–31, 2026",
+        "January 2027",
+        "February 2027",
+        "March 2027",
+        "April 1, 2027 or later"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026)": 0.26,
+          "December 12–31, 2026": 0.09666666666666668,
+          "January 2027": 0.03,
+          "February 2027": 0.07333333333333335,
+          "March 2027": 0.3933333333333332,
+          "April 1, 2027 or later": 0.1466666666666667
+        }
+      },
+      "forecast_time": "2026-12-02T00:47:10.088952Z",
+      "scores": {
+        "peer_score": -3.424090760677952,
+        "baseline_score": 23.988606213868145,
+        "spot_peer_score": -2.987272537763307,
+        "spot_baseline_score": 24.81838823226814,
+        "coverage": 0.9665658377718039,
+        "weighted_coverage": 0.9665658377718039,
+        "relative_legacy_score": -0.1279100564706138
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1416575,
+          "run_time": "2026-12-02T00:47:14.379783Z",
+          "question_text": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 30.0%\n- December 12–31, 2026: 10.0%\n- January 2027: 3.0%\n- February 2027: 7.0%\n- March 2027: 37.0%\n- April 1, 2027 or later: 13.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 24.0%\n- December 12–31, 2026: 10.0%\n- January 2027: 3.0%\n- February 2027: 8.0%\n- March 2027: 41.0%\n- April 1, 2027 or later: 14.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- December 11, 2026 — no extension enacted (a lapse begins at 12:01 a.m. ET on December 12, 2026): 24.0%\n- December 12–31, 2026: 9.0%\n- January 2027: 3.0%\n- February 2027: 7.0%\n- March 2027: 40.0%\n- April 1, 2027 or later: 17.0%"
+            }
+          ],
+          "cost": 1.2927,
+          "minutes": 1.33,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46899,
+      "question_id": 47157,
+      "title": "Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46899/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T23:59:00Z",
+      "spot_scoring_time": "2026-12-02T02:28:41Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.07
+      },
+      "forecast_time": "2026-12-01T23:32:12.367626Z",
+      "scores": {
+        "peer_score": 17.836455129797717,
+        "baseline_score": 87.77805852611199,
+        "spot_peer_score": 19.173988533051062,
+        "spot_baseline_score": 89.53026213333065,
+        "coverage": 0.9804289235229848,
+        "weighted_coverage": 0.9804289235229848,
+        "relative_legacy_score": 0.19742941102690337
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1415809,
+          "run_time": "2026-12-01T23:32:16.932783Z",
+          "question_text": "Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "8.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "7.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "5.0%"
+            }
+          ],
+          "cost": 1.1651,
+          "minutes": 1.16,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46898,
+      "question_id": 47156,
+      "title": "Which chambers will have passed the FY2027 NDAA compromise by December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46898/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "Neither chamber has passed FY2027 NDAA compromise text",
+      "actual_resolve_time": "2026-12-11T23:59:00Z",
+      "spot_scoring_time": "2026-12-02T02:03:45Z",
+      "options": [
+        "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law)",
+        "The House has passed FY2027 NDAA compromise text, but the Senate has not",
+        "The Senate has passed FY2027 NDAA compromise text, but the House has not",
+        "Neither chamber has passed FY2027 NDAA compromise text"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law)": 0.08,
+          "The House has passed FY2027 NDAA compromise text, but the Senate has not": 0.3,
+          "The Senate has passed FY2027 NDAA compromise text, but the House has not": 0.03,
+          "Neither chamber has passed FY2027 NDAA compromise text": 0.59
+        }
+      },
+      "forecast_time": "2026-12-01T23:17:16.440571Z",
+      "scores": {
+        "peer_score": 29.5389711620371,
+        "baseline_score": 57.28563040168438,
+        "spot_peer_score": 32.598992525575596,
+        "spot_baseline_score": 61.93934297935582,
+        "coverage": 0.9248666137898409,
+        "weighted_coverage": 0.9248666137898409,
+        "relative_legacy_score": 0.31638287121383596
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1415531,
+          "run_time": "2026-12-01T23:17:20.290737Z",
+          "question_text": "Which chambers will have passed the FY2027 NDAA compromise by December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law): 7.0%\n- The House has passed FY2027 NDAA compromise text, but the Senate has not: 29.0%\n- The Senate has passed FY2027 NDAA compromise text, but the House has not: 3.0%\n- Neither chamber has passed FY2027 NDAA compromise text: 61.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law): 10.0%\n- The House has passed FY2027 NDAA compromise text, but the Senate has not: 30.0%\n- The Senate has passed FY2027 NDAA compromise text, but the House has not: 3.0%\n- Neither chamber has passed FY2027 NDAA compromise text: 57.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Both chambers have passed FY2027 NDAA compromise text (whether or not signed into law): 7.0%\n- The House has passed FY2027 NDAA compromise text, but the Senate has not: 31.0%\n- The Senate has passed FY2027 NDAA compromise text, but the House has not: 3.0%\n- Neither chamber has passed FY2027 NDAA compromise text: 59.0%"
+            }
+          ],
+          "cost": 1.3257,
+          "minutes": 1.39,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46897,
+      "question_id": 47155,
+      "title": "Will the United States have officially invited Ukraine to the Miami G20 Leaders' Summit before December 12, 2026?",
+      "url": "https://www.metaculus.com/questions/46897/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-12T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T23:53:13Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.13
+      },
+      "forecast_time": "2026-12-01T21:02:05.307141Z",
+      "scores": {
+        "peer_score": 16.36154704513372,
+        "baseline_score": 75.97021320593682,
+        "spot_peer_score": 17.305670041525925,
+        "spot_baseline_score": 79.90873060740036,
+        "coverage": 0.950712301753186,
+        "weighted_coverage": 0.950712301753186,
+        "relative_legacy_score": 0.1954344409139209
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1414793,
+          "run_time": "2026-12-01T21:02:09.318312Z",
+          "question_text": "Will the United States have officially invited Ukraine to the Miami G20 Leaders' Summit before December 12, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "13.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "14.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "9.0%"
+            }
+          ],
+          "cost": 1.0515,
+          "minutes": 0.96,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46896,
+      "question_id": 47154,
+      "title": "What will Bitcoin's USD price be at the close of December 11, 2026 (UTC)?",
+      "url": "https://www.metaculus.com/questions/46896/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "46930.0",
+      "actual_resolve_time": "2026-12-12T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T20:49:19Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 60596.356408874875
+      },
+      "forecast_time": "2026-12-01T18:02:12.837553Z",
+      "scores": {
+        "peer_score": -14.620514067962706,
+        "baseline_score": -78.2777590849376,
+        "spot_peer_score": -15.905542582696112,
+        "spot_baseline_score": -84.3193796817378,
+        "coverage": 0.9283483747199727,
+        "weighted_coverage": 0.9283483747199727,
+        "relative_legacy_score": -0.7560935757017112
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1414021,
+          "run_time": "2026-12-01T18:02:16.947591Z",
+          "question_text": "What will Bitcoin's USD price be at the close of December 11, 2026 (UTC)?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 53200.0\n- 20.00% chance of value below 56200.0\n- 40.00% chance of value below 59500.0\n- 60.00% chance of value below 61900.0\n- 80.00% chance of value below 65100.0\n- 90.00% chance of value below 67800.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 53300.0\n- 20.00% chance of value below 56000.0\n- 40.00% chance of value below 59300.0\n- 60.00% chance of value below 61600.0\n- 80.00% chance of value below 64900.0\n- 90.00% chance of value below 67700.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 53300.0\n- 20.00% chance of value below 56100.0\n- 40.00% chance of value below 59400.0\n- 60.00% chance of value below 61800.0\n- 80.00% chance of value below 65000.0\n- 90.00% chance of value below 67800.0"
+            }
+          ],
+          "cost": 0.896,
+          "minutes": 0.98,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46895,
+      "question_id": 47153,
+      "title": "As of December 11, 2026, will NASA report that Voyager 1 is again transmitting science or engineering data?",
+      "url": "https://www.metaculus.com/questions/46895/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-11T00:44:00Z",
+      "spot_scoring_time": "2026-12-01T19:33:09Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.06
+      },
+      "forecast_time": "2026-12-01T16:46:51.550678Z",
+      "scores": {
+        "peer_score": -90.46960722080041,
+        "baseline_score": -282.5921922580784,
+        "spot_peer_score": -99.05218798618742,
+        "spot_baseline_score": -305.88936890535683,
+        "coverage": 0.9238379001838188,
+        "weighted_coverage": 0.9238379001838188,
+        "relative_legacy_score": -1.3834841249554946
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1413181,
+          "run_time": "2026-12-01T16:46:55.504292Z",
+          "question_text": "As of December 11, 2026, will NASA report that Voyager 1 is again transmitting science or engineering data?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "7.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "6.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "5.0%"
+            }
+          ],
+          "cost": 0.8461,
+          "minutes": 0.97,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46894,
+      "question_id": 47152,
+      "title": "Will the Cleveland Browns have at least four quarterbacks on their 53-man active roster on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46894/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T21:00:00Z",
+      "spot_scoring_time": "2026-12-01T19:18:54Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.06
+      },
+      "forecast_time": "2026-12-01T16:31:56.301363Z",
+      "scores": {
+        "peer_score": 14.527488426275161,
+        "baseline_score": 84.47634579466744,
+        "spot_peer_score": 16.05071869249066,
+        "spot_baseline_score": 91.07326619029126,
+        "coverage": 0.9275646886119134,
+        "weighted_coverage": 0.9275646886119134,
+        "relative_legacy_score": 0.16663411268383746
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1412758,
+          "run_time": "2026-12-01T16:32:01.027056Z",
+          "question_text": "Will the Cleveland Browns have at least four quarterbacks on their 53-man active roster on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "7.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "5.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "6.0%"
+            }
+          ],
+          "cost": 1.015,
+          "minutes": 0.97,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46893,
+      "question_id": 47151,
+      "title": "Will Alberto Núñez Feijóo and Santiago Abascal meet in person before 12 December 2026?",
+      "url": "https://www.metaculus.com/questions/46893/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-03T12:00:00Z",
+      "spot_scoring_time": "2026-12-01T19:05:56Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.24
+      },
+      "forecast_time": "2026-12-01T16:17:16.186835Z",
+      "scores": {
+        "peer_score": -34.76513904417697,
+        "baseline_score": -99.22042865524219,
+        "spot_peer_score": -38.631513067903875,
+        "spot_baseline_score": -105.88936890535685,
+        "coverage": 0.9370197374953161,
+        "weighted_coverage": 0.9370197374953161,
+        "relative_legacy_score": -0.650728950931659
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1411948,
+          "run_time": "2026-12-01T16:17:20.647871Z",
+          "question_text": "Will Alberto Núñez Feijóo and Santiago Abascal meet in person before 12 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "24.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "24.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "32.0%"
+            }
+          ],
+          "cost": 0.9896,
+          "minutes": 1.22,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46892,
+      "question_id": 47150,
+      "title": "What will the LBMA Gold Price PM be on Friday, December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46892/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "3692.0",
+      "actual_resolve_time": "2026-12-12T00:30:00Z",
+      "spot_scoring_time": "2026-12-01T18:53:15Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 3648.3196889069227
+      },
+      "forecast_time": "2026-12-01T16:02:08.782953Z",
+      "scores": {
+        "peer_score": 6.922626776130974,
+        "baseline_score": 55.42112715127929,
+        "spot_peer_score": 7.334370347370645,
+        "spot_baseline_score": 58.30270005932891,
+        "coverage": 0.950575652497786,
+        "weighted_coverage": 0.950575652497786,
+        "relative_legacy_score": 0.16407109800103614
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1411261,
+          "run_time": "2026-12-01T16:02:13.374985Z",
+          "question_text": "What will the LBMA Gold Price PM be on Friday, December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3375.0\n- 20.00% chance of value below 3478.0\n- 40.00% chance of value below 3600.0\n- 60.00% chance of value below 3695.0\n- 80.00% chance of value below 3820.0\n- 90.00% chance of value below 3925.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3385.0\n- 20.00% chance of value below 3485.0\n- 40.00% chance of value below 3605.0\n- 60.00% chance of value below 3695.0\n- 80.00% chance of value below 3815.0\n- 90.00% chance of value below 3915.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3395.0\n- 20.00% chance of value below 3490.0\n- 40.00% chance of value below 3605.0\n- 60.00% chance of value below 3690.0\n- 80.00% chance of value below 3805.0\n- 90.00% chance of value below 3900.0"
+            }
+          ],
+          "cost": 0.7196,
+          "minutes": 0.96,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46891,
+      "question_id": 47149,
+      "title": "Will Prime Minister Tarique Rahman hold a formal dialogue meeting with Bangladesh Jamaat-e-Islami or the 11-party alliance it leads before 12 December 2026?",
+      "url": "https://www.metaculus.com/questions/46891/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T18:00:00Z",
+      "spot_scoring_time": "2026-12-01T18:53:02Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.36
+      },
+      "forecast_time": "2026-12-01T16:02:36.723754Z",
+      "scores": {
+        "peer_score": 29.94268774131622,
+        "baseline_score": 33.71915595260812,
+        "spot_peer_score": 32.10227410845069,
+        "spot_baseline_score": 35.61438102252753,
+        "coverage": 0.9467848375991541,
+        "weighted_coverage": 0.9467848375991541,
+        "relative_legacy_score": 0.41460797608992433
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1411294,
+          "run_time": "2026-12-01T16:02:40.752718Z",
+          "question_text": "Will Prime Minister Tarique Rahman hold a formal dialogue meeting with Bangladesh Jamaat-e-Islami or the 11-party alliance it leads before 12 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "36.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "36.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "32.0%"
+            }
+          ],
+          "cost": 1.0892,
+          "minutes": 1.41,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46890,
+      "question_id": 47148,
+      "title": "Will Cho Hee-dae still be exercising the duties of Chief Justice of South Korea as of December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46890/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-10T06:00:00Z",
+      "spot_scoring_time": "2026-12-01T18:36:32Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.58
+      },
+      "forecast_time": "2026-12-01T15:47:18.627198Z",
+      "scores": {
+        "peer_score": -5.805219549497633,
+        "baseline_score": -23.647841439539334,
+        "spot_peer_score": -6.432333175831254,
+        "spot_baseline_score": -25.153876699596427,
+        "coverage": 0.9401271112980667,
+        "weighted_coverage": 0.9401271112980667,
+        "relative_legacy_score": -0.13663189817232882
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1410814,
+          "run_time": "2026-12-01T15:47:23.367460Z",
+          "question_text": "Will Cho Hee-dae still be exercising the duties of Chief Justice of South Korea as of December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "60.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "57.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "58.0%"
+            }
+          ],
+          "cost": 1.2787,
+          "minutes": 1.44,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46889,
+      "question_id": 47147,
+      "title": "Will at least 10 of Quebec's 127 MNAs have taken the oath of allegiance to King Charles III by December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46889/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T23:59:00Z",
+      "spot_scoring_time": "2026-12-01T17:40:23Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.02
+      },
+      "forecast_time": "2026-12-01T14:46:43.685937Z",
+      "scores": {
+        "peer_score": 12.842728528968621,
+        "baseline_score": 93.66323272087816,
+        "spot_peer_score": 13.86358976340647,
+        "spot_baseline_score": 97.08536543404836,
+        "coverage": 0.9647513021363153,
+        "weighted_coverage": 0.9647513021363153,
+        "relative_legacy_score": 0.0830508000753387
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1410102,
+          "run_time": "2026-12-01T14:46:48.250644Z",
+          "question_text": "Will at least 10 of Quebec's 127 MNAs have taken the oath of allegiance to King Charles III by December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "2.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "1.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "2.0%"
+            }
+          ],
+          "cost": 0.6998,
+          "minutes": 0.81,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46888,
+      "question_id": 47146,
+      "title": "Will US spot bitcoin ETFs record more than $400 million in net outflows on 10 December 2026?",
+      "url": "https://www.metaculus.com/questions/46888/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T17:19:02Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.17
+      },
+      "forecast_time": "2026-12-01T14:32:26.269686Z",
+      "scores": {
+        "peer_score": 22.85849588529741,
+        "baseline_score": 67.67324530448123,
+        "spot_peer_score": 24.609686977737486,
+        "spot_baseline_score": 73.11832415721999,
+        "coverage": 0.925530584631143,
+        "weighted_coverage": 0.925530584631143,
+        "relative_legacy_score": 0.24853873130757476
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1409873,
+          "run_time": "2026-12-01T14:32:30.123869Z",
+          "question_text": "Will US spot bitcoin ETFs record more than $400 million in net outflows on 10 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "17.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "18.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "17.0%"
+            }
+          ],
+          "cost": 0.8981,
+          "minutes": 1.22,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46887,
+      "question_id": 47145,
+      "title": "What will cumulative flu vaccine uptake among adults aged 65 and over in England be in UKHSA's report published on 10 December 2026?",
+      "url": "https://www.metaculus.com/questions/46887/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "70.3",
+      "actual_resolve_time": "2026-12-10T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T15:55:27Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 69.80066551076389
+      },
+      "forecast_time": "2026-12-01T13:02:22.960152Z",
+      "scores": {
+        "peer_score": -1.3177919229028325,
+        "baseline_score": 38.500654538891666,
+        "spot_peer_score": -1.6935574137389213,
+        "spot_baseline_score": 40.042899979485654,
+        "coverage": 0.9614851711193717,
+        "weighted_coverage": 0.9614851711193717,
+        "relative_legacy_score": -0.18253531409334914
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1409054,
+          "run_time": "2026-12-01T13:02:27.089155Z",
+          "question_text": "What will cumulative flu vaccine uptake among adults aged 65 and over in England be in UKHSA's report published on 10 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 69.2\n- 20.00% chance of value below 69.4\n- 40.00% chance of value below 69.7\n- 60.00% chance of value below 69.9\n- 80.00% chance of value below 70.2\n- 90.00% chance of value below 70.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 68.95\n- 20.00% chance of value below 69.25\n- 40.00% chance of value below 69.55\n- 60.00% chance of value below 69.75\n- 80.00% chance of value below 70.05\n- 90.00% chance of value below 70.35"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 69.3\n- 20.00% chance of value below 69.5\n- 40.00% chance of value below 69.75\n- 60.00% chance of value below 69.95\n- 80.00% chance of value below 70.25\n- 90.00% chance of value below 70.55"
+            }
+          ],
+          "cost": 0.7057,
+          "minutes": 1.06,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46886,
+      "question_id": 47144,
+      "title": "How many companies will be removed from the Nasdaq-100 Index in the December 2026 annual reconstitution?",
+      "url": "https://www.metaculus.com/questions/46886/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "5.0",
+      "actual_resolve_time": "2026-12-11T21:30:00Z",
+      "spot_scoring_time": "2026-12-01T15:03:38Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 5.339322633190644
+      },
+      "forecast_time": "2026-12-01T12:18:08.437007Z",
+      "scores": {
+        "peer_score": 5.951141727982623,
+        "baseline_score": 56.530243016804675,
+        "spot_peer_score": 5.975464952019109,
+        "spot_baseline_score": 61.48574967587594,
+        "coverage": 0.9194039808379281,
+        "weighted_coverage": 0.9194039808379281,
+        "relative_legacy_score": -0.037779236385153035
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1408313,
+          "run_time": "2026-12-01T12:18:12.697324Z",
+          "question_text": "How many companies will be removed from the Nasdaq-100 Index in the December 2026 annual reconstitution?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3.0\n- 20.00% chance of value below 4.0\n- 40.00% chance of value below 4.9\n- 60.00% chance of value below 5.6\n- 80.00% chance of value below 6.3\n- 90.00% chance of value below 7.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3.5\n- 20.00% chance of value below 4.1\n- 40.00% chance of value below 5.0\n- 60.00% chance of value below 5.7\n- 80.00% chance of value below 6.8\n- 90.00% chance of value below 7.8"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3.5\n- 20.00% chance of value below 4.1\n- 40.00% chance of value below 5.0\n- 60.00% chance of value below 5.9\n- 80.00% chance of value below 6.9\n- 90.00% chance of value below 7.8"
+            }
+          ],
+          "cost": 1.9875,
+          "minutes": 2.18,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46885,
+      "question_id": 47143,
+      "title": "Will the SDNY bankruptcy court have entered an order authorizing airBaltic's Tranche 2 or Tranche 3 DIP borrowing by 11:59 p.m. ET on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46885/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-12T04:59:00Z",
+      "spot_scoring_time": "2026-12-01T15:00:49Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.49
+      },
+      "forecast_time": "2026-12-01T12:02:28.512280Z",
+      "scores": {
+        "peer_score": 39.34416350905429,
+        "baseline_score": 2.8305913171548154,
+        "spot_peer_score": 40.5692391123721,
+        "spot_baseline_score": 2.856915219677092,
+        "coverage": 0.9907859000011725,
+        "weighted_coverage": 0.9907859000011725,
+        "relative_legacy_score": 0.5915237846889431
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1407773,
+          "run_time": "2026-12-01T12:02:32.953013Z",
+          "question_text": "Will the SDNY bankruptcy court have entered an order authorizing airBaltic's Tranche 2 or Tranche 3 DIP borrowing by 11:59 p.m. ET on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "49.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "56.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "48.0%"
+            }
+          ],
+          "cost": 1.0877,
+          "minutes": 1.29,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46884,
+      "question_id": 47142,
+      "title": "Will the Assemblée nationale adopt the anti-foreign-interference bill at first reading by the end of its sitting of 11 December 2026?",
+      "url": "https://www.metaculus.com/questions/46884/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-12T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T14:32:58Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.4
+      },
+      "forecast_time": "2026-12-01T11:43:20.666008Z",
+      "scores": {
+        "peer_score": 23.965029742572458,
+        "baseline_score": 24.786935181101374,
+        "spot_peer_score": 25.03391335594754,
+        "spot_baseline_score": 26.303440583379377,
+        "coverage": 0.9423457400004069,
+        "weighted_coverage": 0.9423457400004069,
+        "relative_legacy_score": 0.293871257498146
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1407449,
+          "run_time": "2026-12-01T11:43:25.023574Z",
+          "question_text": "Will the Assemblée nationale adopt the anti-foreign-interference bill at first reading by the end of its sitting of 11 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "40.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "42.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "37.0%"
+            }
+          ],
+          "cost": 1.5651,
+          "minutes": 1.84,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46883,
+      "question_id": 47141,
+      "title": "Will Putin say at his December 10, 2026 year-end press conference that he will personally attend the G20 summit in Miami?",
+      "url": "https://www.metaculus.com/questions/46883/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-10T16:10:00Z",
+      "spot_scoring_time": "2026-12-01T13:46:24Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.08
+      },
+      "forecast_time": "2026-12-01T11:02:17.011971Z",
+      "scores": {
+        "peer_score": 4.3205703132779165,
+        "baseline_score": 80.20789027432157,
+        "spot_peer_score": 4.967273221614105,
+        "spot_baseline_score": 87.97057662822883,
+        "coverage": 0.9117581508336243,
+        "weighted_coverage": 0.9117581508336243,
+        "relative_legacy_score": 0.033620666145334335
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1407041,
+          "run_time": "2026-12-01T11:02:20.808172Z",
+          "question_text": "Will Putin say at his December 10, 2026 year-end press conference that he will personally attend the G20 summit in Miami?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "8.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "11.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "5.0%"
+            }
+          ],
+          "cost": 1.1393,
+          "minutes": 1.12,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46882,
+      "question_id": 47140,
+      "title": "What will the Coinbase WLFI/USD price be at 12:00 UTC on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46882/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "0.00675",
+      "actual_resolve_time": "2026-12-11T13:00:00Z",
+      "spot_scoring_time": "2026-12-01T12:47:13Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 0.01310743674583372
+      },
+      "forecast_time": "2026-12-01T10:02:34.787822Z",
+      "scores": {
+        "peer_score": -49.71839663820158,
+        "baseline_score": -27.065024334794863,
+        "spot_peer_score": -54.374031583358125,
+        "spot_baseline_score": -29.59060380045475,
+        "coverage": 0.9146492757399881,
+        "weighted_coverage": 0.9146492757399881,
+        "relative_legacy_score": -1.6895912558485682
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1406253,
+          "run_time": "2026-12-01T10:02:39.118370Z",
+          "question_text": "What will the Coinbase WLFI/USD price be at 12:00 UTC on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.0067\n- 20.00% chance of value below 0.0087\n- 40.00% chance of value below 0.0116\n- 60.00% chance of value below 0.0136\n- 80.00% chance of value below 0.0171\n- 90.00% chance of value below 0.0212"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.0076\n- 20.00% chance of value below 0.0097\n- 40.00% chance of value below 0.0122\n- 60.00% chance of value below 0.014\n- 80.00% chance of value below 0.0173\n- 90.00% chance of value below 0.0208"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.0069\n- 20.00% chance of value below 0.009\n- 40.00% chance of value below 0.012\n- 60.00% chance of value below 0.0141\n- 80.00% chance of value below 0.0176\n- 90.00% chance of value below 0.0215"
+            }
+          ],
+          "cost": 1.1545,
+          "minutes": 1.39,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46881,
+      "question_id": 47139,
+      "title": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
+      "url": "https://www.metaculus.com/questions/46881/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T23:59:00Z",
+      "spot_scoring_time": "2026-12-01T12:37:14Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.07
+      },
+      "forecast_time": "2026-12-01T09:46:56.727691Z",
+      "scores": {
+        "peer_score": 25.612599889093115,
+        "baseline_score": 84.69954334427759,
+        "spot_peer_score": 27.20009032856244,
+        "spot_baseline_score": 89.53026213333065,
+        "coverage": 0.9460437323208213,
+        "weighted_coverage": 0.9460437323208213,
+        "relative_legacy_score": 0.3243915968418242
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1405702,
+          "run_time": "2026-12-01T09:47:00.823095Z",
+          "question_text": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "7.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "7.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "6.0%"
+            }
+          ],
+          "cost": 1.0695,
+          "minutes": 1.07,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46880,
+      "question_id": 47138,
+      "title": "Will the bankruptcy court enter an order granting airBaltic's priming motion before December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46880/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T05:00:00Z",
+      "spot_scoring_time": "2026-12-01T12:03:03Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.29
+      },
+      "forecast_time": "2026-12-01T09:17:13.870500Z",
+      "scores": {
+        "peer_score": 39.98503654628812,
+        "baseline_score": 46.603466414021845,
+        "spot_peer_score": 43.79333920937386,
+        "spot_baseline_score": 50.58909297299573,
+        "coverage": 0.9212156944363203,
+        "weighted_coverage": 0.9212156944363203,
+        "relative_legacy_score": 0.5494958840634887
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1405028,
+          "run_time": "2026-12-01T09:17:18.442658Z",
+          "question_text": "Will the bankruptcy court enter an order granting airBaltic's priming motion before December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "35.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "29.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "27.0%"
+            }
+          ],
+          "cost": 1.0233,
+          "minutes": 1.34,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46879,
+      "question_id": 47137,
+      "title": "Will Deshaun Watson have undergone surgery on his injured left knee before December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46879/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": null,
+      "actual_resolve_time": "2026-12-01T07:50:52Z",
+      "spot_scoring_time": "2026-12-01T10:49:52Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": false,
+      "forecast": null,
+      "forecast_time": null,
+      "scores": null,
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1404036,
+          "run_time": "2026-12-01T08:02:31.258178Z",
+          "question_text": "Will Deshaun Watson have undergone surgery on his injured left knee before December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "97.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "96.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "96.0%"
+            }
+          ],
+          "cost": 0.7438,
+          "minutes": 1.31,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46877,
+      "question_id": 47135,
+      "title": "What will Argentina's dólar blue sell rate be on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46877/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "1680.0",
+      "actual_resolve_time": "2026-12-11T23:59:00Z",
+      "spot_scoring_time": "2026-12-01T10:18:34Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 1685.2314060361123
+      },
+      "forecast_time": "2026-12-01T07:32:11.804037Z",
+      "scores": {
+        "peer_score": 18.4243087471289,
+        "baseline_score": 61.91643155686935,
+        "spot_peer_score": 19.914505215403064,
+        "spot_baseline_score": 66.98901356966816,
+        "coverage": 0.9242774039727669,
+        "weighted_coverage": 0.9242774039727669,
+        "relative_legacy_score": 0.38939073947343134
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1403558,
+          "run_time": "2026-12-01T07:32:16.573847Z",
+          "question_text": "What will Argentina's dólar blue sell rate be on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1620.0\n- 20.00% chance of value below 1645.0\n- 40.00% chance of value below 1675.0\n- 60.00% chance of value below 1695.0\n- 80.00% chance of value below 1725.0\n- 90.00% chance of value below 1760.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1620.0\n- 20.00% chance of value below 1648.0\n- 40.00% chance of value below 1675.0\n- 60.00% chance of value below 1695.0\n- 80.00% chance of value below 1728.0\n- 90.00% chance of value below 1760.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1625.0\n- 20.00% chance of value below 1650.0\n- 40.00% chance of value below 1675.0\n- 60.00% chance of value below 1695.0\n- 80.00% chance of value below 1725.0\n- 90.00% chance of value below 1755.0"
+            }
+          ],
+          "cost": 1.0368,
+          "minutes": 1.12,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46875,
+      "question_id": 47133,
+      "title": "Will Norse Atlantic ASA's (OSE: NORSE) closing share price on 11 December 2026 be at or above NOK 0.020?",
+      "url": "https://www.metaculus.com/questions/46875/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-11T15:00:00Z",
+      "spot_scoring_time": "2026-12-01T09:45:43Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.7
+      },
+      "forecast_time": "2026-12-01T06:48:13.940453Z",
+      "scores": {
+        "peer_score": 64.82357277061264,
+        "baseline_score": 47.864251742793385,
+        "spot_peer_score": 62.81490134649972,
+        "spot_baseline_score": 48.542682717024164,
+        "coverage": 0.9860240321247667,
+        "weighted_coverage": 0.9860240321247667,
+        "relative_legacy_score": 0.671949508182694
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1402722,
+          "run_time": "2026-12-01T06:48:17.932643Z",
+          "question_text": "Will Norse Atlantic ASA's (OSE: NORSE) closing share price on 11 December 2026 be at or above NOK 0.020?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "70.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "70.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "76.0%"
+            }
+          ],
+          "cost": 1.8196,
+          "minutes": 2.34,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46873,
+      "question_id": 47131,
+      "title": "What will USD1's circulating supply be on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46873/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "2.097",
+      "actual_resolve_time": "2026-12-11T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T09:21:06Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 2.189495144189159
+      },
+      "forecast_time": "2026-12-01T06:32:20.989293Z",
+      "scores": {
+        "peer_score": 10.319177007776041,
+        "baseline_score": 55.62162063927252,
+        "spot_peer_score": 11.186691441528515,
+        "spot_baseline_score": 59.32966594244454,
+        "coverage": 0.9375009913797734,
+        "weighted_coverage": 0.9375009913797734,
+        "relative_legacy_score": 0.12161405470666263
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1402425,
+          "run_time": "2026-12-01T06:32:25.372900Z",
+          "question_text": "What will USD1's circulating supply be on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1.62\n- 20.00% chance of value below 1.86\n- 40.00% chance of value below 2.11\n- 60.00% chance of value below 2.27\n- 80.00% chance of value below 2.43\n- 90.00% chance of value below 2.57"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1.72\n- 20.00% chance of value below 1.92\n- 40.00% chance of value below 2.12\n- 60.00% chance of value below 2.26\n- 80.00% chance of value below 2.42\n- 90.00% chance of value below 2.56"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1.66\n- 20.00% chance of value below 1.89\n- 40.00% chance of value below 2.13\n- 60.00% chance of value below 2.27\n- 80.00% chance of value below 2.43\n- 90.00% chance of value below 2.6"
+            }
+          ],
+          "cost": 1.1224,
+          "minutes": 1.28,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46871,
+      "question_id": 47129,
+      "title": "What will the IEA's December 2026 Oil Market Report estimate for Russia's November 2026 crude oil production be?",
+      "url": "https://www.metaculus.com/questions/46871/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "8.06",
+      "actual_resolve_time": "2026-12-11T09:06:00Z",
+      "spot_scoring_time": "2026-12-01T07:12:10Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 8.52066763259995
+      },
+      "forecast_time": "2026-12-01T04:17:28.842509Z",
+      "scores": {
+        "peer_score": 15.72774470128895,
+        "baseline_score": -58.20890154406536,
+        "spot_peer_score": 16.83052962297952,
+        "spot_baseline_score": -59.97964797472033,
+        "coverage": 0.9704775454600653,
+        "weighted_coverage": 0.9704775454600653,
+        "relative_legacy_score": 0.0005533915828998806
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1401018,
+          "run_time": "2026-12-01T04:17:33.579770Z",
+          "question_text": "What will the IEA's December 2026 Oil Market Report estimate for Russia's November 2026 crude oil production be?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 8.24\n- 20.00% chance of value below 8.35\n- 40.00% chance of value below 8.5\n- 60.00% chance of value below 8.61\n- 80.00% chance of value below 8.74\n- 90.00% chance of value below 8.83"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 8.2\n- 20.00% chance of value below 8.31\n- 40.00% chance of value below 8.44\n- 60.00% chance of value below 8.54\n- 80.00% chance of value below 8.67\n- 90.00% chance of value below 8.76"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 8.23\n- 20.00% chance of value below 8.33\n- 40.00% chance of value below 8.47\n- 60.00% chance of value below 8.57\n- 80.00% chance of value below 8.69\n- 90.00% chance of value below 8.78"
+            }
+          ],
+          "cost": 1.2482,
+          "minutes": 1.55,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46869,
+      "question_id": 47127,
+      "title": "Will Swara Baby Products close above ₹111 per share on the NSE on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46869/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T10:00:00Z",
+      "spot_scoring_time": "2026-12-01T06:54:24Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.45
+      },
+      "forecast_time": "2026-12-01T04:02:48.168047Z",
+      "scores": {
+        "peer_score": -1.2019055407085506,
+        "baseline_score": 13.108455310012712,
+        "spot_peer_score": -0.5122651979237179,
+        "spot_baseline_score": 13.750352374993504,
+        "coverage": 0.9533177734304359,
+        "weighted_coverage": 0.9533177734304359,
+        "relative_legacy_score": -0.04276910913750534
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1400409,
+          "run_time": "2026-12-01T04:02:52.446001Z",
+          "question_text": "Will Swara Baby Products close above ₹111 per share on the NSE on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "46.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "44.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "45.0%"
+            }
+          ],
+          "cost": 0.9826,
+          "minutes": 1.59,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46867,
+      "question_id": 47125,
+      "title": "What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?",
+      "url": "https://www.metaculus.com/questions/46867/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "0.0",
+      "actual_resolve_time": "2026-12-11T07:00:00Z",
+      "spot_scoring_time": "2026-12-01T06:45:56Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 0.06789183793451242
+      },
+      "forecast_time": "2026-12-01T04:02:39.969778Z",
+      "scores": {
+        "peer_score": 14.132208059975389,
+        "baseline_score": 35.18195643310659,
+        "spot_peer_score": 15.689886152943705,
+        "spot_baseline_score": 38.78766407096062,
+        "coverage": 0.9070398353647302,
+        "weighted_coverage": 0.9070398353647302,
+        "relative_legacy_score": 0.27855240463950326
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1400402,
+          "run_time": "2026-12-01T04:02:44.044307Z",
+          "question_text": "What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below -0.2\n- 20.00% chance of value below -0.1\n- 40.00% chance of value below 0.03\n- 60.00% chance of value below 0.1\n- 80.00% chance of value below 0.2\n- 90.00% chance of value below 0.3"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below -0.2\n- 20.00% chance of value below -0.1\n- 40.00% chance of value below 0.0\n- 60.00% chance of value below 0.1\n- 80.00% chance of value below 0.2\n- 90.00% chance of value below 0.3"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below -0.14\n- 20.00% chance of value below -0.04\n- 40.00% chance of value below 0.06\n- 60.00% chance of value below 0.14\n- 80.00% chance of value below 0.24\n- 90.00% chance of value below 0.33"
+            }
+          ],
+          "cost": 0.9529,
+          "minutes": 1.45,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46865,
+      "question_id": 47123,
+      "title": "How many orbital launch attempts will lift off worldwide between 00:00 UTC on 10 December and 12:00 UTC on 11 December 2026?",
+      "url": "https://www.metaculus.com/questions/46865/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "1.0",
+      "actual_resolve_time": "2026-12-11T12:00:00Z",
+      "spot_scoring_time": "2026-12-01T06:33:34Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 1.6877633040032185
+      },
+      "forecast_time": "2026-12-01T03:46:53.627736Z",
+      "scores": {
+        "peer_score": 1.653806680145986,
+        "baseline_score": 38.280565889439984,
+        "spot_peer_score": 1.9263035974864384,
+        "spot_baseline_score": 41.34147216679445,
+        "coverage": 0.9259603948063319,
+        "weighted_coverage": 0.9259603948063319,
+        "relative_legacy_score": 0.0264600432789225
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1399761,
+          "run_time": "2026-12-01T03:46:57.652847Z",
+          "question_text": "How many orbital launch attempts will lift off worldwide between 00:00 UTC on 10 December and 12:00 UTC on 11 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.2\n- 20.00% chance of value below 0.9\n- 40.00% chance of value below 1.3\n- 60.00% chance of value below 2.0\n- 80.00% chance of value below 3.0\n- 90.00% chance of value below 3.8"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.2\n- 20.00% chance of value below 0.8\n- 40.00% chance of value below 1.2\n- 60.00% chance of value below 2.0\n- 80.00% chance of value below 2.9\n- 90.00% chance of value below 3.7"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.3\n- 20.00% chance of value below 0.8\n- 40.00% chance of value below 1.3\n- 60.00% chance of value below 2.0\n- 80.00% chance of value below 2.8\n- 90.00% chance of value below 3.5"
+            }
+          ],
+          "cost": 1.0366,
+          "minutes": 1.06,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46863,
+      "question_id": 47121,
+      "title": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
+      "url": "https://www.metaculus.com/questions/46863/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "Kp 2.67 or lower",
+      "actual_resolve_time": "2026-12-11T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T05:58:34Z",
+      "options": [
+        "Kp 2.67 or lower",
+        "Kp 3.00, 3.33 or 3.67",
+        "Kp 4.00, 4.33 or 4.67",
+        "Kp 5.00 or higher"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Kp 2.67 or lower": 0.43999999999999995,
+          "Kp 3.00, 3.33 or 3.67": 0.3066666666666667,
+          "Kp 4.00, 4.33 or 4.67": 0.18000000000000002,
+          "Kp 5.00 or higher": 0.07333333333333335
+        }
+      },
+      "forecast_time": "2026-12-01T03:03:36.902418Z",
+      "scores": {
+        "peer_score": 23.80166524645872,
+        "baseline_score": 39.635068807106315,
+        "spot_peer_score": 25.466310044840537,
+        "spot_baseline_score": 40.77877144312862,
+        "coverage": 0.9719534798242424,
+        "weighted_coverage": 0.9719534798242424,
+        "relative_legacy_score": 0.36951288932700255
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1398460,
+          "run_time": "2026-12-01T03:03:41.338314Z",
+          "question_text": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Kp 2.67 or lower: 44.0%\n- Kp 3.00, 3.33 or 3.67: 31.0%\n- Kp 4.00, 4.33 or 4.67: 18.0%\n- Kp 5.00 or higher: 7.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Kp 2.67 or lower: 44.0%\n- Kp 3.00, 3.33 or 3.67: 30.0%\n- Kp 4.00, 4.33 or 4.67: 18.0%\n- Kp 5.00 or higher: 8.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Kp 2.67 or lower: 44.0%\n- Kp 3.00, 3.33 or 3.67: 31.0%\n- Kp 4.00, 4.33 or 4.67: 18.0%\n- Kp 5.00 or higher: 7.0%"
+            }
+          ],
+          "cost": 0.933,
+          "minutes": 1.21,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46861,
+      "question_id": 47119,
+      "title": "Will President Lee Jae-myung's job approval rating be 42% or higher in Gallup Korea's December 11, 2026 poll?",
+      "url": "https://www.metaculus.com/questions/46861/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T12:00:00Z",
+      "spot_scoring_time": "2026-12-01T05:35:05Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.19
+      },
+      "forecast_time": "2026-12-01T02:47:12.244390Z",
+      "scores": {
+        "peer_score": 8.990128913551047,
+        "baseline_score": 64.91273690296757,
+        "spot_peer_score": 9.833651321063876,
+        "spot_baseline_score": 69.59938131099001,
+        "coverage": 0.9326625564804786,
+        "weighted_coverage": 0.9326625564804786,
+        "relative_legacy_score": 0.12693591120779912
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1397790,
+          "run_time": "2026-12-01T02:47:16.799895Z",
+          "question_text": "Will President Lee Jae-myung's job approval rating be 42% or higher in Gallup Korea's December 11, 2026 poll?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "23.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "19.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "17.0%"
+            }
+          ],
+          "cost": 1.0026,
+          "minutes": 1.11,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46859,
+      "question_id": 47117,
+      "title": "How many attack drones will Russia launch at Ukraine during the night of 10–11 December 2026, according to Ukraine's Air Force?",
+      "url": "https://www.metaculus.com/questions/46859/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "158.0",
+      "actual_resolve_time": "2026-12-11T07:30:00Z",
+      "spot_scoring_time": "2026-12-01T05:30:46Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 148.2698885407422
+      },
+      "forecast_time": "2026-12-01T02:32:17.517351Z",
+      "scores": {
+        "peer_score": 23.169173927609656,
+        "baseline_score": 79.42198044940253,
+        "spot_peer_score": 23.16542742367759,
+        "spot_baseline_score": 80.10074040943668,
+        "coverage": 0.9915261712118432,
+        "weighted_coverage": 0.9915261712118432,
+        "relative_legacy_score": 0.5357697647668355
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1397026,
+          "run_time": "2026-12-01T02:32:21.606007Z",
+          "question_text": "How many attack drones will Russia launch at Ukraine during the night of 10–11 December 2026, according to Ukraine's Air Force?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 86.0\n- 20.00% chance of value below 106.0\n- 40.00% chance of value below 135.0\n- 60.00% chance of value below 163.0\n- 80.00% chance of value below 245.0\n- 90.00% chance of value below 415.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 84.0\n- 20.00% chance of value below 106.0\n- 40.00% chance of value below 135.0\n- 60.00% chance of value below 160.0\n- 80.00% chance of value below 235.0\n- 90.00% chance of value below 425.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 86.0\n- 20.00% chance of value below 106.0\n- 40.00% chance of value below 133.0\n- 60.00% chance of value below 157.0\n- 80.00% chance of value below 212.0\n- 90.00% chance of value below 375.0"
+            }
+          ],
+          "cost": 0.9504,
+          "minutes": 1.09,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46857,
+      "question_id": 47115,
+      "title": "What will Argentina's riesgo país (JP Morgan EMBI spread) close at on December 11, 2026, according to Rava Bursátil?",
+      "url": "https://www.metaculus.com/questions/46857/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "940.0",
+      "actual_resolve_time": "2026-12-11T20:00:00Z",
+      "spot_scoring_time": "2026-12-01T05:24:11Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 965.609036838066
+      },
+      "forecast_time": "2026-12-01T02:32:47.408806Z",
+      "scores": {
+        "peer_score": 7.2576197905472535,
+        "baseline_score": 33.63282059444342,
+        "spot_peer_score": 7.715763149735881,
+        "spot_baseline_score": 35.32175244723288,
+        "coverage": 0.9521843698068899,
+        "weighted_coverage": 0.9521843698068899,
+        "relative_legacy_score": 0.15532460366381945
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1397081,
+          "run_time": "2026-12-01T02:32:51.536267Z",
+          "question_text": "What will Argentina's riesgo país (JP Morgan EMBI spread) close at on December 11, 2026, according to Rava Bursátil?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 805.0\n- 20.00% chance of value below 858.0\n- 40.00% chance of value below 938.0\n- 60.00% chance of value below 992.0\n- 80.00% chance of value below 1072.0\n- 90.00% chance of value below 1145.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 815.0\n- 20.00% chance of value below 868.0\n- 40.00% chance of value below 940.0\n- 60.00% chance of value below 992.0\n- 80.00% chance of value below 1072.0\n- 90.00% chance of value below 1140.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 830.0\n- 20.00% chance of value below 882.0\n- 40.00% chance of value below 950.0\n- 60.00% chance of value below 1000.0\n- 80.00% chance of value below 1075.0\n- 90.00% chance of value below 1145.0"
+            }
+          ],
+          "cost": 0.9488,
+          "minutes": 1.59,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46856,
+      "question_id": 47114,
+      "title": "How many earthquakes of magnitude 2.0 or greater will the USGS record within 30 km of the 28 November 2026 Manhattan Beach epicenter during 10 December 2026 (UTC)?",
+      "url": "https://www.metaculus.com/questions/46856/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "0.0",
+      "actual_resolve_time": "2026-12-11T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T05:13:49Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 0.862219871301249
+      },
+      "forecast_time": "2026-12-01T02:17:24.996666Z",
+      "scores": {
+        "peer_score": 9.884612309026936,
+        "baseline_score": 74.25397971461881,
+        "spot_peer_score": 9.97128820633447,
+        "spot_baseline_score": 75.76934318777893,
+        "coverage": 0.9800003087079081,
+        "weighted_coverage": 0.9800003087079081,
+        "relative_legacy_score": 0.07298608792648868
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1396511,
+          "run_time": "2026-12-01T02:17:29.310537Z",
+          "question_text": "How many earthquakes of magnitude 2.0 or greater will the USGS record within 30 km of the 28 November 2026 Manhattan Beach epicenter during 10 December 2026 (UTC)?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.1\n- 40.00% chance of value below 0.5\n- 60.00% chance of value below 1.0\n- 80.00% chance of value below 2.0\n- 90.00% chance of value below 3.3"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.05\n- 20.00% chance of value below 0.15\n- 40.00% chance of value below 0.6\n- 60.00% chance of value below 1.0\n- 80.00% chance of value below 2.0\n- 90.00% chance of value below 3.2"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.1\n- 40.00% chance of value below 0.4\n- 60.00% chance of value below 1.0\n- 80.00% chance of value below 2.0\n- 90.00% chance of value below 3.0"
+            }
+          ],
+          "cost": 1.3764,
+          "minutes": 1.57,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46855,
+      "question_id": 47113,
+      "title": "What will the UKHSA weekly COVID-19 hospital admission rate for England be in the surveillance report published 10 December 2026?",
+      "url": "https://www.metaculus.com/questions/46855/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "3.2",
+      "actual_resolve_time": "2026-12-10T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T04:29:46Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 3.065841570521977
+      },
+      "forecast_time": "2026-12-01T01:32:08.660948Z",
+      "scores": {
+        "peer_score": 23.6189816409092,
+        "baseline_score": 80.89070362882575,
+        "spot_peer_score": 24.213264804134038,
+        "spot_baseline_score": 81.97352030669366,
+        "coverage": 0.9867906529594348,
+        "weighted_coverage": 0.9867906529594348,
+        "relative_legacy_score": 0.6155640727774182
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1395930,
+          "run_time": "2026-12-01T01:32:13.263941Z",
+          "question_text": "What will the UKHSA weekly COVID-19 hospital admission rate for England be in the surveillance report published 10 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2.3\n- 20.00% chance of value below 2.58\n- 40.00% chance of value below 2.95\n- 60.00% chance of value below 3.25\n- 80.00% chance of value below 3.72\n- 90.00% chance of value below 4.2"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2.3\n- 20.00% chance of value below 2.58\n- 40.00% chance of value below 2.92\n- 60.00% chance of value below 3.2\n- 80.00% chance of value below 3.65\n- 90.00% chance of value below 4.1"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2.3\n- 20.00% chance of value below 2.56\n- 40.00% chance of value below 2.92\n- 60.00% chance of value below 3.2\n- 80.00% chance of value below 3.65\n- 90.00% chance of value below 4.1"
+            }
+          ],
+          "cost": 1.0033,
+          "minutes": 1.13,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46854,
+      "question_id": 47112,
+      "title": "Will the New England Patriots beat the Minnesota Vikings in their Week 14 game on December 10, 2026?",
+      "url": "https://www.metaculus.com/questions/46854/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T04:30:00Z",
+      "spot_scoring_time": "2026-12-01T03:22:40Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.55
+      },
+      "forecast_time": "2026-12-01T00:32:30.259055Z",
+      "scores": {
+        "peer_score": 2.154021499968655,
+        "baseline_score": -14.369557471554714,
+        "spot_peer_score": 2.449989596262396,
+        "spot_baseline_score": -15.200309344505014,
+        "coverage": 0.945346383805628,
+        "weighted_coverage": 0.945346383805628,
+        "relative_legacy_score": 0.11823806934825541
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1394926,
+          "run_time": "2026-12-01T00:32:34.942045Z",
+          "question_text": "Will the New England Patriots beat the Minnesota Vikings in their Week 14 game on December 10, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "54.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "55.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "55.0%"
+            }
+          ],
+          "cost": 1.0189,
+          "minutes": 1.25,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46853,
+      "question_id": 47111,
+      "title": "What will the daily international sunspot number be for 10 December 2026?",
+      "url": "https://www.metaculus.com/questions/46853/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "69.0",
+      "actual_resolve_time": "2026-12-11T12:31:00Z",
+      "spot_scoring_time": "2026-12-01T03:17:10Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 58.7404790094463
+      },
+      "forecast_time": "2026-12-01T00:33:12.899390Z",
+      "scores": {
+        "peer_score": -5.853393341357367,
+        "baseline_score": 16.42594168875636,
+        "spot_peer_score": -5.953047045634589,
+        "spot_baseline_score": 18.033786302633754,
+        "coverage": 0.9108426490757201,
+        "weighted_coverage": 0.9108426490757201,
+        "relative_legacy_score": -0.1672162348943692
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1394948,
+          "run_time": "2026-12-01T00:33:17.541668Z",
+          "question_text": "What will the daily international sunspot number be for 10 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 21.0\n- 20.00% chance of value below 32.0\n- 40.00% chance of value below 49.0\n- 60.00% chance of value below 64.0\n- 80.00% chance of value below 85.0\n- 90.00% chance of value below 103.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 24.0\n- 20.00% chance of value below 34.0\n- 40.00% chance of value below 51.0\n- 60.00% chance of value below 66.0\n- 80.00% chance of value below 88.0\n- 90.00% chance of value below 106.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 26.0\n- 20.00% chance of value below 36.0\n- 40.00% chance of value below 53.0\n- 60.00% chance of value below 67.0\n- 80.00% chance of value below 87.0\n- 90.00% chance of value below 104.0"
+            }
+          ],
+          "cost": 1.1397,
+          "minutes": 1.97,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46852,
+      "question_id": 47110,
+      "title": "Will Integris Medtech's shares close above ₹540 on their NSE listing day (11 December 2026)?",
+      "url": "https://www.metaculus.com/questions/46852/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T10:30:00Z",
+      "spot_scoring_time": "2026-12-01T03:07:43Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.36
+      },
+      "forecast_time": "2026-12-01T00:16:57.083156Z",
+      "scores": {
+        "peer_score": 9.46299073335761,
+        "baseline_score": 33.78722096328444,
+        "spot_peer_score": 10.094712347401245,
+        "spot_baseline_score": 35.61438102252753,
+        "coverage": 0.9486960040639947,
+        "weighted_coverage": 0.9486960040639947,
+        "relative_legacy_score": 0.13378622186201913
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1394307,
+          "run_time": "2026-12-01T00:17:01.772790Z",
+          "question_text": "Will Integris Medtech's shares close above ₹540 on their NSE listing day (11 December 2026)?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "37.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "36.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "36.0%"
+            }
+          ],
+          "cost": 0.873,
+          "minutes": 1.08,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46851,
+      "question_id": 47109,
+      "title": "How many combat clashes will Ukraine's General Staff report for 10 December 2026?",
+      "url": "https://www.metaculus.com/questions/46851/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "110.0",
+      "actual_resolve_time": "2026-12-11T06:00:00Z",
+      "spot_scoring_time": "2026-12-01T02:41:44Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 151.07236570699138
+      },
+      "forecast_time": "2026-11-30T23:46:48.194732Z",
+      "scores": {
+        "peer_score": -63.58827055171327,
+        "baseline_score": -70.62927400892883,
+        "spot_peer_score": -65.40339998454405,
+        "spot_baseline_score": -72.67628731818166,
+        "coverage": 0.9718338211156706,
+        "weighted_coverage": 0.9718338211156706,
+        "relative_legacy_score": -2.000052600919667
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1393377,
+          "run_time": "2026-11-30T23:46:52.636881Z",
+          "question_text": "How many combat clashes will Ukraine's General Staff report for 10 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 112.0\n- 20.00% chance of value below 127.0\n- 40.00% chance of value below 144.0\n- 60.00% chance of value below 161.0\n- 80.00% chance of value below 194.0\n- 90.00% chance of value below 236.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 108.0\n- 20.00% chance of value below 125.0\n- 40.00% chance of value below 143.0\n- 60.00% chance of value below 159.0\n- 80.00% chance of value below 190.0\n- 90.00% chance of value below 232.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 111.0\n- 20.00% chance of value below 125.0\n- 40.00% chance of value below 143.0\n- 60.00% chance of value below 159.0\n- 80.00% chance of value below 189.0\n- 90.00% chance of value below 226.0"
+            }
+          ],
+          "cost": 0.9313,
+          "minutes": 0.94,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46850,
+      "question_id": 47108,
+      "title": "Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46850/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T20:46:00Z",
+      "spot_scoring_time": "2026-12-01T02:34:38Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.39
+      },
+      "forecast_time": "2026-11-30T23:47:18.189209Z",
+      "scores": {
+        "peer_score": 5.041012982964974,
+        "baseline_score": 26.668818919467892,
+        "spot_peer_score": 5.466584656826392,
+        "spot_baseline_score": 28.688114778816153,
+        "coverage": 0.9296121102792244,
+        "weighted_coverage": 0.9296121102792244,
+        "relative_legacy_score": 0.022532922675022146
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1393402,
+          "run_time": "2026-11-30T23:47:22.069851Z",
+          "question_text": "Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "39.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "39.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "41.0%"
+            }
+          ],
+          "cost": 0.8926,
+          "minutes": 1.44,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46849,
+      "question_id": 47107,
+      "title": "What will SpaceX's (SPCX) closing price be on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46849/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "144.8",
+      "actual_resolve_time": "2026-12-11T21:00:01Z",
+      "spot_scoring_time": "2026-12-01T01:43:59Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 136.1799524236301
+      },
+      "forecast_time": "2026-11-30T22:47:00.500912Z",
+      "scores": {
+        "peer_score": 8.187549632080813,
+        "baseline_score": 38.56550189108583,
+        "spot_peer_score": 8.233211989888995,
+        "spot_baseline_score": 39.22469804536725,
+        "coverage": 0.9831943600045311,
+        "weighted_coverage": 0.9831943600045311,
+        "relative_legacy_score": 0.20851272263049783
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1392473,
+          "run_time": "2026-11-30T22:47:05.107671Z",
+          "question_text": "What will SpaceX's (SPCX) closing price be on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 115.0\n- 20.00% chance of value below 122.5\n- 40.00% chance of value below 132.0\n- 60.00% chance of value below 139.0\n- 80.00% chance of value below 148.0\n- 90.00% chance of value below 156.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 115.0\n- 20.00% chance of value below 122.5\n- 40.00% chance of value below 132.5\n- 60.00% chance of value below 140.0\n- 80.00% chance of value below 150.0\n- 90.00% chance of value below 158.5"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 115.5\n- 20.00% chance of value below 123.0\n- 40.00% chance of value below 132.3\n- 60.00% chance of value below 140.0\n- 80.00% chance of value below 150.0\n- 90.00% chance of value below 158.5"
+            }
+          ],
+          "cost": 0.9964,
+          "minutes": 1.09,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46848,
+      "question_id": 47106,
+      "title": "What will South Korea's year-over-year export growth be for December 1–10, 2026, as reported by the Korea Customs Service?",
+      "url": "https://www.metaculus.com/questions/46848/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "83.4",
+      "actual_resolve_time": "2026-12-11T00:00:00Z",
+      "spot_scoring_time": "2026-12-01T00:42:18Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 96.26047181735274
+      },
+      "forecast_time": "2026-11-30T21:48:15.058240Z",
+      "scores": {
+        "peer_score": 10.628457035642613,
+        "baseline_score": 55.025612272945516,
+        "spot_peer_score": 10.93851154477861,
+        "spot_baseline_score": 56.90701204717019,
+        "coverage": 0.9669390518577006,
+        "weighted_coverage": 0.9669390518577006,
+        "relative_legacy_score": 0.15493451150889614
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1391406,
+          "run_time": "2026-11-30T21:48:19.611633Z",
+          "question_text": "What will South Korea's year-over-year export growth be for December 1–10, 2026, as reported by the Korea Customs Service?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 79.0\n- 20.00% chance of value below 86.0\n- 40.00% chance of value below 93.5\n- 60.00% chance of value below 99.0\n- 80.00% chance of value below 106.0\n- 90.00% chance of value below 112.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 75.0\n- 20.00% chance of value below 82.5\n- 40.00% chance of value below 91.0\n- 60.00% chance of value below 97.0\n- 80.00% chance of value below 105.0\n- 90.00% chance of value below 112.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 80.0\n- 20.00% chance of value below 87.0\n- 40.00% chance of value below 95.0\n- 60.00% chance of value below 100.5\n- 80.00% chance of value below 108.0\n- 90.00% chance of value below 115.0"
+            }
+          ],
+          "cost": 1.8027,
+          "minutes": 2.32,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46847,
+      "question_id": 47105,
+      "title": "What will Brazil's IPCA month-on-month inflation be for November 2026?",
+      "url": "https://www.metaculus.com/questions/46847/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "0.36",
+      "actual_resolve_time": "2026-12-11T12:00:00Z",
+      "spot_scoring_time": "2026-12-01T00:31:50Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 0.3192040356556689
+      },
+      "forecast_time": "2026-11-30T21:47:36.275123Z",
+      "scores": {
+        "peer_score": 22.488584824816495,
+        "baseline_score": 44.77630252999539,
+        "spot_peer_score": 24.99404265695703,
+        "spot_baseline_score": 49.07627048192316,
+        "coverage": 0.9123819330665803,
+        "weighted_coverage": 0.9123819330665803,
+        "relative_legacy_score": 0.5802124399449861
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1391388,
+          "run_time": "2026-11-30T21:47:40.464860Z",
+          "question_text": "What will Brazil's IPCA month-on-month inflation be for November 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.18\n- 20.00% chance of value below 0.23\n- 40.00% chance of value below 0.28\n- 60.00% chance of value below 0.32\n- 80.00% chance of value below 0.37\n- 90.00% chance of value below 0.42"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.19\n- 20.00% chance of value below 0.24\n- 40.00% chance of value below 0.3\n- 60.00% chance of value below 0.34\n- 80.00% chance of value below 0.4\n- 90.00% chance of value below 0.45"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.19\n- 20.00% chance of value below 0.24\n- 40.00% chance of value below 0.3\n- 60.00% chance of value below 0.34\n- 80.00% chance of value below 0.39\n- 90.00% chance of value below 0.44"
+            }
+          ],
+          "cost": 1.1982,
+          "minutes": 1.68,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46846,
+      "question_id": 47104,
+      "title": "How many of the seven Centre Party MPs who voted against Ulf Kristersson on 30 November 2026 will no longer be listed as Centre Party members in the Riksdag on 11 December 2026?",
+      "url": "https://www.metaculus.com/questions/46846/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "0.0",
+      "actual_resolve_time": "2026-12-11T22:59:00Z",
+      "spot_scoring_time": "2026-11-30T23:31:19Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 0.34667194425511916
+      },
+      "forecast_time": "2026-11-30T20:46:56.640448Z",
+      "scores": {
+        "peer_score": 13.32112104365379,
+        "baseline_score": 70.89650013459213,
+        "spot_peer_score": 14.476882134557284,
+        "spot_baseline_score": 77.63681677023972,
+        "coverage": 0.9131814399913508,
+        "weighted_coverage": 0.9131814399913508,
+        "relative_legacy_score": 0.21518876305911266
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1389795,
+          "run_time": "2026-11-30T20:47:00.604137Z",
+          "question_text": "How many of the seven Centre Party MPs who voted against Ulf Kristersson on 30 November 2026 will no longer be listed as Centre Party members in the Riksdag on 11 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.02\n- 40.00% chance of value below 0.1\n- 60.00% chance of value below 0.4\n- 80.00% chance of value below 1.0\n- 90.00% chance of value below 2.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.02\n- 40.00% chance of value below 0.1\n- 60.00% chance of value below 0.5\n- 80.00% chance of value below 1.0\n- 90.00% chance of value below 2.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 0.0\n- 20.00% chance of value below 0.03\n- 40.00% chance of value below 0.15\n- 60.00% chance of value below 0.5\n- 80.00% chance of value below 1.0\n- 90.00% chance of value below 2.0"
+            }
+          ],
+          "cost": 1.1647,
+          "minutes": 1.13,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46845,
+      "question_id": 47103,
+      "title": "What percentage of California's area will the U.S. Drought Monitor map released on December 10, 2026 show as abnormally dry or in drought (D0–D4)?",
+      "url": "https://www.metaculus.com/questions/46845/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "19.6",
+      "actual_resolve_time": "2026-12-10T12:00:00Z",
+      "spot_scoring_time": "2026-11-30T23:03:20Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 16.934624291972433
+      },
+      "forecast_time": "2026-11-30T20:17:00.927341Z",
+      "scores": {
+        "peer_score": -0.2534155882474781,
+        "baseline_score": 51.30012853254387,
+        "spot_peer_score": -0.44923323831898254,
+        "spot_baseline_score": 55.52032809891625,
+        "coverage": 0.9239882091681162,
+        "weighted_coverage": 0.9239882091681162,
+        "relative_legacy_score": -0.16590017573862675
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1388827,
+          "run_time": "2026-11-30T20:17:05.526289Z",
+          "question_text": "What percentage of California's area will the U.S. Drought Monitor map released on December 10, 2026 show as abnormally dry or in drought (D0–D4)?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 4.5\n- 20.00% chance of value below 9.0\n- 40.00% chance of value below 15.5\n- 60.00% chance of value below 21.0\n- 80.00% chance of value below 27.5\n- 90.00% chance of value below 32.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 4.0\n- 20.00% chance of value below 8.0\n- 40.00% chance of value below 14.0\n- 60.00% chance of value below 19.5\n- 80.00% chance of value below 26.0\n- 90.00% chance of value below 30.5"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2.5\n- 20.00% chance of value below 6.5\n- 40.00% chance of value below 12.5\n- 60.00% chance of value below 18.0\n- 80.00% chance of value below 25.5\n- 90.00% chance of value below 31.5"
+            }
+          ],
+          "cost": 1.0964,
+          "minutes": 1.19,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46844,
+      "question_id": 47102,
+      "title": "What will Bolivia's official exchange rate (BCB TCO, Bs/USD) be on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46844/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "12.0",
+      "actual_resolve_time": "2026-12-11T12:00:00Z",
+      "spot_scoring_time": "2026-11-30T22:35:32Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 11.909900429295153
+      },
+      "forecast_time": "2026-11-30T19:47:00.495700Z",
+      "scores": {
+        "peer_score": 2.4999735528257565,
+        "baseline_score": 22.566688629443053,
+        "spot_peer_score": 2.669553490720913,
+        "spot_baseline_score": 24.103261983991146,
+        "coverage": 0.9362503981590274,
+        "weighted_coverage": 0.9362503981590274,
+        "relative_legacy_score": 0.021844386690196976
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1387103,
+          "run_time": "2026-11-30T19:47:04.618973Z",
+          "question_text": "What will Bolivia's official exchange rate (BCB TCO, Bs/USD) be on December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 11.66\n- 20.00% chance of value below 11.76\n- 40.00% chance of value below 11.87\n- 60.00% chance of value below 11.95\n- 80.00% chance of value below 12.07\n- 90.00% chance of value below 12.19"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 11.68\n- 20.00% chance of value below 11.77\n- 40.00% chance of value below 11.88\n- 60.00% chance of value below 11.95\n- 80.00% chance of value below 12.06\n- 90.00% chance of value below 12.17"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 11.68\n- 20.00% chance of value below 11.77\n- 40.00% chance of value below 11.87\n- 60.00% chance of value below 11.95\n- 80.00% chance of value below 12.05\n- 90.00% chance of value below 12.15"
+            }
+          ],
+          "cost": 1.1253,
+          "minutes": 1.14,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46843,
+      "question_id": 47101,
+      "title": "Will Kyrgyzstan's CEC have officially registered at least one presidential candidate before 11 December 2026?",
+      "url": "https://www.metaculus.com/questions/46843/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-10T18:00:00Z",
+      "spot_scoring_time": "2026-11-30T22:34:10Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.6
+      },
+      "forecast_time": "2026-11-30T19:48:06.825993Z",
+      "scores": {
+        "peer_score": -7.818421933899816,
+        "baseline_score": -29.69838543597351,
+        "spot_peer_score": -8.468726344142711,
+        "spot_baseline_score": -32.19280948873623,
+        "coverage": 0.9225161117536052,
+        "weighted_coverage": 0.9225161117536052,
+        "relative_legacy_score": -0.2730504304034268
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1387153,
+          "run_time": "2026-11-30T19:48:11.285143Z",
+          "question_text": "Will Kyrgyzstan's CEC have officially registered at least one presidential candidate before 11 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "60.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "62.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "57.0%"
+            }
+          ],
+          "cost": 1.428,
+          "minutes": 2.26,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46842,
+      "question_id": 47100,
+      "title": "Will the Houthis claim or be reported to have attacked a Saudi Red Sea port between 10 and 11 December 2026?",
+      "url": "https://www.metaculus.com/questions/46842/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T23:59:00Z",
+      "spot_scoring_time": "2026-11-30T22:26:40Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.44
+      },
+      "forecast_time": "2026-11-30T19:32:42.933374Z",
+      "scores": {
+        "peer_score": 9.739566813613123,
+        "baseline_score": 15.80043668624733,
+        "spot_peer_score": 10.512181303678874,
+        "spot_baseline_score": 16.349873228287958,
+        "coverage": 0.966395057969623,
+        "weighted_coverage": 0.966395057969623,
+        "relative_legacy_score": 0.07542559628972721
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1386453,
+          "run_time": "2026-11-30T19:32:47.741169Z",
+          "question_text": "Will the Houthis claim or be reported to have attacked a Saudi Red Sea port between 10 and 11 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "44.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "44.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "46.0%"
+            }
+          ],
+          "cost": 1.3293,
+          "minutes": 1.47,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46841,
+      "question_id": 47099,
+      "title": "How many cumulative confirmed Ebola cases will DR Congo's INSP report for 9 December 2026?",
+      "url": "https://www.metaculus.com/questions/46841/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "13037.0",
+      "actual_resolve_time": "2026-12-11T00:00:00Z",
+      "spot_scoring_time": "2026-11-30T22:06:36Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 13109.76592620223
+      },
+      "forecast_time": "2026-11-30T19:16:54.717478Z",
+      "scores": {
+        "peer_score": 19.124948823531707,
+        "baseline_score": 65.93652497161615,
+        "spot_peer_score": 19.548757218943848,
+        "spot_baseline_score": 69.94349367648694,
+        "coverage": 0.9427113446262148,
+        "weighted_coverage": 0.9427113446262148,
+        "relative_legacy_score": 0.22241473825983554
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1384713,
+          "run_time": "2026-11-30T19:16:58.801593Z",
+          "question_text": "How many cumulative confirmed Ebola cases will DR Congo's INSP report for 9 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 12950.0\n- 20.00% chance of value below 13015.0\n- 40.00% chance of value below 13085.0\n- 60.00% chance of value below 13135.0\n- 80.00% chance of value below 13215.0\n- 90.00% chance of value below 13295.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 12950.0\n- 20.00% chance of value below 13015.0\n- 40.00% chance of value below 13085.0\n- 60.00% chance of value below 13135.0\n- 80.00% chance of value below 13210.0\n- 90.00% chance of value below 13290.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 12925.0\n- 20.00% chance of value below 12995.0\n- 40.00% chance of value below 13065.0\n- 60.00% chance of value below 13115.0\n- 80.00% chance of value below 13190.0\n- 90.00% chance of value below 13275.0"
+            }
+          ],
+          "cost": 0.9178,
+          "minutes": 1.05,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46840,
+      "question_id": 47098,
+      "title": "Will Oracle's 5-year CDS spread be at or above 400 basis points on 10 December 2026?",
+      "url": "https://www.metaculus.com/questions/46840/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-11T00:00:00Z",
+      "spot_scoring_time": "2026-11-30T21:52:34Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.17
+      },
+      "forecast_time": "2026-11-30T19:02:13.420756Z",
+      "scores": {
+        "peer_score": 22.258726570064606,
+        "baseline_score": 69.19552094721453,
+        "spot_peer_score": 23.711105918747954,
+        "spot_baseline_score": 73.11832415721999,
+        "coverage": 0.9463499299905914,
+        "weighted_coverage": 0.9463499299905914,
+        "relative_legacy_score": 0.24512603067136748
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1383939,
+          "run_time": "2026-11-30T19:02:17.571041Z",
+          "question_text": "Will Oracle's 5-year CDS spread be at or above 400 basis points on 10 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "18.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "17.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "17.0%"
+            }
+          ],
+          "cost": 1.0977,
+          "minutes": 1.07,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46839,
+      "question_id": 47097,
+      "title": "What will be the highest report number in the IACR ePrint 2026 archive published before December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46839/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "3229.0",
+      "actual_resolve_time": "2026-12-13T00:00:00Z",
+      "spot_scoring_time": "2026-11-30T21:50:05Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 3247.6891111953005
+      },
+      "forecast_time": "2026-11-30T19:03:02.254341Z",
+      "scores": {
+        "peer_score": 13.517489363441582,
+        "baseline_score": 44.417152374033286,
+        "spot_peer_score": 14.53549488140593,
+        "spot_baseline_score": 47.861660063517576,
+        "coverage": 0.928032005473419,
+        "weighted_coverage": 0.928032005473419,
+        "relative_legacy_score": 0.24943092187079918
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1383989,
+          "run_time": "2026-11-30T19:03:06.912526Z",
+          "question_text": "What will be the highest report number in the IACR ePrint 2026 archive published before December 11, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3200.0\n- 20.00% chance of value below 3218.0\n- 40.00% chance of value below 3239.0\n- 60.00% chance of value below 3255.0\n- 80.00% chance of value below 3277.0\n- 90.00% chance of value below 3296.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3198.0\n- 20.00% chance of value below 3217.0\n- 40.00% chance of value below 3239.0\n- 60.00% chance of value below 3256.0\n- 80.00% chance of value below 3279.0\n- 90.00% chance of value below 3300.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 3208.0\n- 20.00% chance of value below 3224.0\n- 40.00% chance of value below 3243.0\n- 60.00% chance of value below 3258.0\n- 80.00% chance of value below 3278.0\n- 90.00% chance of value below 3297.0"
+            }
+          ],
+          "cost": 1.1198,
+          "minutes": 1.88,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46838,
+      "question_id": 47096,
+      "title": "What will be the overall bid-to-cover ratio of Spain's Bonos y Obligaciones auction on 10 December 2026?",
+      "url": "https://www.metaculus.com/questions/46838/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "2.03",
+      "actual_resolve_time": "2026-12-10T11:00:00Z",
+      "spot_scoring_time": "2026-11-30T21:37:45Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 2.055729783868586
+      },
+      "forecast_time": "2026-11-30T18:47:02.116594Z",
+      "scores": {
+        "peer_score": 8.760683278606669,
+        "baseline_score": 50.08595661645399,
+        "spot_peer_score": 9.234856007028881,
+        "spot_baseline_score": 52.81016194569431,
+        "coverage": 0.9484151301781337,
+        "weighted_coverage": 0.9484151301781337,
+        "relative_legacy_score": 0.143135977652503
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1383041,
+          "run_time": "2026-11-30T18:47:06.791029Z",
+          "question_text": "What will be the overall bid-to-cover ratio of Spain's Bonos y Obligaciones auction on 10 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1.71\n- 20.00% chance of value below 1.83\n- 40.00% chance of value below 1.99\n- 60.00% chance of value below 2.11\n- 80.00% chance of value below 2.3\n- 90.00% chance of value below 2.47"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1.71\n- 20.00% chance of value below 1.84\n- 40.00% chance of value below 2.02\n- 60.00% chance of value below 2.16\n- 80.00% chance of value below 2.38\n- 90.00% chance of value below 2.58"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 1.7\n- 20.00% chance of value below 1.82\n- 40.00% chance of value below 1.99\n- 60.00% chance of value below 2.12\n- 80.00% chance of value below 2.32\n- 90.00% chance of value below 2.5"
+            }
+          ],
+          "cost": 1.132,
+          "minutes": 1.15,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46837,
+      "question_id": 47095,
+      "title": "What will the U.S. federal budget deficit for November 2026 be, as reported in the Monthly Treasury Statement (in billions of dollars)?",
+      "url": "https://www.metaculus.com/questions/46837/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "182.6",
+      "actual_resolve_time": "2026-12-10T19:00:00Z",
+      "spot_scoring_time": "2026-11-30T21:29:08Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 215.14198261641434
+      },
+      "forecast_time": "2026-11-30T18:34:13.893032Z",
+      "scores": {
+        "peer_score": 37.272483632880245,
+        "baseline_score": 45.00076457091048,
+        "spot_peer_score": 37.45333405097089,
+        "spot_baseline_score": 46.31249317843423,
+        "coverage": 0.9716765711042614,
+        "weighted_coverage": 0.9716765711042614,
+        "relative_legacy_score": 0.2042451849315163
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1382457,
+          "run_time": "2026-11-30T18:34:18.330743Z",
+          "question_text": "What will the U.S. federal budget deficit for November 2026 be, as reported in the Monthly Treasury Statement (in billions of dollars)?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 183.0\n- 20.00% chance of value below 196.0\n- 40.00% chance of value below 212.0\n- 60.00% chance of value below 226.0\n- 80.00% chance of value below 244.0\n- 90.00% chance of value below 261.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 181.0\n- 20.00% chance of value below 194.0\n- 40.00% chance of value below 209.0\n- 60.00% chance of value below 221.0\n- 80.00% chance of value below 239.0\n- 90.00% chance of value below 255.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 177.0\n- 20.00% chance of value below 189.0\n- 40.00% chance of value below 203.0\n- 60.00% chance of value below 214.0\n- 80.00% chance of value below 230.0\n- 90.00% chance of value below 245.0"
+            }
+          ],
+          "cost": 2.3116,
+          "minutes": 3.14,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46836,
+      "question_id": 47094,
+      "title": "Will any of SCB's headline November 2026 CPIF or CPIF-XE figures differ from the 4 December flash estimate?",
+      "url": "https://www.metaculus.com/questions/46836/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-11T07:00:00Z",
+      "spot_scoring_time": "2026-11-30T21:23:01Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.3
+      },
+      "forecast_time": "2026-11-30T18:32:58.579403Z",
+      "scores": {
+        "peer_score": 6.831506395874819,
+        "baseline_score": -69.61882367831447,
+        "spot_peer_score": 7.075888697790105,
+        "spot_baseline_score": -73.69655941662063,
+        "coverage": 0.9446685738033722,
+        "weighted_coverage": 0.9446685738033722,
+        "relative_legacy_score": 0.011674068766496595
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1382373,
+          "run_time": "2026-11-30T18:33:03.158092Z",
+          "question_text": "Will any of SCB's headline November 2026 CPIF or CPIF-XE figures differ from the 4 December flash estimate?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "30.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "27.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "32.0%"
+            }
+          ],
+          "cost": 1.2557,
+          "minutes": 1.9,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46835,
+      "question_id": 47093,
+      "title": "How many cumulative suspected meningitis cases in Gaza since 1 October 2026 will OCHA's most recent situation report published before 12 December 2026 report?",
+      "url": "https://www.metaculus.com/questions/46835/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "692.0",
+      "actual_resolve_time": "2026-12-12T00:00:00Z",
+      "spot_scoring_time": "2026-11-30T21:19:42Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 837.6350574596079
+      },
+      "forecast_time": "2026-11-30T18:33:20.107452Z",
+      "scores": {
+        "peer_score": -19.181283920591284,
+        "baseline_score": -38.01895838871069,
+        "spot_peer_score": -21.032847261716455,
+        "spot_baseline_score": -41.13495999081651,
+        "coverage": 0.924249310007802,
+        "weighted_coverage": 0.924249310007802,
+        "relative_legacy_score": -3.3913621380637533
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1382396,
+          "run_time": "2026-11-30T18:33:24.619827Z",
+          "question_text": "How many cumulative suspected meningitis cases in Gaza since 1 October 2026 will OCHA's most recent situation report published before 12 December 2026 report?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 715.0\n- 20.00% chance of value below 772.0\n- 40.00% chance of value below 812.0\n- 60.00% chance of value below 862.0\n- 80.00% chance of value below 898.0\n- 90.00% chance of value below 938.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 694.0\n- 20.00% chance of value below 768.0\n- 40.00% chance of value below 803.0\n- 60.00% chance of value below 850.0\n- 80.00% chance of value below 887.0\n- 90.00% chance of value below 925.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 742.0\n- 20.00% chance of value below 780.0\n- 40.00% chance of value below 822.0\n- 60.00% chance of value below 860.0\n- 80.00% chance of value below 895.0\n- 90.00% chance of value below 930.0"
+            }
+          ],
+          "cost": 1.1871,
+          "minutes": 2.25,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46834,
+      "question_id": 47092,
+      "title": "How many Russian attacks will Ukraine's General Staff report in total in the Kostiantynivka sector for 10–11 December 2026?",
+      "url": "https://www.metaculus.com/questions/46834/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "17.0",
+      "actual_resolve_time": "2026-12-12T06:00:00Z",
+      "spot_scoring_time": "2026-11-30T21:03:25Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 27.996439877028685
+      },
+      "forecast_time": "2026-11-30T18:16:46.542997Z",
+      "scores": {
+        "peer_score": -1.5801490256602249,
+        "baseline_score": -8.773899119397527,
+        "spot_peer_score": -1.8248455343179457,
+        "spot_baseline_score": -9.4772733892796,
+        "coverage": 0.9257830558441302,
+        "weighted_coverage": 0.9257830558441302,
+        "relative_legacy_score": -0.21658136092949912
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1381471,
+          "run_time": "2026-11-30T18:16:50.972130Z",
+          "question_text": "How many Russian attacks will Ukraine's General Staff report in total in the Kostiantynivka sector for 10–11 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 17.0\n- 20.00% chance of value below 21.0\n- 40.00% chance of value below 25.5\n- 60.00% chance of value below 29.5\n- 80.00% chance of value below 35.0\n- 90.00% chance of value below 40.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 16.0\n- 20.00% chance of value below 20.5\n- 40.00% chance of value below 26.0\n- 60.00% chance of value below 30.0\n- 80.00% chance of value below 36.0\n- 90.00% chance of value below 42.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 18.0\n- 20.00% chance of value below 22.0\n- 40.00% chance of value below 26.0\n- 60.00% chance of value below 30.0\n- 80.00% chance of value below 35.0\n- 90.00% chance of value below 40.0"
+            }
+          ],
+          "cost": 0.7815,
+          "minutes": 0.92,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46833,
+      "question_id": 47091,
+      "title": "What will the Tehran free-market US dollar sell rate be, in rials, on 10 December 2026?",
+      "url": "https://www.metaculus.com/questions/46833/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "2939000.0",
+      "actual_resolve_time": "2026-12-11T00:00:00Z",
+      "spot_scoring_time": "2026-11-30T20:48:53Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 3033517.588794146
+      },
+      "forecast_time": "2026-11-30T18:02:24.811947Z",
+      "scores": {
+        "peer_score": 30.000553944631026,
+        "baseline_score": 75.57484121132585,
+        "spot_peer_score": 32.71381412387644,
+        "spot_baseline_score": 81.71735261291327,
+        "coverage": 0.9248322271196928,
+        "weighted_coverage": 0.9248322271196928,
+        "relative_legacy_score": 0.789888117757021
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1380874,
+          "run_time": "2026-11-30T18:02:29.580522Z",
+          "question_text": "What will the Tehran free-market US dollar sell rate be, in rials, on 10 December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2830000.0\n- 20.00% chance of value below 2915000.0\n- 40.00% chance of value below 3005000.0\n- 60.00% chance of value below 3075000.0\n- 80.00% chance of value below 3195000.0\n- 90.00% chance of value below 3310000.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2800000.0\n- 20.00% chance of value below 2895000.0\n- 40.00% chance of value below 2995000.0\n- 60.00% chance of value below 3070000.0\n- 80.00% chance of value below 3215000.0\n- 90.00% chance of value below 3360000.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2830000.0\n- 20.00% chance of value below 2915000.0\n- 40.00% chance of value below 3000000.0\n- 60.00% chance of value below 3060000.0\n- 80.00% chance of value below 3185000.0\n- 90.00% chance of value below 3320000.0"
+            }
+          ],
+          "cost": 0.9785,
+          "minutes": 1.18,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46832,
+      "question_id": 47090,
+      "title": "What will the high yield be at the U.S. Treasury's 30-year bond reopening auction on December 10, 2026?",
+      "url": "https://www.metaculus.com/questions/46832/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "5.3",
+      "actual_resolve_time": "2026-12-10T18:05:00Z",
+      "spot_scoring_time": "2026-11-30T20:48:26Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 5.313287912533902
+      },
+      "forecast_time": "2026-11-30T18:03:09.721628Z",
+      "scores": {
+        "peer_score": 1.9989183549404659,
+        "baseline_score": 33.26081198108631,
+        "spot_peer_score": 2.2742281283593657,
+        "spot_baseline_score": 36.22495818675724,
+        "coverage": 0.9181739233379013,
+        "weighted_coverage": 0.9181739233379013,
+        "relative_legacy_score": 0.017426209078895614
+      },
+      "project_id": 33204,
+      "project_slug": "minibench-2026-11-30",
+      "project_name": "MiniBench - 2026-11-30",
+      "traces": [
+        {
+          "comment_id": 1380912,
+          "run_time": "2026-11-30T18:03:13.955976Z",
+          "question_text": "What will the high yield be at the U.S. Treasury's 30-year bond reopening auction on December 10, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 5.07\n- 20.00% chance of value below 5.16\n- 40.00% chance of value below 5.27\n- 60.00% chance of value below 5.355\n- 80.00% chance of value below 5.47\n- 90.00% chance of value below 5.56"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 5.09\n- 20.00% chance of value below 5.17\n- 40.00% chance of value below 5.27\n- 60.00% chance of value below 5.35\n- 80.00% chance of value below 5.46\n- 90.00% chance of value below 5.55"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 5.1\n- 20.00% chance of value below 5.175\n- 40.00% chance of value below 5.275\n- 60.00% chance of value below 5.35\n- 80.00% chance of value below 5.455\n- 90.00% chance of value below 5.54"
+            }
+          ],
+          "cost": 1.0333,
+          "minutes": 1.93,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46814,
+      "question_id": 47072,
+      "title": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
+      "url": "https://www.metaculus.com/questions/46814/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "Zero",
+      "actual_resolve_time": "2026-12-11T17:41:00Z",
+      "spot_scoring_time": "2026-12-04T00:00:00Z",
+      "options": [
+        "Zero",
+        "One",
+        "Two",
+        "Three",
+        "Four or more"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Zero": 0.5833333333333333,
+          "One": 0.24333333333333335,
+          "Two": 0.10666666666666669,
+          "Three": 0.046666666666666676,
+          "Four or more": 0.020000000000000004
+        }
+      },
+      "forecast_time": "2026-12-03T21:02:25.379277Z",
+      "scores": {
+        "peer_score": 34.59861651521677,
+        "baseline_score": 65.61496684171185,
+        "spot_peer_score": 35.6008937817949,
+        "spot_baseline_score": 66.51026444893961,
+        "coverage": 0.986538955834177,
+        "weighted_coverage": 0.986538955834177,
+        "relative_legacy_score": 0.2947193176998451
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1425031,
+          "run_time": "2026-12-03T21:02:30.032605Z",
+          "question_text": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Zero: 57.0%\n- One: 25.0%\n- Two: 11.0%\n- Three: 5.0%\n- Four or more: 2.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Zero: 60.0%\n- One: 24.0%\n- Two: 10.0%\n- Three: 4.0%\n- Four or more: 2.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Zero: 58.0%\n- One: 24.0%\n- Two: 11.0%\n- Three: 5.0%\n- Four or more: 2.0%"
+            }
+          ],
+          "cost": 1.0733,
+          "minutes": 1.27,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46813,
+      "question_id": 47071,
+      "title": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
+      "url": "https://www.metaculus.com/questions/46813/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "3",
+      "actual_resolve_time": "2026-12-08T19:31:00Z",
+      "spot_scoring_time": "2026-12-02T21:00:00Z",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "0": 0.004333333333333334,
+          "1": 0.016666666666666666,
+          "2": 0.09833333333333334,
+          "3": 0.29,
+          "4": 0.3883333333333334,
+          "5": 0.18899999999999997,
+          "6": 0.013333333333333334
+        }
+      },
+      "forecast_time": "2026-12-02T18:02:27.964090Z",
+      "scores": {
+        "peer_score": 3.1968401873754764,
+        "baseline_score": 35.8873422231221,
+        "spot_peer_score": 3.590804729732034,
+        "spot_baseline_score": 36.385842038874614,
+        "coverage": 0.9862996212862151,
+        "weighted_coverage": 0.9862996212862151,
+        "relative_legacy_score": -0.157186010514733
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1420665,
+          "run_time": "2026-12-02T18:02:32.018660Z",
+          "question_text": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- 0: 0.4%\n- 1: 1.6%\n- 2: 10.0%\n- 3: 29.5%\n- 4: 38.5%\n- 5: 18.5%\n- 6: 1.5%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- 0: 0.5%\n- 1: 2.0%\n- 2: 10.0%\n- 3: 28.0%\n- 4: 38.5%\n- 5: 19.5%\n- 6: 1.5%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- 0: 0.4%\n- 1: 1.4%\n- 2: 9.5%\n- 3: 29.5%\n- 4: 39.5%\n- 5: 18.7%\n- 6: 1.0%"
+            }
+          ],
+          "cost": 1.2087,
+          "minutes": 1.26,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46804,
+      "question_id": 47065,
+      "title": "How many awards will Grand Theft Auto VI win at The Game Awards 2026?",
+      "url": "https://www.metaculus.com/questions/46804/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "7",
+      "actual_resolve_time": "2026-12-11T18:18:00Z",
+      "spot_scoring_time": "2026-12-05T18:00:00Z",
+      "options": [
+        "Less than 4",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Less than 4": 0.05666666666666667,
+          "4": 0.12666666666666668,
+          "5": 0.23666666666666666,
+          "6": 0.2966666666666665,
+          "7": 0.22000000000000006,
+          "8": 0.06333333333333334
+        }
+      },
+      "forecast_time": "2026-12-05T15:03:24.099789Z",
+      "scores": {
+        "peer_score": 21.675096693070007,
+        "baseline_score": 15.202097213044675,
+        "spot_peer_score": 22.631989386982987,
+        "spot_baseline_score": 15.494922246337671,
+        "coverage": 0.9811018713977606,
+        "weighted_coverage": 0.9811018713977606,
+        "relative_legacy_score": 0.17236911841339192
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1439117,
+          "run_time": "2026-12-05T15:03:28.581031Z",
+          "question_text": "How many awards will Grand Theft Auto VI win at The Game Awards 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Less than 4: 6.0%\n- 4: 13.0%\n- 5: 24.0%\n- 6: 29.0%\n- 7: 22.0%\n- 8: 6.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Less than 4: 4.0%\n- 4: 10.0%\n- 5: 22.0%\n- 6: 31.0%\n- 7: 25.0%\n- 8: 8.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Less than 4: 7.0%\n- 4: 15.0%\n- 5: 25.0%\n- 6: 29.0%\n- 7: 19.0%\n- 8: 5.0%"
+            }
+          ],
+          "cost": 2.0354,
+          "minutes": 2.25,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46803,
+      "question_id": 47064,
+      "title": "Who will win the 2026 NBA Cup?",
+      "url": "https://www.metaculus.com/questions/46803/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "Boston Celtics",
+      "actual_resolve_time": "2026-12-12T19:42:00Z",
+      "spot_scoring_time": "2026-12-05T18:00:00Z",
+      "options": [
+        "Boston Celtics",
+        "Dallas Mavericks",
+        "Minnesota Timberwolves",
+        "Orlando Magic",
+        "Philadelphia 76ers",
+        "San Antonio Spurs",
+        "Another team"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Boston Celtics": 0.17,
+          "Dallas Mavericks": 0.0033333333333333335,
+          "Minnesota Timberwolves": 0.0030000000000000005,
+          "Orlando Magic": 0.0030000000000000005,
+          "Philadelphia 76ers": 0.0033333333333333335,
+          "San Antonio Spurs": 0.4116666666666666,
+          "Another team": 0.4056666666666667
+        }
+      },
+      "forecast_time": "2026-12-05T15:03:12.120771Z",
+      "scores": {
+        "peer_score": 15.357947921950549,
+        "baseline_score": 8.78040842414466,
+        "spot_peer_score": 15.747315877622,
+        "spot_baseline_score": 8.9394316180471,
+        "coverage": 0.9822110397285886,
+        "weighted_coverage": 0.9822110397285886,
+        "relative_legacy_score": 0.10563067797695874
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1439109,
+          "run_time": "2026-12-05T15:03:16.684863Z",
+          "question_text": "Who will win the 2026 NBA Cup?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Boston Celtics: 16.0%\n- Dallas Mavericks: 0.3%\n- Minnesota Timberwolves: 0.3%\n- Orlando Magic: 0.3%\n- Philadelphia 76ers: 0.3%\n- San Antonio Spurs: 41.0%\n- Another team: 41.8%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Boston Celtics: 17.0%\n- Dallas Mavericks: 0.3%\n- Minnesota Timberwolves: 0.3%\n- Orlando Magic: 0.3%\n- Philadelphia 76ers: 0.3%\n- San Antonio Spurs: 41.5%\n- Another team: 40.3%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Boston Celtics: 18.0%\n- Dallas Mavericks: 0.4%\n- Minnesota Timberwolves: 0.3%\n- Orlando Magic: 0.3%\n- Philadelphia 76ers: 0.4%\n- San Antonio Spurs: 41.0%\n- Another team: 39.6%"
+            }
+          ],
+          "cost": 1.9841,
+          "minutes": 2.03,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46770,
+      "question_id": 47027,
+      "title": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+      "url": "https://www.metaculus.com/questions/46770/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "Chuck Schumer",
+      "actual_resolve_time": "2026-12-01T16:26:00Z",
+      "spot_scoring_time": "2026-11-28T18:00:00Z",
+      "options": [
+        "Chuck Schumer",
+        "Chris Van Hollen",
+        "Other"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Chuck Schumer": 0.89,
+          "Chris Van Hollen": 0.08,
+          "Other": 0.03
+        }
+      },
+      "forecast_time": "2026-11-28T15:02:28.968936Z",
+      "scores": {
+        "peer_score": 11.757220490031383,
+        "baseline_score": 88.15960476342887,
+        "spot_peer_score": 12.12020090612548,
+        "spot_baseline_score": 89.39263492153087,
+        "coverage": 0.986206580003103,
+        "weighted_coverage": 0.986206580003103,
+        "relative_legacy_score": 0.13815792817810743
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1370892,
+          "run_time": "2026-11-28T15:02:33.642789Z",
+          "question_text": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Chuck Schumer: 89.0%\n- Chris Van Hollen: 8.0%\n- Other: 3.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Chuck Schumer: 89.0%\n- Chris Van Hollen: 8.0%\n- Other: 3.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Chuck Schumer: 89.0%\n- Chris Van Hollen: 8.0%\n- Other: 3.0%"
+            }
+          ],
+          "cost": 0.8863,
+          "minutes": 1.42,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46769,
+      "question_id": 47026,
+      "title": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
+      "url": "https://www.metaculus.com/questions/46769/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-11T15:58:00Z",
+      "spot_scoring_time": "2026-12-02T12:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.8
+      },
+      "forecast_time": "2026-12-02T09:02:42.220203Z",
+      "scores": {
+        "peer_score": 71.24292881437718,
+        "baseline_score": 66.78870012197085,
+        "spot_peer_score": 73.69717256766005,
+        "spot_baseline_score": 67.80719051126377,
+        "coverage": 0.9849796108404796,
+        "weighted_coverage": 0.9849796108404796,
+        "relative_legacy_score": 0.6658396878064697
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1418566,
+          "run_time": "2026-12-02T09:02:46.492089Z",
+          "question_text": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "76.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "80.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "81.0%"
+            }
+          ],
+          "cost": 1.3947,
+          "minutes": 1.6,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46753,
+      "question_id": 47010,
+      "title": "Will the fuel loading of the Palisades Nuclear Generating Station's reactor core be completed before December 16, 2026?",
+      "url": "https://www.metaculus.com/questions/46753/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-03T19:01:00Z",
+      "spot_scoring_time": "2026-11-26T06:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.62
+      },
+      "forecast_time": "2026-11-26T03:02:23.044086Z",
+      "scores": {
+        "peer_score": 23.256426042727895,
+        "baseline_score": 30.622972071439854,
+        "spot_peer_score": 22.941222673369904,
+        "spot_baseline_score": 31.034012061215048,
+        "coverage": 0.9867551772241236,
+        "weighted_coverage": 0.9867551772241236,
+        "relative_legacy_score": 0.015886802468652955
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1364284,
+          "run_time": "2026-11-26T03:02:27.689008Z",
+          "question_text": "Will the fuel loading of the Palisades Nuclear Generating Station's reactor core be completed before December 16, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "42.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "62.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "62.0%"
+            }
+          ],
+          "cost": 1.469,
+          "minutes": 1.3,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46752,
+      "question_id": 47009,
+      "title": "What will fiscal Q4 2026 GAAP diluted EPS be for Broadcom?",
+      "url": "https://www.metaculus.com/questions/46752/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "3.22",
+      "actual_resolve_time": "2026-12-11T18:02:00Z",
+      "spot_scoring_time": "2026-11-26T00:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 3.180863718382691
+      },
+      "forecast_time": "2026-11-25T21:02:32.209493Z",
+      "scores": {
+        "peer_score": 40.62290844620301,
+        "baseline_score": 94.6651209357977,
+        "spot_peer_score": 41.35611903429055,
+        "spot_baseline_score": 96.0183528617492,
+        "coverage": 0.9859065284331642,
+        "weighted_coverage": 0.9859065284331642,
+        "relative_legacy_score": 0.7004294919821785
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1363611,
+          "run_time": "2026-11-25T21:02:36.306657Z",
+          "question_text": "What will fiscal Q4 2026 GAAP diluted EPS be for Broadcom?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2.9\n- 20.00% chance of value below 3.03\n- 40.00% chance of value below 3.16\n- 60.00% chance of value below 3.25\n- 80.00% chance of value below 3.37\n- 90.00% chance of value below 3.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2.9\n- 20.00% chance of value below 3.02\n- 40.00% chance of value below 3.14\n- 60.00% chance of value below 3.22\n- 80.00% chance of value below 3.34\n- 90.00% chance of value below 3.48"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2.87\n- 20.00% chance of value below 3.01\n- 40.00% chance of value below 3.13\n- 60.00% chance of value below 3.2\n- 80.00% chance of value below 3.32\n- 90.00% chance of value below 3.46"
+            }
+          ],
+          "cost": 1.8399,
+          "minutes": 1.49,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46751,
+      "question_id": 47008,
+      "title": "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?",
+      "url": "https://www.metaculus.com/questions/46751/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "yes",
+      "actual_resolve_time": "2026-12-12T18:21:00Z",
+      "spot_scoring_time": "2026-11-25T21:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.62
+      },
+      "forecast_time": "2026-11-25T18:02:06.553762Z",
+      "scores": {
+        "peer_score": 12.164598991612788,
+        "baseline_score": 30.670357341304854,
+        "spot_peer_score": 13.302459697830376,
+        "spot_baseline_score": 31.034012061215048,
+        "coverage": 0.9882820590778639,
+        "weighted_coverage": 0.9882820590778639,
+        "relative_legacy_score": 0.04094456838977669
+      },
+      "project_id": 33121,
+      "project_slug": "fall-futureeval-2026",
+      "project_name": "Fall 2026 FutureEval Bot Tournament",
+      "traces": [
+        {
+          "comment_id": 1362965,
+          "run_time": "2026-11-25T18:02:11.117551Z",
+          "question_text": "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "64.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "60.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "62.0%"
+            }
+          ],
+          "cost": 1.2884,
+          "minutes": 1.13,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46652,
+      "question_id": 46912,
+      "title": "When will Donald Trump and Xi Jinping next hold a bilateral meeting or call after the 2026 APEC Economic Summit?",
+      "url": "https://www.metaculus.com/questions/46652/",
+      "question_type": "date",
+      "status": "resolved",
+      "resolution": "2026-12-14 15:52:00+00:00",
+      "actual_resolve_time": "2026-12-14T15:52:00Z",
+      "spot_scoring_time": "2026-11-20T12:21:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 1797274345.0949726,
+        "median_iso": "2026-12-14T18:52:25.094973+00:00"
+      },
+      "forecast_time": "2026-11-22T15:16:10.276717Z",
+      "scores": {
+        "peer_score": 30.528767716031513,
+        "baseline_score": 92.14332576416761,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.49839470155632054,
+        "weighted_coverage": 0.7849418941210963,
+        "relative_legacy_score": 0.7915900884822685
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351319,
+          "run_time": "2026-11-22T15:16:14.241247Z",
+          "question_text": "When will Donald Trump and Xi Jinping next hold a bilateral meeting or call after the 2026 APEC Economic Summit?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2026-12-12 00:00:00 UTC\n- 20.00% chance of value below 2026-12-14 00:00:00 UTC\n- 40.00% chance of value below 2026-12-14 15:00:00 UTC\n- 60.00% chance of value below 2026-12-14 21:00:00 UTC\n- 80.00% chance of value below 2026-12-18 00:00:00 UTC\n- 90.00% chance of value below 2027-01-02 00:00:00 UTC"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2026-12-10 00:00:00 UTC\n- 20.00% chance of value below 2026-12-14 12:00:00 UTC\n- 40.00% chance of value below 2026-12-14 15:00:00 UTC\n- 60.00% chance of value below 2026-12-14 19:00:00 UTC\n- 80.00% chance of value below 2026-12-15 21:00:00 UTC\n- 90.00% chance of value below 2027-01-03 00:00:00 UTC"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 2026-12-11 00:00:00 UTC\n- 20.00% chance of value below 2026-12-14 12:00:00 UTC\n- 40.00% chance of value below 2026-12-14 15:00:00 UTC\n- 60.00% chance of value below 2026-12-14 19:00:00 UTC\n- 80.00% chance of value below 2026-12-15 20:00:00 UTC\n- 90.00% chance of value below 2027-01-04 00:00:00 UTC"
+            }
+          ],
+          "cost": 1.7122,
+          "minutes": 1.88,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46435,
+      "question_id": 46666,
+      "title": "How much US online spending will Adobe report for Cyber Monday 2026?",
+      "url": "https://www.metaculus.com/questions/46435/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "15.6",
+      "actual_resolve_time": "2026-12-01T21:39:00Z",
+      "spot_scoring_time": "2026-11-09T00:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 15.199666690064554
+      },
+      "forecast_time": "2026-11-22T15:18:07.136572Z",
+      "scores": {
+        "peer_score": -36.2056721218406,
+        "baseline_score": -25.46390897877678,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.26909183989017393,
+        "weighted_coverage": 0.26909183989017393,
+        "relative_legacy_score": -1.1681996390337102
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351323,
+          "run_time": "2026-11-22T15:18:10.829070Z",
+          "question_text": "How much US online spending will Adobe report for Cyber Monday 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 14.95\n- 20.00% chance of value below 15.05\n- 40.00% chance of value below 15.15\n- 60.00% chance of value below 15.25\n- 80.00% chance of value below 15.4\n- 90.00% chance of value below 15.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 14.9\n- 20.00% chance of value below 15.0\n- 40.00% chance of value below 15.15\n- 60.00% chance of value below 15.25\n- 80.00% chance of value below 15.4\n- 90.00% chance of value below 15.55"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 14.9\n- 20.00% chance of value below 15.0\n- 40.00% chance of value below 15.1\n- 60.00% chance of value below 15.2\n- 80.00% chance of value below 15.4\n- 90.00% chance of value below 15.5"
+            }
+          ],
+          "cost": 1.535,
+          "minutes": 3.83,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46325,
+      "question_id": 46553,
+      "title": "Will the U.S. and Iran return to war before December 2026?",
+      "url": "https://www.metaculus.com/questions/46325/",
+      "question_type": "binary",
+      "status": "resolved",
+      "resolution": "no",
+      "actual_resolve_time": "2026-12-01T21:50:00Z",
+      "spot_scoring_time": "2026-11-07T23:30:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probability_yes": 0.08
+      },
+      "forecast_time": "2026-11-22T15:19:07.719575Z",
+      "scores": {
+        "peer_score": 20.2125633250445,
+        "baseline_score": 25.3923187466224,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.2880724812240905,
+        "weighted_coverage": 0.2880724812240905,
+        "relative_legacy_score": 0.052597957807109616
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351325,
+          "run_time": "2026-11-22T15:19:11.998629Z",
+          "question_text": "Will the U.S. and Iran return to war before December 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "7.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "8.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "13.0%"
+            }
+          ],
+          "cost": 1.338,
+          "minutes": 4.85,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46108,
+      "question_id": 46345,
+      "title": "How many of Taiwan's 22 mayor and county magistrate seats will the KMT win in the November 28, 2026 local elections?",
+      "url": "https://www.metaculus.com/questions/46108/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "11.0",
+      "actual_resolve_time": "2026-12-14T20:32:00Z",
+      "spot_scoring_time": "2026-11-15T18:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 10.391771817965497
+      },
+      "forecast_time": "2026-11-22T15:21:27.798749Z",
+      "scores": {
+        "peer_score": 5.122637758316047,
+        "baseline_score": 14.566124322630673,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.27204717736630996,
+        "weighted_coverage": 0.27204717736630996,
+        "relative_legacy_score": 0.044955514028599396
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351331,
+          "run_time": "2026-11-22T15:21:32.467552Z",
+          "question_text": "How many of Taiwan's 22 mayor and county magistrate seats will the KMT win in the November 28, 2026 local elections?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 7.0\n- 20.00% chance of value below 8.3\n- 40.00% chance of value below 9.8\n- 60.00% chance of value below 11.0\n- 80.00% chance of value below 12.4\n- 90.00% chance of value below 13.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 7.0\n- 20.00% chance of value below 8.0\n- 40.00% chance of value below 9.6\n- 60.00% chance of value below 10.7\n- 80.00% chance of value below 12.0\n- 90.00% chance of value below 13.2"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 7.4\n- 20.00% chance of value below 8.5\n- 40.00% chance of value below 9.9\n- 60.00% chance of value below 10.9\n- 80.00% chance of value below 12.3\n- 90.00% chance of value below 13.4"
+            }
+          ],
+          "cost": 1.8569,
+          "minutes": 7.18,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 46036,
+      "question_id": 46278,
+      "title": "How many seats will PP and Vox collectively receive in the 2026 Spanish general election?",
+      "url": "https://www.metaculus.com/questions/46036/",
+      "question_type": "discrete",
+      "status": "resolved",
+      "resolution": "184.0",
+      "actual_resolve_time": "2026-12-14T19:54:00Z",
+      "spot_scoring_time": "2026-10-25T17:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 189.50494228765155
+      },
+      "forecast_time": "2026-11-22T15:21:44.524526Z",
+      "scores": {
+        "peer_score": 5.680778392516142,
+        "baseline_score": 5.138363921701246,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.16199854324244364,
+        "weighted_coverage": 0.16199854324244364,
+        "relative_legacy_score": 0.0572903176116621
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351332,
+          "run_time": "2026-11-22T15:21:48.908647Z",
+          "question_text": "How many seats will PP and Vox collectively receive in the 2026 Spanish general election?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 176.0\n- 20.00% chance of value below 181.0\n- 40.00% chance of value below 188.0\n- 60.00% chance of value below 193.0\n- 80.00% chance of value below 199.0\n- 90.00% chance of value below 204.0"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 175.0\n- 20.00% chance of value below 180.0\n- 40.00% chance of value below 187.0\n- 60.00% chance of value below 192.0\n- 80.00% chance of value below 198.0\n- 90.00% chance of value below 203.0"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 175.0\n- 20.00% chance of value below 181.0\n- 40.00% chance of value below 187.0\n- 60.00% chance of value below 192.0\n- 80.00% chance of value below 198.0\n- 90.00% chance of value below 203.0"
+            }
+          ],
+          "cost": 1.1982,
+          "minutes": 7.46,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 45729,
+      "question_id": 45915,
+      "title": "Who will be the 2026 Time Person of the Year?",
+      "url": "https://www.metaculus.com/questions/45729/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "Dario Amodei",
+      "actual_resolve_time": "2026-12-10T15:05:00Z",
+      "spot_scoring_time": "2026-10-24T17:00:00Z",
+      "options": [
+        "Dario Amodei",
+        "Artificial Intelligence",
+        "Astronaut(s)",
+        "Mark Carney",
+        "Pope Leo XIV",
+        "Zohran Mamdani",
+        "Elon Musk",
+        "Benjamin Netanyahu",
+        "Jerome Powell",
+        "Marco Rubio",
+        "Donald Trump",
+        "Other"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Dario Amodei": 0.03333333333333333,
+          "Artificial Intelligence": 0.02666666666666667,
+          "Astronaut(s)": 0.043333333333333335,
+          "Mark Carney": 0.056666666666666664,
+          "Pope Leo XIV": 0.05333333333333334,
+          "Zohran Mamdani": 0.12666666666666668,
+          "Elon Musk": 0.015,
+          "Benjamin Netanyahu": 0.03,
+          "Jerome Powell": 0.01,
+          "Marco Rubio": 0.015,
+          "Donald Trump": 0.05333333333333334,
+          "Other": 0.5366666666666666
+        }
+      },
+      "forecast_time": "2026-11-22T15:24:41.875096Z",
+      "scores": {
+        "peer_score": 12.002394610676792,
+        "baseline_score": -7.432752858157107,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.20099589715091476,
+        "weighted_coverage": 0.20099589715091476,
+        "relative_legacy_score": 0.14298016266813451
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351338,
+          "run_time": "2026-11-22T15:24:46.289040Z",
+          "question_text": "Who will be the 2026 Time Person of the Year?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Dario Amodei: 3.0%\n- Artificial Intelligence: 3.0%\n- Astronaut(s): 4.0%\n- Mark Carney: 5.0%\n- Pope Leo XIV: 6.0%\n- Zohran Mamdani: 12.0%\n- Elon Musk: 1.5%\n- Benjamin Netanyahu: 3.0%\n- Jerome Powell: 1.0%\n- Marco Rubio: 1.5%\n- Donald Trump: 5.0%\n- Other: 55.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Dario Amodei: 4.0%\n- Artificial Intelligence: 2.0%\n- Astronaut(s): 5.0%\n- Mark Carney: 6.0%\n- Pope Leo XIV: 5.0%\n- Zohran Mamdani: 14.0%\n- Elon Musk: 1.5%\n- Benjamin Netanyahu: 3.0%\n- Jerome Powell: 1.0%\n- Marco Rubio: 1.5%\n- Donald Trump: 6.0%\n- Other: 51.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Dario Amodei: 3.0%\n- Artificial Intelligence: 3.0%\n- Astronaut(s): 4.0%\n- Mark Carney: 6.0%\n- Pope Leo XIV: 5.0%\n- Zohran Mamdani: 12.0%\n- Elon Musk: 1.5%\n- Benjamin Netanyahu: 3.0%\n- Jerome Powell: 1.0%\n- Marco Rubio: 1.5%\n- Donald Trump: 5.0%\n- Other: 55.0%"
+            }
+          ],
+          "cost": 1.6269,
+          "minutes": 10.42,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 45515,
+      "question_id": 45706,
+      "title": "What will be the highest intraday value of the VIX between October 1 and December 24, 2026?",
+      "url": "https://www.metaculus.com/questions/45515/",
+      "question_type": "numeric",
+      "status": "resolved",
+      "resolution": "above_upper_bound",
+      "actual_resolve_time": "2026-11-20T09:30:00Z",
+      "spot_scoring_time": "2026-09-30T17:00:00Z",
+      "options": null,
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "median": 40.0
+      },
+      "forecast_time": "2026-11-22T15:26:23.731884Z",
+      "scores": {
+        "peer_score": 2.694923534558592,
+        "baseline_score": 3.6436390031734915,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.025151328199000608,
+        "weighted_coverage": 0.03202717111125201,
+        "relative_legacy_score": 0.0017481027886780103
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351342,
+          "run_time": "2026-11-22T15:26:28.240645Z",
+          "question_text": "What will be the highest intraday value of the VIX between October 1 and December 24, 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 40.01\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.15\n- 60.00% chance of value below 42.8\n- 80.00% chance of value below 49.5\n- 90.00% chance of value below 57.5"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 40.01\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.15\n- 60.00% chance of value below 42.5\n- 80.00% chance of value below 48.5\n- 90.00% chance of value below 55.5"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "Probability distribution:\n- 10.00% chance of value below 39.95\n- 20.00% chance of value below 40.03\n- 40.00% chance of value below 40.06\n- 60.00% chance of value below 42.6\n- 80.00% chance of value below 49.5\n- 90.00% chance of value below 57.0"
+            }
+          ],
+          "cost": 1.8794,
+          "minutes": 12.12,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 45255,
+      "question_id": 45444,
+      "title": "How many executions will be carried out in the US in 2026?",
+      "url": "https://www.metaculus.com/questions/45255/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "More than 41",
+      "actual_resolve_time": "2026-12-11T18:41:00Z",
+      "spot_scoring_time": "2026-10-15T17:00:00Z",
+      "options": [
+        "Fewer than 39",
+        "39",
+        "40",
+        "41",
+        "More than 41"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Fewer than 39": 0.013333333333333334,
+          "39": 0.03333333333333333,
+          "40": 0.18000000000000002,
+          "41": 0.45666666666666667,
+          "More than 41": 0.31666666666666665
+        }
+      },
+      "forecast_time": "2026-11-22T15:28:57.713508Z",
+      "scores": {
+        "peer_score": 8.530986467782212,
+        "baseline_score": 5.763909765553617,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.2016277155738238,
+        "weighted_coverage": 0.2016277155738238,
+        "relative_legacy_score": 0.00948007356065614
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351347,
+          "run_time": "2026-11-22T15:29:01.907974Z",
+          "question_text": "How many executions will be carried out in the US in 2026?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Fewer than 39: 1.0%\n- 39: 2.0%\n- 40: 14.0%\n- 41: 49.0%\n- More than 41: 34.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Fewer than 39: 1.0%\n- 39: 3.0%\n- 40: 18.0%\n- 41: 46.0%\n- More than 41: 32.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Fewer than 39: 2.0%\n- 39: 5.0%\n- 40: 22.0%\n- 41: 42.0%\n- More than 41: 29.0%"
+            }
+          ],
+          "cost": 2.3556,
+          "minutes": 14.67,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "post_id": 45216,
+      "question_id": 45409,
+      "title": "Who will win the 2026 World Chess Championship?",
+      "url": "https://www.metaculus.com/questions/45216/",
+      "question_type": "multiple_choice",
+      "status": "resolved",
+      "resolution": "Javokhir Sindarov",
+      "actual_resolve_time": "2026-12-10T19:23:00Z",
+      "spot_scoring_time": "2026-09-21T17:00:00Z",
+      "options": [
+        "Gukesh Dommaraju",
+        "Javokhir Sindarov"
+      ],
+      "group_label": null,
+      "conditional_branch": null,
+      "forecasted": true,
+      "forecast": {
+        "probabilities": {
+          "Gukesh Dommaraju": 0.25333333333333335,
+          "Javokhir Sindarov": 0.7466666666666666
+        }
+      },
+      "forecast_time": "2026-11-22T15:30:26.757104Z",
+      "scores": {
+        "peer_score": 0.9904591459434925,
+        "baseline_score": 11.543602704508473,
+        "spot_peer_score": null,
+        "spot_baseline_score": null,
+        "coverage": 0.19639881082639912,
+        "weighted_coverage": 0.2052414001819134,
+        "relative_legacy_score": -0.04591812621195377
+      },
+      "project_id": 33108,
+      "project_slug": "metaculus-cup-fall-2026",
+      "project_name": "Metaculus Cup Fall 2026",
+      "traces": [
+        {
+          "comment_id": 1351350,
+          "run_time": "2026-11-22T15:30:31.350082Z",
+          "question_text": "Who will win the 2026 World Chess Championship?",
+          "forecasters": [
+            {
+              "key": "R1:F1",
+              "prediction": "- Gukesh Dommaraju: 25.0%\n- Javokhir Sindarov: 75.0%"
+            },
+            {
+              "key": "R1:F2",
+              "prediction": "- Gukesh Dommaraju: 26.0%\n- Javokhir Sindarov: 74.0%"
+            },
+            {
+              "key": "R1:F3",
+              "prediction": "- Gukesh Dommaraju: 25.0%\n- Javokhir Sindarov: 75.0%"
+            }
+          ],
+          "cost": 1.0856,
+          "minutes": 16.17,
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "project_id": null,
+  "project_slug": null,
+  "project_name": "questions resolved in the last 30 days",
+  "leaderboard": null
+}
