@@ -1,11 +1,11 @@
 {
-  "scored_utc": "2026-12-16T09:41:37+00:00",
+  "scored_utc": "2026-12-17T01:59:54+00:00",
   "counts": {
-    "logged": 251,
-    "resolved": 79,
+    "logged": 255,
+    "resolved": 80,
     "canceled": 0,
-    "scored": 79,
-    "waiting": 172
+    "scored": 80,
+    "waiting": 175
   },
   "challenger_variants_in_data": [
     "base_rate_first"
@@ -13,32 +13,32 @@
   "rule": "adopt only with at least 100 scored questions and a gain above 2 standard errors",
   "slots": {
     "challenger": {
-      "questions": 79,
-      "mean_score": 28.29
+      "questions": 80,
+      "mean_score": 28.14
     },
     "control_1": {
-      "questions": 79,
-      "mean_score": 28.3
+      "questions": 80,
+      "mean_score": 28.28
     },
     "control_2": {
-      "questions": 79,
-      "mean_score": 30.18
+      "questions": 80,
+      "mean_score": 29.88
     },
     "lineup_1_forecaster_2_economy": {
-      "questions": 14,
-      "mean_score": 35.09
+      "questions": 15,
+      "mean_score": 31.74
     },
     "lineup_submitted": {
-      "questions": 79,
-      "mean_score": 28.95
+      "questions": 80,
+      "mean_score": 28.79
     },
     "shadow_economy_1": {
-      "questions": 14,
-      "mean_score": 35.34
+      "questions": 15,
+      "mean_score": 31.3
     },
     "shadow_economy_2": {
-      "questions": 14,
-      "mean_score": 32.36
+      "questions": 15,
+      "mean_score": 29.19
     },
     "shadow_forecaster_medium_1": {
       "questions": 11,
@@ -49,29 +49,29 @@
       "mean_score": 45.28
     },
     "shadow_x_resolution_source": {
-      "questions": 3,
-      "mean_score": -7.39
+      "questions": 4,
+      "mean_score": 3.92
     }
   },
   "comparisons": {
     "tournament and MiniBench only": {
       "challenger vs controls": {
-        "questions": 71,
-        "mean_difference": -0.84,
-        "standard_error": 1.67,
-        "verdict": "provisional, 71 of 100 questions: no detectable difference"
+        "questions": 72,
+        "mean_difference": -0.82,
+        "standard_error": 1.65,
+        "verdict": "provisional, 72 of 100 questions: no detectable difference"
       },
       "control_1 vs control_2 (noise check)": {
-        "questions": 71,
-        "mean_difference": -2.0,
-        "standard_error": 1.93,
-        "verdict": "provisional, 71 of 100 questions: no detectable difference"
+        "questions": 72,
+        "mean_difference": -1.68,
+        "standard_error": 1.92,
+        "verdict": "provisional, 72 of 100 questions: no detectable difference"
       },
       "economy model vs controls": {
-        "questions": 6,
-        "mean_difference": -1.07,
-        "standard_error": 9.08,
-        "verdict": "provisional, 6 of 100 questions: no detectable difference"
+        "questions": 7,
+        "mean_difference": -6.08,
+        "standard_error": 9.17,
+        "verdict": "provisional, 7 of 100 questions: no detectable difference"
       },
       "helper model vs controls": {
         "questions": 3,
@@ -86,36 +86,36 @@
         "verdict": "provisional, 3 of 100 questions: no detectable difference"
       },
       "1 forecaster + 2 economy vs submitted line-up": {
-        "questions": 6,
-        "mean_difference": -2.82,
-        "standard_error": 4.09,
-        "verdict": "provisional, 6 of 100 questions: no detectable difference"
+        "questions": 7,
+        "mean_difference": -6.93,
+        "standard_error": 5.36,
+        "verdict": "provisional, 7 of 100 questions: no detectable difference"
       },
       "resolution source check vs controls": {
-        "questions": 3,
-        "mean_difference": -3.6,
-        "standard_error": 5.02,
-        "verdict": "provisional, 3 of 100 questions: no detectable difference"
+        "questions": 4,
+        "mean_difference": 2.77,
+        "standard_error": 7.29,
+        "verdict": "provisional, 4 of 100 questions: no detectable difference"
       }
     },
     "all logged questions": {
       "challenger vs controls": {
-        "questions": 79,
-        "mean_difference": -0.95,
-        "standard_error": 1.52,
-        "verdict": "provisional, 79 of 100 questions: no detectable difference"
+        "questions": 80,
+        "mean_difference": -0.93,
+        "standard_error": 1.5,
+        "verdict": "provisional, 80 of 100 questions: no detectable difference"
       },
       "control_1 vs control_2 (noise check)": {
-        "questions": 79,
-        "mean_difference": -1.88,
+        "questions": 80,
+        "mean_difference": -1.6,
         "standard_error": 1.74,
-        "verdict": "provisional, 79 of 100 questions: no detectable difference"
+        "verdict": "provisional, 80 of 100 questions: no detectable difference"
       },
       "economy model vs controls": {
-        "questions": 14,
-        "mean_difference": 6.39,
-        "standard_error": 9.92,
-        "verdict": "provisional, 14 of 100 questions: no detectable difference"
+        "questions": 15,
+        "mean_difference": 3.55,
+        "standard_error": 9.66,
+        "verdict": "provisional, 15 of 100 questions: no detectable difference"
       },
       "helper model vs controls": {
         "questions": 11,
@@ -130,16 +130,16 @@
         "verdict": "provisional, 11 of 100 questions: no detectable difference"
       },
       "1 forecaster + 2 economy vs submitted line-up": {
-        "questions": 14,
-        "mean_difference": 6.09,
-        "standard_error": 9.39,
-        "verdict": "provisional, 14 of 100 questions: no detectable difference"
+        "questions": 15,
+        "mean_difference": 3.58,
+        "standard_error": 9.09,
+        "verdict": "provisional, 15 of 100 questions: no detectable difference"
       },
       "resolution source check vs controls": {
-        "questions": 3,
-        "mean_difference": -3.6,
-        "standard_error": 5.02,
-        "verdict": "provisional, 3 of 100 questions: no detectable difference"
+        "questions": 4,
+        "mean_difference": 2.77,
+        "standard_error": 7.29,
+        "verdict": "provisional, 4 of 100 questions: no detectable difference"
       }
     }
   }

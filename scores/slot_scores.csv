@@ -382,3 +382,11 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,-51.457
 47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,lineup_submitted,,,-43.44
 47188,46934,tournament,BinaryQuestion,2026-12-09T15:02:34+00:00,yes,lineup_1_forecaster_2_economy,,,-43.44
+47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,control_1,template,anthropic/claude-fable-5-2,26.303
+47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,control_2,template,anthropic/claude-fable-5-2,5.658
+47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,challenger,base_rate_first,anthropic/claude-fable-5-2,16.35
+47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,shadow_economy_1,template,anthropic/claude-opus-5-5,-25.154
+47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,shadow_economy_2,template,anthropic/claude-opus-5-5,-15.2
+47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,37.851
+47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,lineup_submitted,,,16.35
+47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,lineup_1_forecaster_2_economy,,,-15.2
