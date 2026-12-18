@@ -1,10 +1,10 @@
 {
-  "scored_utc": "2026-12-17T01:59:54+00:00",
+  "scored_utc": "2026-12-18T00:56:02+00:00",
   "counts": {
-    "logged": 255,
-    "resolved": 80,
+    "logged": 257,
+    "resolved": 82,
     "canceled": 0,
-    "scored": 80,
+    "scored": 82,
     "waiting": 175
   },
   "challenger_variants_in_data": [
@@ -13,32 +13,32 @@
   "rule": "adopt only with at least 100 scored questions and a gain above 2 standard errors",
   "slots": {
     "challenger": {
-      "questions": 80,
-      "mean_score": 28.14
+      "questions": 82,
+      "mean_score": 28.88
     },
     "control_1": {
-      "questions": 80,
-      "mean_score": 28.28
+      "questions": 82,
+      "mean_score": 29.13
     },
     "control_2": {
-      "questions": 80,
-      "mean_score": 29.88
+      "questions": 82,
+      "mean_score": 30.55
     },
     "lineup_1_forecaster_2_economy": {
-      "questions": 15,
-      "mean_score": 31.74
+      "questions": 17,
+      "mean_score": 34.07
     },
     "lineup_submitted": {
-      "questions": 80,
-      "mean_score": 28.79
+      "questions": 82,
+      "mean_score": 29.52
     },
     "shadow_economy_1": {
-      "questions": 15,
-      "mean_score": 31.3
+      "questions": 17,
+      "mean_score": 33.69
     },
     "shadow_economy_2": {
-      "questions": 15,
-      "mean_score": 29.19
+      "questions": 17,
+      "mean_score": 31.22
     },
     "shadow_forecaster_medium_1": {
       "questions": 11,
@@ -49,29 +49,29 @@
       "mean_score": 45.28
     },
     "shadow_x_resolution_source": {
-      "questions": 4,
-      "mean_score": 3.92
+      "questions": 6,
+      "mean_score": 24.87
     }
   },
   "comparisons": {
     "tournament and MiniBench only": {
       "challenger vs controls": {
-        "questions": 72,
-        "mean_difference": -0.82,
-        "standard_error": 1.65,
-        "verdict": "provisional, 72 of 100 questions: no detectable difference"
+        "questions": 74,
+        "mean_difference": -0.85,
+        "standard_error": 1.61,
+        "verdict": "provisional, 74 of 100 questions: no detectable difference"
       },
       "control_1 vs control_2 (noise check)": {
-        "questions": 72,
-        "mean_difference": -1.68,
-        "standard_error": 1.92,
-        "verdict": "provisional, 72 of 100 questions: no detectable difference"
+        "questions": 74,
+        "mean_difference": -1.48,
+        "standard_error": 1.88,
+        "verdict": "provisional, 74 of 100 questions: no detectable difference"
       },
       "economy model vs controls": {
-        "questions": 7,
-        "mean_difference": -6.08,
-        "standard_error": 9.17,
-        "verdict": "provisional, 7 of 100 questions: no detectable difference"
+        "questions": 9,
+        "mean_difference": -7.25,
+        "standard_error": 7.1,
+        "verdict": "provisional, 9 of 100 questions: no detectable difference"
       },
       "helper model vs controls": {
         "questions": 3,
@@ -86,36 +86,36 @@
         "verdict": "provisional, 3 of 100 questions: no detectable difference"
       },
       "1 forecaster + 2 economy vs submitted line-up": {
-        "questions": 7,
-        "mean_difference": -6.93,
-        "standard_error": 5.36,
-        "verdict": "provisional, 7 of 100 questions: no detectable difference"
+        "questions": 9,
+        "mean_difference": -6.91,
+        "standard_error": 4.25,
+        "verdict": "provisional, 9 of 100 questions: no detectable difference"
       },
       "resolution source check vs controls": {
-        "questions": 4,
-        "mean_difference": 2.77,
-        "standard_error": 7.29,
-        "verdict": "provisional, 4 of 100 questions: no detectable difference"
+        "questions": 6,
+        "mean_difference": 3.98,
+        "standard_error": 4.76,
+        "verdict": "provisional, 6 of 100 questions: no detectable difference"
       }
     },
     "all logged questions": {
       "challenger vs controls": {
-        "questions": 80,
-        "mean_difference": -0.93,
-        "standard_error": 1.5,
-        "verdict": "provisional, 80 of 100 questions: no detectable difference"
+        "questions": 82,
+        "mean_difference": -0.96,
+        "standard_error": 1.46,
+        "verdict": "provisional, 82 of 100 questions: no detectable difference"
       },
       "control_1 vs control_2 (noise check)": {
-        "questions": 80,
-        "mean_difference": -1.6,
-        "standard_error": 1.74,
-        "verdict": "provisional, 80 of 100 questions: no detectable difference"
+        "questions": 82,
+        "mean_difference": -1.42,
+        "standard_error": 1.7,
+        "verdict": "provisional, 82 of 100 questions: no detectable difference"
       },
       "economy model vs controls": {
-        "questions": 15,
-        "mean_difference": 3.55,
-        "standard_error": 9.66,
-        "verdict": "provisional, 15 of 100 questions: no detectable difference"
+        "questions": 17,
+        "mean_difference": 1.8,
+        "standard_error": 8.59,
+        "verdict": "provisional, 17 of 100 questions: no detectable difference"
       },
       "helper model vs controls": {
         "questions": 11,
@@ -130,16 +130,16 @@
         "verdict": "provisional, 11 of 100 questions: no detectable difference"
       },
       "1 forecaster + 2 economy vs submitted line-up": {
-        "questions": 15,
-        "mean_difference": 3.58,
-        "standard_error": 9.09,
-        "verdict": "provisional, 15 of 100 questions: no detectable difference"
+        "questions": 17,
+        "mean_difference": 2.35,
+        "standard_error": 8.05,
+        "verdict": "provisional, 17 of 100 questions: no detectable difference"
       },
       "resolution source check vs controls": {
-        "questions": 4,
-        "mean_difference": 2.77,
-        "standard_error": 7.29,
-        "verdict": "provisional, 4 of 100 questions: no detectable difference"
+        "questions": 6,
+        "mean_difference": 3.98,
+        "standard_error": 4.76,
+        "verdict": "provisional, 6 of 100 questions: no detectable difference"
       }
     }
   }

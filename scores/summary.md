@@ -1,6 +1,6 @@
 # Slot scores
 
-Scored 2026-12-17T01:59:54+00:00. Questions logged: 255; resolved and scored: 80; annulled: 0; not resolved yet: 175.
+Scored 2026-12-18T00:56:02+00:00. Questions logged: 257; resolved and scored: 82; annulled: 0; not resolved yet: 175.
 Challenger variant(s) in the data: base_rate_first.
 Rule: adopt only with at least 100 scored questions and a gain above 2 standard errors.
 
@@ -8,37 +8,37 @@ Score: 0 = no better than an uninformed forecast; higher is better (see score_sl
 
 | Slot | Questions | Mean score |
 |---|---|---|
-| challenger | 80 | 28.14 |
-| control_1 | 80 | 28.28 |
-| control_2 | 80 | 29.88 |
-| lineup_1_forecaster_2_economy | 15 | 31.74 |
-| lineup_submitted | 80 | 28.79 |
-| shadow_economy_1 | 15 | 31.3 |
-| shadow_economy_2 | 15 | 29.19 |
+| challenger | 82 | 28.88 |
+| control_1 | 82 | 29.13 |
+| control_2 | 82 | 30.55 |
+| lineup_1_forecaster_2_economy | 17 | 34.07 |
+| lineup_submitted | 82 | 29.52 |
+| shadow_economy_1 | 17 | 33.69 |
+| shadow_economy_2 | 17 | 31.22 |
 | shadow_forecaster_medium_1 | 11 | 47.37 |
 | shadow_helper_1 | 11 | 45.28 |
-| shadow_x_resolution_source | 4 | 3.92 |
+| shadow_x_resolution_source | 6 | 24.87 |
 
 ## Comparisons: tournament and MiniBench only
 
 | Comparison | Questions | Mean difference | Standard error | Reading |
 |---|---|---|---|---|
-| challenger vs controls | 72 | -0.82 | 1.65 | provisional, 72 of 100 questions: no detectable difference |
-| control_1 vs control_2 (noise check) | 72 | -1.68 | 1.92 | provisional, 72 of 100 questions: no detectable difference |
-| economy model vs controls | 7 | -6.08 | 9.17 | provisional, 7 of 100 questions: no detectable difference |
+| challenger vs controls | 74 | -0.85 | 1.61 | provisional, 74 of 100 questions: no detectable difference |
+| control_1 vs control_2 (noise check) | 74 | -1.48 | 1.88 | provisional, 74 of 100 questions: no detectable difference |
+| economy model vs controls | 9 | -7.25 | 7.1 | provisional, 9 of 100 questions: no detectable difference |
 | helper model vs controls | 3 | 0.06 | 29.09 | provisional, 3 of 100 questions: no detectable difference |
 | forecaster at medium effort vs controls | 3 | 16.0 | 18.91 | provisional, 3 of 100 questions: no detectable difference |
-| 1 forecaster + 2 economy vs submitted line-up | 7 | -6.93 | 5.36 | provisional, 7 of 100 questions: no detectable difference |
-| resolution source check vs controls | 4 | 2.77 | 7.29 | provisional, 4 of 100 questions: no detectable difference |
+| 1 forecaster + 2 economy vs submitted line-up | 9 | -6.91 | 4.25 | provisional, 9 of 100 questions: no detectable difference |
+| resolution source check vs controls | 6 | 3.98 | 4.76 | provisional, 6 of 100 questions: no detectable difference |
 
 ## Comparisons: all logged questions
 
 | Comparison | Questions | Mean difference | Standard error | Reading |
 |---|---|---|---|---|
-| challenger vs controls | 80 | -0.93 | 1.5 | provisional, 80 of 100 questions: no detectable difference |
-| control_1 vs control_2 (noise check) | 80 | -1.6 | 1.74 | provisional, 80 of 100 questions: no detectable difference |
-| economy model vs controls | 15 | 3.55 | 9.66 | provisional, 15 of 100 questions: no detectable difference |
+| challenger vs controls | 82 | -0.96 | 1.46 | provisional, 82 of 100 questions: no detectable difference |
+| control_1 vs control_2 (noise check) | 82 | -1.42 | 1.7 | provisional, 82 of 100 questions: no detectable difference |
+| economy model vs controls | 17 | 1.8 | 8.59 | provisional, 17 of 100 questions: no detectable difference |
 | helper model vs controls | 11 | 9.29 | 13.7 | provisional, 11 of 100 questions: no detectable difference |
 | forecaster at medium effort vs controls | 11 | 11.39 | 12.92 | provisional, 11 of 100 questions: no detectable difference |
-| 1 forecaster + 2 economy vs submitted line-up | 15 | 3.58 | 9.09 | provisional, 15 of 100 questions: no detectable difference |
-| resolution source check vs controls | 4 | 2.77 | 7.29 | provisional, 4 of 100 questions: no detectable difference |
+| 1 forecaster + 2 economy vs submitted line-up | 17 | 2.35 | 8.05 | provisional, 17 of 100 questions: no detectable difference |
+| resolution source check vs controls | 6 | 3.98 | 4.76 | provisional, 6 of 100 questions: no detectable difference |
