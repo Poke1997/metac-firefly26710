@@ -424,3 +424,11 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,37.851
 47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,lineup_submitted,,,16.35
 47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,lineup_1_forecaster_2_economy,,,-15.2
+47292,47041,tournament,MultipleChoiceQuestion,2026-12-17T12:02:36+00:00,"30 years or more, short of life",control_1,template,anthropic/claude-fable-5-2,56.932
+47292,47041,tournament,MultipleChoiceQuestion,2026-12-17T12:02:36+00:00,"30 years or more, short of life",control_2,template,anthropic/claude-fable-5-2,60.553
+47292,47041,tournament,MultipleChoiceQuestion,2026-12-17T12:02:36+00:00,"30 years or more, short of life",challenger,base_rate_first,anthropic/claude-fable-5-2,59.369
+47292,47041,tournament,MultipleChoiceQuestion,2026-12-17T12:02:36+00:00,"30 years or more, short of life",shadow_economy_1,template,anthropic/claude-opus-5-5,51.752
+47292,47041,tournament,MultipleChoiceQuestion,2026-12-17T12:02:36+00:00,"30 years or more, short of life",shadow_economy_2,template,anthropic/claude-opus-5-5,43.068
+47292,47041,tournament,MultipleChoiceQuestion,2026-12-17T12:02:36+00:00,"30 years or more, short of life",shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,60.553
+47292,47041,tournament,MultipleChoiceQuestion,2026-12-17T12:02:36+00:00,"30 years or more, short of life",lineup_submitted,,,59.369
+47292,47041,tournament,MultipleChoiceQuestion,2026-12-17T12:02:36+00:00,"30 years or more, short of life",lineup_1_forecaster_2_economy,,,51.133
