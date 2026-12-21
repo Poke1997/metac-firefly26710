@@ -48,6 +48,7 @@ CANCELED = {"annulled", "ambiguous"}
 OUT_OF_BOUNDS = {"above_upper_bound", "below_lower_bound"}
 SUBMITTED_LINEUP = ["control_1", "control_2", "challenger"]
 MIX_LINEUP = ["control_1", "shadow_economy_1", "shadow_economy_2"]
+CANDIDATE_LINEUP = ["control_1", "shadow_candidate_1", "shadow_candidate_2"]
 
 
 # ---------------------------------------------------------------- reading records
@@ -265,7 +266,11 @@ def score_records(records: list[dict[str, Any]], resolutions: dict[str, Any]) ->
                 continue
             usable[slot["slot"]] = slot["prediction"]
             rows.append({**base, "slot": slot["slot"], "variant": slot.get("variant"), "model": slot.get("model"), "score": round(score, 3)})
-        for name, members in (("lineup_submitted", SUBMITTED_LINEUP), ("lineup_1_forecaster_2_economy", MIX_LINEUP)):
+        for name, members in (
+            ("lineup_submitted", SUBMITTED_LINEUP),
+            ("lineup_1_forecaster_2_economy", MIX_LINEUP),
+            ("lineup_1_forecaster_2_candidate", CANDIDATE_LINEUP),
+        ):
             if all(member in usable for member in members):
                 try:
                     score = score_lineup([usable[member] for member in members], resolution)
@@ -315,6 +320,8 @@ def _paired(rows: list[dict], left: list[str], right: list[str], modes: set[str]
 COMPARISONS = [
     ("challenger vs controls", ["challenger"], ["control_1", "control_2"]),
     ("control_1 vs control_2 (noise check)", ["control_1"], ["control_2"]),
+    ("candidate model vs controls", ["shadow_candidate_1", "shadow_candidate_2"], ["control_1", "control_2"]),
+    ("1 forecaster + 2 candidate vs submitted line-up", ["lineup_1_forecaster_2_candidate"], ["lineup_submitted"]),
     ("economy model vs controls", ["shadow_economy_1", "shadow_economy_2"], ["control_1", "control_2"]),
     ("helper model vs controls", ["shadow_helper_1"], ["control_1", "control_2"]),
     ("forecaster at medium effort vs controls", ["shadow_forecaster_medium_1"], ["control_1", "control_2"]),
@@ -332,9 +339,28 @@ def summarise(rows: list[dict], counts: dict[str, int], records: list[dict]) -> 
     variants = sorted(
         {slot.get("variant") for record in records for slot in record.get("slots") or [] if isinstance(slot, dict) and slot.get("slot") == "challenger" and slot.get("variant")}
     )
+    shadow_slots: dict[str, dict[str, Any]] = {}
+    for record in records:
+        for slot in record.get("slots") or []:
+            if not isinstance(slot, dict) or not str(slot.get("slot", "")).startswith("shadow_"):
+                continue
+            entry = shadow_slots.setdefault(slot["slot"], {"attempts": 0, "failures": 0, "models": set()})
+            entry["attempts"] += 1
+            entry["failures"] += 1 if slot.get("error") or slot.get("prediction") is None else 0
+            if slot.get("model"):
+                entry["models"].add(slot["model"])
     return {
         "scored_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "counts": counts,
+        "shadow_slots": {
+            name: {
+                "attempts": entry["attempts"],
+                "failures": entry["failures"],
+                "failure_rate": round(entry["failures"] / entry["attempts"], 3),
+                "models": sorted(entry["models"]),
+            }
+            for name, entry in sorted(shadow_slots.items())
+        },
         "challenger_variants_in_data": variants,
         "rule": f"adopt only with at least {MIN_QUESTIONS} scored questions and a gain above {SE_MULTIPLE:g} standard errors",
         "slots": {
@@ -370,6 +396,20 @@ def render_markdown(summary: dict[str, Any]) -> str:
         return "\n".join(lines) + "\n"
     lines += ["| Slot | Questions | Mean score |", "|---|---|---|"]
     lines += [f"| {name} | {item['questions']} | {item['mean_score']} |" for name, item in summary["slots"].items()]
+    if summary.get("shadow_slots"):
+        lines += [
+            "",
+            "## Shadow slots: every logged question, resolved or not",
+            "",
+            "A failure is a forecast that did not come back (an error, or the model refusing the question).",
+            "",
+            "| Slot | Forecasts tried | Failures | Model(s) |",
+            "|---|---|---|---|",
+        ]
+        lines += [
+            f"| {name} | {item['attempts']} | {item['failures']} ({item['failure_rate']:.1%}) | {', '.join(item['models'])} |"
+            for name, item in summary["shadow_slots"].items()
+        ]
     for scope_name, comparisons in summary["comparisons"].items():
         lines += ["", f"## Comparisons: {scope_name}", ""]
         if not comparisons:

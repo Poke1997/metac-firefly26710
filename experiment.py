@@ -73,7 +73,7 @@ SHADOW_EXPERIMENTS = {
 class Slot:
     name: str
     submitted: bool
-    llm_key: str  # key into the bot's slot LLMs: forecaster, economy, helper, forecaster_medium
+    llm_key: str  # key into the bot's slot LLMs: forecaster, candidate, economy, helper, forecaster_medium
     variant: str  # template, base_rate_first, or a shadow experiment's name
     extra_research: str | None = None  # shadow experiment whose research section this slot also sees
 
