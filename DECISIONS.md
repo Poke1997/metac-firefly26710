@@ -24,8 +24,7 @@ General adoption rule (set 2026-11-23): at least 100 scored questions, and a gai
 - Who acts: Poke says go; Claude changes CHALLENGER_VARIANT by pull request.
 
 ## D2. Claude Opus 5.6 as forecaster (half the price of Fable 5.2)
-- Status: open (shadow test started 2026-12-22, pull request #6)
-- Precondition: pull request #6 is merged (see D5).
+- Status: open (shadow test running since 2026-12-22 06:03 JST, pull request #6 merged)
 - Trigger: comparison "candidate model vs controls" has 100 or more questions.
 - Rule (not-worse rule, because it is cheaper): switch if the verdict is NOT "worse" AND the failure rate
   of `shadow_candidate_1` and `shadow_candidate_2` in `shadow_slots` is under 3%.
@@ -49,7 +48,7 @@ General adoption rule (set 2026-11-23): at least 100 scored questions, and a gai
 - Rule: at 100 questions, as D3. If the date comes first, decide on the provisional reading and say so.
 
 ## D5. Merge pull request #6 (Opus 5.6 shadow test)
-- Status: open
+- Status: done 2026-12-22: merged by Poke at 06:03 JST (commit 0ef61e5); the Opus 5.6 shadow test collects data from this date
 - Trigger: now. Poke leaves for 长沙 on 2026-12-31; merge before then.
 - Check: `bot_config.py` on main contains CANDIDATE_MODEL once it is merged.
 - Who acts: Poke presses "Squash and merge" at https://github.com/Poke1997/metac-firefly26710/pull/6
