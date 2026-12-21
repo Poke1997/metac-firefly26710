@@ -80,6 +80,27 @@ def _forecast_llm(model: str, effort: str = "high") -> GeneralLlm:
     )
 
 
+def register_new_model_prices() -> list[str]:
+    """
+    Give models the installed litellm does not know the price entry of the
+    older model named in bot_config.PRICE_LIKE. Returns the names registered.
+    """
+    import litellm
+
+    registered: list[str] = []
+    for new_name, known_name in bot_config.PRICE_LIKE.items():
+        for prefix in ("", "anthropic/"):
+            if prefix + new_name in litellm.model_cost:
+                continue
+            entry = litellm.model_cost.get(prefix + known_name) or litellm.model_cost.get(known_name)
+            if not entry:
+                logger.warning(f"No price found for {known_name}; calls to {new_name} will not be counted")
+                continue
+            litellm.register_model({prefix + new_name: dict(entry)})
+            registered.append(prefix + new_name)
+    return registered
+
+
 def build_llms(tier: budget.Tier) -> dict[str, GeneralLlm]:
     """
     Models the forecasting-tools framework asks for by name. "default" comes
@@ -110,6 +131,7 @@ def build_slot_llms(tier: budget.Tier) -> dict[str, GeneralLlm]:
     assert tier.forecaster_model is not None
     return {
         "forecaster": _forecast_llm(tier.forecaster_model),
+        "candidate": _forecast_llm(bot_config.CANDIDATE_MODEL),
         "economy": _forecast_llm(bot_config.ECONOMY_MODEL),
         "helper": _forecast_llm(bot_config.HELPER_MODEL),
         "forecaster_medium": _forecast_llm(tier.forecaster_model, effort="medium"),
@@ -987,6 +1009,9 @@ if __name__ == "__main__":
 
     # Budget guard: pick the model tier from what the bot has already spent in
     # this credit cycle, and stop before the cycle budget is exceeded.
+    newly_priced = register_new_model_prices()
+    if newly_priced:
+        logger.info(f"Prices registered for models new to litellm: {newly_priced}")
     spent_before = budget.load_spent()
     tier = budget.pick_tier(spent_before)
     run_cap = budget.run_cap_usd(spent_before)

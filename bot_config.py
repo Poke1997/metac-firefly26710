@@ -25,13 +25,29 @@ ECONOMY_MODEL = _env("ECONOMY_MODEL", "anthropic/claude-opus-5-5")
 # Research, summaries, output parsing, and the forecaster on the minimal tier.
 HELPER_MODEL = _env("HELPER_MODEL", "anthropic/claude-sonnet-5-5")
 
+# A model being considered as a replacement for the forecaster. It only makes
+# shadow forecasts ("candidate" in SHADOW_FORECASTS), so it can be compared
+# with the forecaster on the same questions before anything is switched.
+# When you change this to a different model, the earlier candidate's scores
+# stay in the data under the same slot names: note the date of the change.
+CANDIDATE_MODEL = _env("CANDIDATE_MODEL", "anthropic/claude-opus-5-6")
+
+# Prices for models the installed litellm does not know yet: each new model is
+# charged like the listed older one (same list price). Without this the cost
+# tracker would count their calls as free.
+PRICE_LIKE = {
+    "claude-opus-5-6": "claude-opus-5-5",
+    "claude-sonnet-5-6": "claude-sonnet-5-5",
+}
+
 # Prompt used by the third submitted forecast. "template" turns the experiment off.
 CHALLENGER_VARIANT = _env("CHALLENGER_VARIANT", "base_rate_first")
 
 # Shadow forecasts are made and logged but never submitted. They exist to
 # compare cheaper setups against the forecaster on the same research.
-# Format: comma-separated "kind:count"; kinds are economy, helper, forecaster_medium.
-SHADOW_FORECASTS = _env("SHADOW_FORECASTS", "economy:2")
+# Format: comma-separated "kind:count"; kinds are candidate, economy, helper, forecaster_medium.
+# Until 2026-12-22 the default was "economy:2" (Opus 5.5 against the forecaster).
+SHADOW_FORECASTS = _env("SHADOW_FORECASTS", "candidate:2")
 # Experiments that run in parallel with the challenger as shadow forecasts
 # (see experiment.py). Comma-separated variant names; "none" turns them off.
 SHADOW_EXPERIMENTS = _env("SHADOW_EXPERIMENTS", "resolution_source,market_anchor")
@@ -59,6 +75,6 @@ def shadow_counts() -> dict[str, int]:
     counts: dict[str, int] = {}
     for part in SHADOW_FORECASTS.split(","):
         kind, _, number = part.strip().partition(":")
-        if kind in ("economy", "helper", "forecaster_medium") and number.isdigit():
+        if kind in ("candidate", "economy", "helper", "forecaster_medium") and number.isdigit():
             counts[kind] = int(number)
     return counts
