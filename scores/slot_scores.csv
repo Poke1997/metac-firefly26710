@@ -71,6 +71,15 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,56.56
 45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,lineup_submitted,,,58.496
 45409,45216,metaculus_cup,MultipleChoiceQuestion,2026-11-22T15:30:22+00:00,Javokhir Sindarov,lineup_1_forecaster_2_economy,,,56.56
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,control_1,template,anthropic/claude-fable-5-2,81.666
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,control_2,template,anthropic/claude-fable-5-2,80.094
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,challenger,base_rate_first,anthropic/claude-fable-5-2,78.476
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,shadow_economy_1,template,anthropic/claude-opus-5-5,81.666
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,shadow_economy_2,template,anthropic/claude-opus-5-5,81.666
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,shadow_helper_1,template,anthropic/claude-sonnet-5-5,78.476
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,80.094
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,lineup_submitted,,,80.094
+46897,46637,tournament,MultipleChoiceQuestion,2026-11-25T03:02:20+00:00,45,lineup_1_forecaster_2_economy,,,82.227
 47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,control_1,template,anthropic/claude-fable-5-2,35.614
 47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,control_2,template,anthropic/claude-fable-5-2,26.303
 47008,46751,tournament,BinaryQuestion,2026-11-25T18:02:02+00:00,yes,challenger,base_rate_first,anthropic/claude-fable-5-2,31.034
