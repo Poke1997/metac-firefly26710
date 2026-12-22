@@ -1,8 +1,8 @@
 {
-  "run_id": "20261222T030059Z_50959141569",
+  "run_id": "20261222T060104Z_50986129243",
   "mode": "tournament",
-  "started_utc": "2026-12-22T03:00:59+00:00",
-  "finished_utc": "2026-12-22T03:02:56+00:00",
+  "started_utc": "2026-12-22T06:01:04+00:00",
+  "finished_utc": "2026-12-22T06:02:56+00:00",
   "tier": "full",
   "forecaster_model": "anthropic/claude-fable-5-2",
   "slots": [
@@ -18,10 +18,10 @@
   "errors": [],
   "minibench_skipped_for_budget": 0,
   "shadows_affordable": true,
-  "run_cost_usd": 0.9275,
-  "run_cost_tracker_usd": 1.6863,
+  "run_cost_usd": 0.8994,
+  "run_cost_tracker_usd": 1.6353,
   "cost_unit": "billed estimate (tracker x COST_ESTIMATE_FACTOR)",
-  "cycle_spent_usd": 194.5955,
+  "cycle_spent_usd": 195.4949,
   "cycle_budget_usd": 250.0,
   "cycle_start": "2026-11-27"
 }
