@@ -1,15 +1,15 @@
 {
-  "scored_utc": "2026-12-23T01:39:21+00:00",
+  "scored_utc": "2026-12-24T01:43:41+00:00",
   "counts": {
-    "logged": 280,
+    "logged": 288,
     "resolved": 96,
     "canceled": 0,
     "scored": 96,
-    "waiting": 184
+    "waiting": 192
   },
   "shadow_slots": {
     "shadow_candidate_1": {
-      "attempts": 7,
+      "attempts": 15,
       "failures": 0,
       "failure_rate": 0.0,
       "models": [
@@ -17,7 +17,7 @@
       ]
     },
     "shadow_candidate_2": {
-      "attempts": 7,
+      "attempts": 15,
       "failures": 0,
       "failure_rate": 0.0,
       "models": [
@@ -65,7 +65,7 @@
       ]
     },
     "shadow_x_resolution_source": {
-      "attempts": 126,
+      "attempts": 134,
       "failures": 0,
       "failure_rate": 0.0,
       "models": [

@@ -1,6 +1,6 @@
 # Slot scores
 
-Scored 2026-12-23T01:39:21+00:00. Questions logged: 280; resolved and scored: 96; annulled: 0; not resolved yet: 184.
+Scored 2026-12-24T01:43:41+00:00. Questions logged: 288; resolved and scored: 96; annulled: 0; not resolved yet: 192.
 Challenger variant(s) in the data: base_rate_first.
 Rule: adopt only with at least 100 scored questions and a gain above 2 standard errors.
 
@@ -26,14 +26,14 @@ A failure is a forecast that did not come back (an error, or the model refusing 
 
 | Slot | Forecasts tried | Failures | Model(s) |
 |---|---|---|---|
-| shadow_candidate_1 | 7 | 0 (0.0%) | anthropic/claude-opus-5-6 |
-| shadow_candidate_2 | 7 | 0 (0.0%) | anthropic/claude-opus-5-6 |
+| shadow_candidate_1 | 15 | 0 (0.0%) | anthropic/claude-opus-5-6 |
+| shadow_candidate_2 | 15 | 0 (0.0%) | anthropic/claude-opus-5-6 |
 | shadow_economy_1 | 179 | 0 (0.0%) | anthropic/claude-opus-5-5 |
 | shadow_economy_2 | 179 | 0 (0.0%) | anthropic/claude-opus-5-5 |
 | shadow_forecaster_medium_1 | 60 | 0 (0.0%) | anthropic/claude-fable-5-2 |
 | shadow_helper_1 | 60 | 0 (0.0%) | anthropic/claude-sonnet-5-5 |
 | shadow_x_market_anchor | 55 | 0 (0.0%) | anthropic/claude-fable-5-2 |
-| shadow_x_resolution_source | 126 | 0 (0.0%) | anthropic/claude-fable-5-2 |
+| shadow_x_resolution_source | 134 | 0 (0.0%) | anthropic/claude-fable-5-2 |
 
 ## Comparisons: tournament and MiniBench only
 
