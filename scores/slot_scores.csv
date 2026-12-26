@@ -509,6 +509,15 @@ question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
 47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,37.851
 47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,lineup_submitted,,,16.35
 47196,46942,tournament,BinaryQuestion,2026-12-11T06:02:26+00:00,yes,lineup_1_forecaster_2_economy,,,-15.2
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,control_1,template,anthropic/claude-fable-5-2,15.456
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,control_2,template,anthropic/claude-fable-5-2,23.746
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,challenger,base_rate_first,anthropic/claude-fable-5-2,19.427
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,shadow_economy_1,template,anthropic/claude-opus-5-5,15.456
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,shadow_economy_2,template,anthropic/claude-opus-5-5,15.456
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,shadow_x_resolution_source,resolution_source,anthropic/claude-fable-5-2,15.456
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,shadow_x_market_anchor,market_anchor,anthropic/claude-fable-5-2,19.427
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,lineup_submitted,,,23.746
+47197,46943,tournament,NumericQuestion,2026-12-11T18:02:29+00:00,25.2,lineup_1_forecaster_2_economy,,,15.456
 47198,46944,tournament,MultipleChoiceQuestion,2026-12-11T21:02:03+00:00,Science data resumed,control_1,template,anthropic/claude-fable-5-2,-142.056
 47198,46944,tournament,MultipleChoiceQuestion,2026-12-11T21:02:03+00:00,Science data resumed,control_2,template,anthropic/claude-fable-5-2,-129.902
 47198,46944,tournament,MultipleChoiceQuestion,2026-12-11T21:02:03+00:00,Science data resumed,challenger,base_rate_first,anthropic/claude-fable-5-2,-119.181
