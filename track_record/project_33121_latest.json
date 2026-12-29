@@ -1,13 +1,13 @@
 {
-  "time_utc": "2026-12-28T01:17:32+00:00",
+  "time_utc": "2026-12-29T03:45:11+00:00",
   "project_id": 33121,
   "project_name": "Fall 2026 FutureEval Bot Tournament",
   "username": "Firefly26710",
-  "rank": 240,
-  "score": 329.70881896625616,
-  "questions_counted": 36,
+  "rank": 222,
+  "score": 411.58049243418424,
+  "questions_counted": 39,
   "prize": 0.0,
-  "ranked_entries": 1170,
+  "ranked_entries": 1298,
   "score_type": "spot_peer_tournament",
   "finalized": false
 }

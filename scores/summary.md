@@ -1,6 +1,6 @@
 # Slot scores
 
-Scored 2026-12-28T01:26:58+00:00. Questions logged: 302; resolved and scored: 160; annulled: 0; not resolved yet: 142.
+Scored 2026-12-29T03:56:14+00:00. Questions logged: 344; resolved and scored: 164; annulled: 0; not resolved yet: 180.
 Challenger variant(s) in the data: base_rate_first.
 Rule: adopt only with at least 100 scored questions and a gain above 2 standard errors.
 
@@ -8,17 +8,20 @@ Score: 0 = no better than an uninformed forecast; higher is better (see score_sl
 
 | Slot | Questions | Mean score |
 |---|---|---|
-| challenger | 160 | 22.57 |
-| control_1 | 160 | 22.27 |
-| control_2 | 160 | 24.24 |
-| lineup_1_forecaster_2_economy | 90 | 20.96 |
-| lineup_submitted | 160 | 23.54 |
-| shadow_economy_1 | 90 | 21.53 |
-| shadow_economy_2 | 90 | 20.71 |
-| shadow_forecaster_medium_1 | 14 | 48.15 |
-| shadow_helper_1 | 14 | 46.55 |
-| shadow_x_market_anchor | 32 | 28.54 |
-| shadow_x_resolution_source | 76 | 18.07 |
+| challenger | 164 | 23.58 |
+| control_1 | 164 | 23.14 |
+| control_2 | 164 | 25.1 |
+| lineup_1_forecaster_2_candidate | 1 | -12.03 |
+| lineup_1_forecaster_2_economy | 93 | 22.99 |
+| lineup_submitted | 164 | 24.45 |
+| shadow_candidate_1 | 1 | 0.0 |
+| shadow_candidate_2 | 1 | -12.03 |
+| shadow_economy_1 | 93 | 23.51 |
+| shadow_economy_2 | 93 | 22.71 |
+| shadow_forecaster_medium_1 | 15 | 49.57 |
+| shadow_helper_1 | 15 | 47.43 |
+| shadow_x_market_anchor | 33 | 30.39 |
+| shadow_x_resolution_source | 79 | 19.59 |
 
 ## Shadow slots: every logged question, resolved or not
 
@@ -26,37 +29,41 @@ A failure is a forecast that did not come back (an error, or the model refusing 
 
 | Slot | Forecasts tried | Failures | Model(s) |
 |---|---|---|---|
-| shadow_candidate_1 | 29 | 0 (0.0%) | anthropic/claude-opus-5-6 |
-| shadow_candidate_2 | 29 | 0 (0.0%) | anthropic/claude-opus-5-6 |
+| shadow_candidate_1 | 71 | 0 (0.0%) | anthropic/claude-opus-5-6 |
+| shadow_candidate_2 | 71 | 0 (0.0%) | anthropic/claude-opus-5-6 |
 | shadow_economy_1 | 179 | 0 (0.0%) | anthropic/claude-opus-5-5 |
 | shadow_economy_2 | 179 | 0 (0.0%) | anthropic/claude-opus-5-5 |
 | shadow_forecaster_medium_1 | 60 | 0 (0.0%) | anthropic/claude-fable-5-2 |
 | shadow_helper_1 | 60 | 0 (0.0%) | anthropic/claude-sonnet-5-5 |
-| shadow_x_market_anchor | 62 | 0 (0.0%) | anthropic/claude-fable-5-2 |
-| shadow_x_resolution_source | 148 | 0 (0.0%) | anthropic/claude-fable-5-2 |
+| shadow_x_market_anchor | 86 | 0 (0.0%) | anthropic/claude-fable-5-2 |
+| shadow_x_resolution_source | 190 | 0 (0.0%) | anthropic/claude-fable-5-2 |
 
 ## Comparisons: tournament and MiniBench only
 
 | Comparison | Questions | Mean difference | Standard error | Reading |
 |---|---|---|---|---|
-| challenger vs controls | 152 | -0.62 | 1.5 | no detectable difference |
-| control_1 vs control_2 (noise check) | 152 | -2.04 | 1.47 | no detectable difference |
-| economy model vs controls | 82 | -1.23 | 1.94 | provisional, 82 of 100 questions: no detectable difference |
+| challenger vs controls | 155 | -0.52 | 1.47 | no detectable difference |
+| control_1 vs control_2 (noise check) | 155 | -2.02 | 1.44 | no detectable difference |
+| candidate model vs controls | 1 | 10.81 | - | too early (1 question) |
+| 1 forecaster + 2 candidate vs submitted line-up | 1 | 3.17 | - | too early (1 question) |
+| economy model vs controls | 84 | -1.25 | 1.89 | provisional, 84 of 100 questions: no detectable difference |
 | helper model vs controls | 6 | -1.32 | 13.14 | provisional, 6 of 100 questions: no detectable difference |
 | forecaster at medium effort vs controls | 6 | 6.54 | 9.49 | provisional, 6 of 100 questions: no detectable difference |
-| 1 forecaster + 2 economy vs submitted line-up | 82 | -2.45 | 2.35 | provisional, 82 of 100 questions: no detectable difference |
-| resolution source check vs controls | 76 | 0.32 | 2.81 | provisional, 76 of 100 questions: no detectable difference |
-| market anchor vs controls (numeric questions) | 32 | -5.83 | 4.7 | provisional, 32 of 100 questions: no detectable difference |
+| 1 forecaster + 2 economy vs submitted line-up | 84 | -2.41 | 2.29 | provisional, 84 of 100 questions: no detectable difference |
+| resolution source check vs controls | 79 | 0.42 | 2.7 | provisional, 79 of 100 questions: no detectable difference |
+| market anchor vs controls (numeric questions) | 33 | -5.66 | 4.56 | provisional, 33 of 100 questions: no detectable difference |
 
 ## Comparisons: all logged questions
 
 | Comparison | Questions | Mean difference | Standard error | Reading |
 |---|---|---|---|---|
-| challenger vs controls | 160 | -0.69 | 1.42 | no detectable difference |
-| control_1 vs control_2 (noise check) | 160 | -1.98 | 1.4 | no detectable difference |
-| economy model vs controls | 90 | -0.06 | 2.27 | provisional, 90 of 100 questions: no detectable difference |
-| helper model vs controls | 14 | 6.72 | 10.76 | provisional, 14 of 100 questions: no detectable difference |
-| forecaster at medium effort vs controls | 14 | 8.32 | 10.18 | provisional, 14 of 100 questions: no detectable difference |
-| 1 forecaster + 2 economy vs submitted line-up | 90 | -1.09 | 2.57 | provisional, 90 of 100 questions: no detectable difference |
-| resolution source check vs controls | 76 | 0.32 | 2.81 | provisional, 76 of 100 questions: no detectable difference |
-| market anchor vs controls (numeric questions) | 32 | -5.83 | 4.7 | provisional, 32 of 100 questions: no detectable difference |
+| challenger vs controls | 164 | -0.54 | 1.39 | no detectable difference |
+| control_1 vs control_2 (noise check) | 164 | -1.97 | 1.37 | no detectable difference |
+| candidate model vs controls | 1 | 10.81 | - | too early (1 question) |
+| 1 forecaster + 2 candidate vs submitted line-up | 1 | 3.17 | - | too early (1 question) |
+| economy model vs controls | 93 | -0.1 | 2.19 | provisional, 93 of 100 questions: no detectable difference |
+| helper model vs controls | 15 | 5.63 | 10.08 | provisional, 15 of 100 questions: no detectable difference |
+| forecaster at medium effort vs controls | 15 | 7.77 | 9.5 | provisional, 15 of 100 questions: no detectable difference |
+| 1 forecaster + 2 economy vs submitted line-up | 93 | -1.12 | 2.49 | provisional, 93 of 100 questions: no detectable difference |
+| resolution source check vs controls | 79 | 0.42 | 2.7 | provisional, 79 of 100 questions: no detectable difference |
+| market anchor vs controls (numeric questions) | 33 | -5.66 | 4.56 | provisional, 33 of 100 questions: no detectable difference |

@@ -1,15 +1,15 @@
 {
-  "scored_utc": "2026-12-28T01:26:58+00:00",
+  "scored_utc": "2026-12-29T03:56:14+00:00",
   "counts": {
-    "logged": 302,
-    "resolved": 160,
+    "logged": 344,
+    "resolved": 164,
     "canceled": 0,
-    "scored": 160,
-    "waiting": 142
+    "scored": 164,
+    "waiting": 180
   },
   "shadow_slots": {
     "shadow_candidate_1": {
-      "attempts": 29,
+      "attempts": 71,
       "failures": 0,
       "failure_rate": 0.0,
       "models": [
@@ -17,7 +17,7 @@
       ]
     },
     "shadow_candidate_2": {
-      "attempts": 29,
+      "attempts": 71,
       "failures": 0,
       "failure_rate": 0.0,
       "models": [
@@ -57,7 +57,7 @@
       ]
     },
     "shadow_x_market_anchor": {
-      "attempts": 62,
+      "attempts": 86,
       "failures": 0,
       "failure_rate": 0.0,
       "models": [
@@ -65,7 +65,7 @@
       ]
     },
     "shadow_x_resolution_source": {
-      "attempts": 148,
+      "attempts": 190,
       "failures": 0,
       "failure_rate": 0.0,
       "models": [
@@ -79,69 +79,93 @@
   "rule": "adopt only with at least 100 scored questions and a gain above 2 standard errors",
   "slots": {
     "challenger": {
-      "questions": 160,
-      "mean_score": 22.57
+      "questions": 164,
+      "mean_score": 23.58
     },
     "control_1": {
-      "questions": 160,
-      "mean_score": 22.27
+      "questions": 164,
+      "mean_score": 23.14
     },
     "control_2": {
-      "questions": 160,
-      "mean_score": 24.24
+      "questions": 164,
+      "mean_score": 25.1
+    },
+    "lineup_1_forecaster_2_candidate": {
+      "questions": 1,
+      "mean_score": -12.03
     },
     "lineup_1_forecaster_2_economy": {
-      "questions": 90,
-      "mean_score": 20.96
+      "questions": 93,
+      "mean_score": 22.99
     },
     "lineup_submitted": {
-      "questions": 160,
-      "mean_score": 23.54
+      "questions": 164,
+      "mean_score": 24.45
+    },
+    "shadow_candidate_1": {
+      "questions": 1,
+      "mean_score": 0.0
+    },
+    "shadow_candidate_2": {
+      "questions": 1,
+      "mean_score": -12.03
     },
     "shadow_economy_1": {
-      "questions": 90,
-      "mean_score": 21.53
+      "questions": 93,
+      "mean_score": 23.51
     },
     "shadow_economy_2": {
-      "questions": 90,
-      "mean_score": 20.71
+      "questions": 93,
+      "mean_score": 22.71
     },
     "shadow_forecaster_medium_1": {
-      "questions": 14,
-      "mean_score": 48.15
+      "questions": 15,
+      "mean_score": 49.57
     },
     "shadow_helper_1": {
-      "questions": 14,
-      "mean_score": 46.55
+      "questions": 15,
+      "mean_score": 47.43
     },
     "shadow_x_market_anchor": {
-      "questions": 32,
-      "mean_score": 28.54
+      "questions": 33,
+      "mean_score": 30.39
     },
     "shadow_x_resolution_source": {
-      "questions": 76,
-      "mean_score": 18.07
+      "questions": 79,
+      "mean_score": 19.59
     }
   },
   "comparisons": {
     "tournament and MiniBench only": {
       "challenger vs controls": {
-        "questions": 152,
-        "mean_difference": -0.62,
-        "standard_error": 1.5,
-        "verdict": "no detectable difference"
-      },
-      "control_1 vs control_2 (noise check)": {
-        "questions": 152,
-        "mean_difference": -2.04,
+        "questions": 155,
+        "mean_difference": -0.52,
         "standard_error": 1.47,
         "verdict": "no detectable difference"
       },
+      "control_1 vs control_2 (noise check)": {
+        "questions": 155,
+        "mean_difference": -2.02,
+        "standard_error": 1.44,
+        "verdict": "no detectable difference"
+      },
+      "candidate model vs controls": {
+        "questions": 1,
+        "mean_difference": 10.81,
+        "standard_error": null,
+        "verdict": "too early (1 question)"
+      },
+      "1 forecaster + 2 candidate vs submitted line-up": {
+        "questions": 1,
+        "mean_difference": 3.17,
+        "standard_error": null,
+        "verdict": "too early (1 question)"
+      },
       "economy model vs controls": {
-        "questions": 82,
-        "mean_difference": -1.23,
-        "standard_error": 1.94,
-        "verdict": "provisional, 82 of 100 questions: no detectable difference"
+        "questions": 84,
+        "mean_difference": -1.25,
+        "standard_error": 1.89,
+        "verdict": "provisional, 84 of 100 questions: no detectable difference"
       },
       "helper model vs controls": {
         "questions": 6,
@@ -156,72 +180,84 @@
         "verdict": "provisional, 6 of 100 questions: no detectable difference"
       },
       "1 forecaster + 2 economy vs submitted line-up": {
-        "questions": 82,
-        "mean_difference": -2.45,
-        "standard_error": 2.35,
-        "verdict": "provisional, 82 of 100 questions: no detectable difference"
+        "questions": 84,
+        "mean_difference": -2.41,
+        "standard_error": 2.29,
+        "verdict": "provisional, 84 of 100 questions: no detectable difference"
       },
       "resolution source check vs controls": {
-        "questions": 76,
-        "mean_difference": 0.32,
-        "standard_error": 2.81,
-        "verdict": "provisional, 76 of 100 questions: no detectable difference"
+        "questions": 79,
+        "mean_difference": 0.42,
+        "standard_error": 2.7,
+        "verdict": "provisional, 79 of 100 questions: no detectable difference"
       },
       "market anchor vs controls (numeric questions)": {
-        "questions": 32,
-        "mean_difference": -5.83,
-        "standard_error": 4.7,
-        "verdict": "provisional, 32 of 100 questions: no detectable difference"
+        "questions": 33,
+        "mean_difference": -5.66,
+        "standard_error": 4.56,
+        "verdict": "provisional, 33 of 100 questions: no detectable difference"
       }
     },
     "all logged questions": {
       "challenger vs controls": {
-        "questions": 160,
-        "mean_difference": -0.69,
-        "standard_error": 1.42,
+        "questions": 164,
+        "mean_difference": -0.54,
+        "standard_error": 1.39,
         "verdict": "no detectable difference"
       },
       "control_1 vs control_2 (noise check)": {
-        "questions": 160,
-        "mean_difference": -1.98,
-        "standard_error": 1.4,
+        "questions": 164,
+        "mean_difference": -1.97,
+        "standard_error": 1.37,
         "verdict": "no detectable difference"
       },
+      "candidate model vs controls": {
+        "questions": 1,
+        "mean_difference": 10.81,
+        "standard_error": null,
+        "verdict": "too early (1 question)"
+      },
+      "1 forecaster + 2 candidate vs submitted line-up": {
+        "questions": 1,
+        "mean_difference": 3.17,
+        "standard_error": null,
+        "verdict": "too early (1 question)"
+      },
       "economy model vs controls": {
-        "questions": 90,
-        "mean_difference": -0.06,
-        "standard_error": 2.27,
-        "verdict": "provisional, 90 of 100 questions: no detectable difference"
+        "questions": 93,
+        "mean_difference": -0.1,
+        "standard_error": 2.19,
+        "verdict": "provisional, 93 of 100 questions: no detectable difference"
       },
       "helper model vs controls": {
-        "questions": 14,
-        "mean_difference": 6.72,
-        "standard_error": 10.76,
-        "verdict": "provisional, 14 of 100 questions: no detectable difference"
+        "questions": 15,
+        "mean_difference": 5.63,
+        "standard_error": 10.08,
+        "verdict": "provisional, 15 of 100 questions: no detectable difference"
       },
       "forecaster at medium effort vs controls": {
-        "questions": 14,
-        "mean_difference": 8.32,
-        "standard_error": 10.18,
-        "verdict": "provisional, 14 of 100 questions: no detectable difference"
+        "questions": 15,
+        "mean_difference": 7.77,
+        "standard_error": 9.5,
+        "verdict": "provisional, 15 of 100 questions: no detectable difference"
       },
       "1 forecaster + 2 economy vs submitted line-up": {
-        "questions": 90,
-        "mean_difference": -1.09,
-        "standard_error": 2.57,
-        "verdict": "provisional, 90 of 100 questions: no detectable difference"
+        "questions": 93,
+        "mean_difference": -1.12,
+        "standard_error": 2.49,
+        "verdict": "provisional, 93 of 100 questions: no detectable difference"
       },
       "resolution source check vs controls": {
-        "questions": 76,
-        "mean_difference": 0.32,
-        "standard_error": 2.81,
-        "verdict": "provisional, 76 of 100 questions: no detectable difference"
+        "questions": 79,
+        "mean_difference": 0.42,
+        "standard_error": 2.7,
+        "verdict": "provisional, 79 of 100 questions: no detectable difference"
       },
       "market anchor vs controls (numeric questions)": {
-        "questions": 32,
-        "mean_difference": -5.83,
-        "standard_error": 4.7,
-        "verdict": "provisional, 32 of 100 questions: no detectable difference"
+        "questions": 33,
+        "mean_difference": -5.66,
+        "standard_error": 4.56,
+        "verdict": "provisional, 33 of 100 questions: no detectable difference"
       }
     }
   }
