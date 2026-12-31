@@ -1,4 +1,13 @@
 question_id,post_id,mode,type,forecast_utc,resolution,slot,variant,model,score
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,control_1,template,anthropic/claude-fable-5-2,159.384
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,control_2,template,anthropic/claude-fable-5-2,184.444
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,challenger,base_rate_first,anthropic/claude-fable-5-2,184.444
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,shadow_economy_1,template,anthropic/claude-opus-5-5,111.106
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,shadow_economy_2,template,anthropic/claude-opus-5-5,111.106
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,shadow_helper_1,template,anthropic/claude-sonnet-5-5,113.379
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,shadow_forecaster_medium_1,template,anthropic/claude-fable-5-2,22.316
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,lineup_submitted,,,184.444
+46912,46652,metaculus_cup,DateQuestion,2026-11-22T15:16:05+00:00,2026-12-14 15:52:00+00:00,lineup_1_forecaster_2_economy,,,111.106
 46666,46435,metaculus_cup,DiscreteQuestion,2026-11-22T15:18:02+00:00,15.6,control_1,template,anthropic/claude-fable-5-2,-97.451
 46666,46435,metaculus_cup,DiscreteQuestion,2026-11-22T15:18:02+00:00,15.6,control_2,template,anthropic/claude-fable-5-2,-96.537
 46666,46435,metaculus_cup,DiscreteQuestion,2026-11-22T15:18:02+00:00,15.6,challenger,base_rate_first,anthropic/claude-fable-5-2,-97.451
