@@ -41,8 +41,8 @@ jobs:
           HELPER_MODEL: ${{ vars.HELPER_MODEL }}
       - name: Save leaderboard standing
         continue-on-error: true
-        # Numeric Metaculus project ids. 33121 = Fall 2026 FutureEval Bot Tournament.
-        run: uv run python track_record.py ${{ vars.TRACK_RECORD_PROJECT_IDS || '33121' }}
+        # Numeric Metaculus project ids. 33121 = Fall 2026, 33232 = Spring 2027 FutureEval Bot Tournament.
+        run: uv run python track_record.py ${{ vars.TRACK_RECORD_PROJECT_IDS || '33121 33232' }}
         env:
           METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
       - name: Score forecast slots against outcomes
