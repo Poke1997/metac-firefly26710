@@ -328,6 +328,7 @@ COMPARISONS = [
     ("1 forecaster + 2 economy vs submitted line-up", ["lineup_1_forecaster_2_economy"], ["lineup_submitted"]),
     ("resolution source check vs controls", ["shadow_x_resolution_source"], ["control_1", "control_2"]),
     ("market anchor vs controls (numeric questions)", ["shadow_x_market_anchor"], ["control_1", "control_2"]),
+    ("status check vs controls (binary and multiple choice)", ["shadow_x_status_check"], ["control_1", "control_2"]),
 ]
 SCOPES = [("tournament and MiniBench only", {"tournament"}), ("all logged questions", None)]
 
