@@ -16,7 +16,7 @@ General adoption rule (set 2026-11-23): at least 100 scored questions, and a gai
 ---
 
 ## D1. Challenger prompt "base_rate_first": adopt or drop
-- Status: open
+- Status: open. Readout 2027-01-02: 176 questions, -0.79, SE 1.34, verdict no detectable difference -> rule says drop. Claude recommends drop; it is implemented in pull request #7 and becomes `done` when Poke merges it (see D11).
 - Trigger: comparison "challenger vs controls" has 100 or more questions (83 on 2026-12-21).
 - Rule: verdict "better" -> make it the prompt for all three submitted forecasts. Anything else -> drop it.
 - Then: put the best-looking shadow experiment (D3, D4) into the challenger slot, or the next idea in
@@ -36,13 +36,13 @@ General adoption rule (set 2026-11-23): at least 100 scored questions, and a gai
 - Who acts: Poke says go; Claude changes the line-up by pull request, with a Test Bot run first.
 
 ## D3. Shadow experiment "resolution_source" (read the resolution source directly)
-- Status: open (running since 2026-12-05)
+- Status: open (running since 2026-12-05). Readout 2027-01-02: 97 of 100 questions, -0.15, SE 2.29. Claude recommends switching it off now; implemented in pull request #7 (see D11).
 - Trigger: comparison "resolution source check vs controls" has 100 or more questions (12 on 2026-12-21).
 - Rule: verdict "better" -> promote (challenger slot first, or straight into all slots if D1 is settled).
   Anything else -> switch the shadow off to save credit.
 
 ## D4. Shadow experiment "market_anchor" (numeric questions only)
-- Status: open (running since 2026-12-05)
+- Status: open (running since 2026-12-05). Readout 2027-01-02: 43 questions, -7.21, SE 4.28. Claude recommends stopping early (it cannot plausibly reach "better" by 100 questions); this departs from the 100-question rule, so it is Poke's call; implemented in pull request #7 (see D11).
 - Trigger: comparison "market anchor vs controls (numeric questions)" has 100 or more questions
   (3 on 2026-12-21), or the date reaches 2027-02-20, whichever comes first.
 - Rule: at 100 questions, as D3. If the date comes first, decide on the provisional reading and say so.
@@ -68,13 +68,14 @@ General adoption rule (set 2026-11-23): at least 100 scored questions, and a gai
 
 ## D8. Cost-factor check after each credit renewal
 - Status: recurring
-- Trigger: first weekly review after the 27th of each month.
+- Trigger: first weekly review after the 24th of each month (the credit renews on the 24th).
 - Do: Poke asks Claude to compare the bot's ledger with the Claude Console billing page for the cycle that
   just ended (credit used, prepaid balance left). Adjust COST_ESTIMATE_FACTOR if they differ by more than 10%.
-- Last done: 2026-12-05 (factor measured 0.50, set 0.55).
+- Last done: 2027-01-02. Console: the 2026-11-24 grant was used in full and $8.22 came from prepaid ($73.86 prepaid left, expires 2027-03-01); the 2026-12-24 grant had $120.35 of $200 left. Billed cost was 0.48 to 0.50 of the tracker figure against the 0.55 the bot uses, so the ledger overstates by about 10%: factor kept at 0.55. Finding: the credit is granted on the 24th, not the 27th (fixed in pull request #7).
+- Before that: 2026-12-05 (factor measured 0.50, set 0.55).
 
 ## D9. Spring 2027 season setup
-- Status: open
+- Status: open. Checked 2027-01-02: the Spring 2027 FutureEval Bot Tournament exists (slug spring-futureeval-2027, project 33232), starts 2027-01-25, ends 2027-05-01, one practice question open. The bot was wired to Fall only; pull request #7 adds Spring (see D11). Still to do after the merge: confirm a Spring forecast in the run records; submit the Metaculus season form for Spring 2027 (D12); save the Fall leaderboard evidence once `finalized` is true.
 - Trigger: Metaculus opens the Spring 2027 bot tournament (expected early January 2027; Fall closes 2027-01-06).
 - Do: confirm the bot forecasts on the new tournament, update the project id used by track_record and the
   README, save evidence of the Fall leaderboard once `finalized` is true.
@@ -84,3 +85,27 @@ General adoption rule (set 2026-11-23): at least 100 scored questions, and a gai
 - Status: information only, no action
 - Data: `shadow_economy_1/2`, 2026-12-05 to 2026-12-22. Read "economy model vs controls" once most of
   those questions have resolved; it is a second opinion for D2, not a decision of its own.
+
+## D11. Merge pull request #7 (Spring 2027, credit day 24, readouts D1/D3/D4)
+- Status: open
+- Trigger: now. Hard date: before 2027-01-25, when the Spring tournament starts; without it the bot does not forecast Spring questions at all.
+- Check: `bot_config.py` on main contains MAIN_TOURNAMENTS once it is merged.
+- Who acts: Poke presses "Squash and merge" at https://github.com/Poke1997/metac-firefly26710/pull/7 (or tells Claude which of D1/D3/D4 to take out first).
+
+## D12. Metaculus season form for Spring 2027
+- Status: open
+- Trigger: now. The form (https://forms.gle/aQdYMq9Pisrf1v7d8) says on 2027-01-02 that it is required every season and has a "Spring 2027" choice. Its credit question still shows the old "closed for the Fall season" note, so whether free LLM credits have reopened is not known; choosing "Yes (move to next section)" shows it.
+- Note: the form asks bot makers not to send AI-initiated emails and asks how automated the bot is. Poke should answer the free-text questions in his own words; Claude can fill the factual fields with him.
+- Who acts: Poke, with Claude's help, before 2027-01-25.
+
+## D13. AskNews access for Spring 2027
+- Status: open
+- Trigger: now (applications opened 2027-01-01; Fall applications closed when that season started, so apply before 2027-01-25).
+- Who acts: Poke says "send the AskNews Spring application" and Claude checks the current method and sends it, or he replies in the Gmail thread himself.
+- Then: when the key arrives, AskNews enters as a research experiment (challenger or shadow), not for all forecasts.
+
+## D14. Next experiment for the free challenger slot and the spare credit
+- Status: open (proposal by Claude 2027-01-02, not decided)
+- Background: three prompt-level experiments showed no detectable effect, and offline checks on the logged forecasts show no gain from more forecasts per question (5 against 3: -0.89, SE 0.71) and little from 3 against 1 (+1.16, SE 0.95). The worst misses are questions where the research missed the current state of the world. So the next lever to test is research, not prompts.
+- Proposal: a shadow with deeper research (the candidate model doing the web research with a larger search budget), then AskNews when the key arrives (D13).
+- Trigger: D11 is done.
