@@ -1076,11 +1076,15 @@ if __name__ == "__main__":
     with MonetaryCostManager(run_cap) as cost_manager:
         try:
             if run_mode == "tournament":
-                forecast_reports += asyncio.run(
-                    bot.forecast_on_tournament(
-                        client.CURRENT_AI_COMPETITION_ID, return_exceptions=True
-                    )
-                )
+                for tournament in bot_config.main_tournaments():
+                    try:
+                        forecast_reports += asyncio.run(
+                            bot.forecast_on_tournament(tournament, return_exceptions=True)
+                        )
+                    except Exception as error:
+                        # One tournament failing (closed, renamed) must not stop the others.
+                        logger.error(f"Tournament {tournament}: {type(error).__name__}: {error}")
+                        forecast_reports.append(error)
                 if os.getenv("INCLUDE_MINIBENCH", "true").lower() != "false":
                     # Main tournament first: MiniBench only gets credit the main
                     # tournament is not expected to need before the credit renews.

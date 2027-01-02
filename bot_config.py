@@ -41,7 +41,9 @@ PRICE_LIKE = {
 }
 
 # Prompt used by the third submitted forecast. "template" turns the experiment off.
-CHALLENGER_VARIANT = _env("CHALLENGER_VARIANT", "base_rate_first")
+# "base_rate_first" ran from 2026-11-22 to 2027-01-02 and was dropped: 176 scored
+# questions, no detectable difference from the controls (decision D1).
+CHALLENGER_VARIANT = _env("CHALLENGER_VARIANT", "template")
 
 # Shadow forecasts are made and logged but never submitted. They exist to
 # compare cheaper setups against the forecaster on the same research.
@@ -50,7 +52,22 @@ CHALLENGER_VARIANT = _env("CHALLENGER_VARIANT", "base_rate_first")
 SHADOW_FORECASTS = _env("SHADOW_FORECASTS", "candidate:2")
 # Experiments that run in parallel with the challenger as shadow forecasts
 # (see experiment.py). Comma-separated variant names; "none" turns them off.
-SHADOW_EXPERIMENTS = _env("SHADOW_EXPERIMENTS", "resolution_source,market_anchor")
+# "resolution_source" and "market_anchor" ran from 2026-12-05 to 2027-01-02 and
+# were switched off: neither beat the controls (decisions D3 and D4).
+SHADOW_EXPERIMENTS = _env("SHADOW_EXPERIMENTS", "none")
+
+# Main tournaments to forecast on, in order: numeric Metaculus project ids or
+# slugs. 33121 = Fall 2026 FutureEval (closes 2027-01-06); the Spring 2027
+# FutureEval Bot Tournament (project 33232) starts 2027-01-25.
+MAIN_TOURNAMENTS = _env("MAIN_TOURNAMENTS", "33121,spring-futureeval-2027")
+
+
+def main_tournaments() -> list[int | str]:
+    return [
+        int(item) if item.strip().isdigit() else item.strip()
+        for item in MAIN_TOURNAMENTS.split(",")
+        if item.strip()
+    ]
 # Shadows stop by themselves at the start of this UTC date. The default is the
 # last credit renewal before the prepaid API balance expires (2027-03-01).
 SHADOWS_UNTIL = _env("SHADOWS_UNTIL", "2027-02-27")

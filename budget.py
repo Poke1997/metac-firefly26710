@@ -19,7 +19,8 @@ forecast only with credit the main tournament is not expected to need.
 
 Settings (environment variables, all optional):
     BUDGET_USD               credit per cycle in USD (default 190: $200 of credit less a margin)
-    BUDGET_CYCLE_DAY         day of month the credit renews, in UTC (default 27)
+    BUDGET_CYCLE_DAY         day of month the credit renews, in UTC (default 24; the Console shows the
+                             grant dated the 24th, checked 2027-01-02. It was 27 until then.)
     BUDGET_PER_RUN_USD       hard cap for one run, in the tracker's dollars (default 40, about 22 billed)
     MAIN_QUESTIONS_PER_DAY   questions the main tournament is expected to open per day (default 4.5)
     COST_FULL_USD            expected cost of one question on the full tier (default 0.65)
@@ -28,7 +29,7 @@ Settings (environment variables, all optional):
     COST_ESTIMATE_FACTOR     billed cost divided by the cost the run-time tracker reports (default 0.55)
     MINIBENCH_USD_PER_DAY    credit MiniBench is expected to need per day, averaged (default 2.4)
     PREPAID_EXTRA_USD        added to the budget until PREPAID_UNTIL, to use up a prepaid balance (default 60)
-    PREPAID_UNTIL            UTC date from which the extra no longer applies (default 2027-02-27)
+    PREPAID_UNTIL            UTC date from which the extra no longer applies (default 2027-02-24)
 
 Shadow forecasts come third, after the main tournament and MiniBench: they run
 only while the remaining credit exceeds what those two are expected to need.
@@ -98,7 +99,7 @@ def billed(tracker_usd: float) -> float:
 def prepaid_extra_usd(today: date | None = None) -> float:
     today = today or datetime.now(timezone.utc).date()
     try:
-        until = date.fromisoformat(os.getenv("PREPAID_UNTIL", "").strip() or "2027-02-27")
+        until = date.fromisoformat(os.getenv("PREPAID_UNTIL", "").strip() or "2027-02-24")
     except ValueError:
         return 0.0
     return _env_float("PREPAID_EXTRA_USD", 60.0) if today < until else 0.0
@@ -113,7 +114,7 @@ def per_run_cap_usd() -> float:
 
 
 def cycle_day() -> int:
-    return max(1, min(28, int(_env_float("BUDGET_CYCLE_DAY", 27))))
+    return max(1, min(28, int(_env_float("BUDGET_CYCLE_DAY", 24))))
 
 
 def cycle_start(today: date | None = None) -> date:
@@ -137,7 +138,14 @@ def load_spent(today: date | None = None) -> float:
         logger.warning(f"Could not read budget ledger ({error}); treating spend as 0")
         return 0.0
     if data.get("cycle_start") != start:
-        return 0.0
+        # A ledger whose cycle began inside the current cycle still counts. This
+        # happens once, when the renewal day setting is moved to an earlier day.
+        try:
+            ledger_start = date.fromisoformat(str(data.get("cycle_start")))
+        except ValueError:
+            return 0.0
+        if not (cycle_start(today) < ledger_start < next_cycle_start(today)):
+            return 0.0
     spent = float(data.get("spent_usd", 0.0))
     # Ledgers written before 2026-12-05 hold the tracker's uncorrected figure.
     return spent if data.get("unit") == "billed" else billed(spent)
