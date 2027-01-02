@@ -54,7 +54,9 @@ SHADOW_FORECASTS = _env("SHADOW_FORECASTS", "candidate:2")
 # (see experiment.py). Comma-separated variant names; "none" turns them off.
 # "resolution_source" and "market_anchor" ran from 2026-12-05 to 2027-01-02 and
 # were switched off: neither beat the controls (decisions D3 and D4).
-SHADOW_EXPERIMENTS = _env("SHADOW_EXPERIMENTS", "none")
+# "status_check" (decision D14, from 2027-01-02): a separate latest-status search
+# for binary and multiple-choice questions.
+SHADOW_EXPERIMENTS = _env("SHADOW_EXPERIMENTS", "status_check")
 
 # Main tournaments to forecast on, in order: numeric Metaculus project ids or
 # slugs. 33121 = Fall 2026 FutureEval (closes 2027-01-06); the Spring 2027

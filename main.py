@@ -395,6 +395,17 @@ class FireflyBot(ForecastBot):
                 If the quantity is not a market or economic one, give the closest equivalents: the recent trend and the typical variation between comparable periods. If you could not find something, say so instead of guessing.
                 """
             )
+        elif kind == "status_check":
+            task = clean_indents(
+                """
+                Your only task is to establish the latest status of what this question asks about. Run several searches (the event itself, the key people or organisations, and the official or primary source) and look for items dated within the last 14 days. Report, in under 300 words, every item with its date and URL:
+                1. Has the event, threshold or outcome in the question already happened or been officially announced? Answer yes, no or cannot confirm, and give the evidence.
+                2. The most recent dated development you found, and how it bears on each outcome.
+                3. Anything scheduled between today and the resolution date that could decide the question: votes, rulings, releases, launches, deadlines, meetings, data publications, forecasts of weather or similar.
+                4. The newest date among your sources. If nothing you found is from the last 14 days, say "current status could not be confirmed" in those words.
+                Do not give probabilities and do not guess.
+                """
+            )
         else:
             raise ValueError(f"Unknown extra research kind: {kind}")
         return header + "\n\n" + task

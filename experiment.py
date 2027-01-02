@@ -51,6 +51,14 @@ MARKET_ANCHOR_PREFACE = """The research ends with a QUANTITATIVE ANCHORS section
 """
 
 
+STATUS_CHECK_PREFACE = """The research ends with a LATEST STATUS CHECK: a separate search for what has happened in the last two weeks and what is scheduled before the question closes. Before anything else:
+- Restate the current status it reports, with dates, and say plainly whether the event in question has already happened, is under way, or has a scheduled trigger before the deadline.
+- If the check says the current status could not be confirmed, say so, and do not give any outcome less than 5% or more than 95% on the strength of older information alone.
+- Where the check and the rest of the research disagree about the current state, go with the more recent dated source and say which one that is.
+
+"""
+
+
 @dataclass(frozen=True)
 class ShadowExperiment:
     variant: str
@@ -65,6 +73,11 @@ SHADOW_EXPERIMENTS = {
     ),
     "market_anchor": ShadowExperiment(
         "market_anchor", MARKET_ANCHOR_PREFACE, "QUANTITATIVE ANCHORS", ("NumericQuestion", "DiscreteQuestion")
+    ),
+    # Decision D14 (2027-01-02): the worst misses were binary questions where a low
+    # probability was given to something that had already happened or was about to.
+    "status_check": ShadowExperiment(
+        "status_check", STATUS_CHECK_PREFACE, "LATEST STATUS CHECK", ("BinaryQuestion", "MultipleChoiceQuestion")
     ),
 }
 
