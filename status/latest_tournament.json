@@ -1,8 +1,8 @@
 {
-  "run_id": "20270101T203052Z_53195400884",
+  "run_id": "20270102T014537Z_53231369934",
   "mode": "tournament",
-  "started_utc": "2027-01-01T20:30:52+00:00",
-  "finished_utc": "2027-01-01T20:31:08+00:00",
+  "started_utc": "2027-01-02T01:45:37+00:00",
+  "finished_utc": "2027-01-02T01:47:28+00:00",
   "tier": "full",
   "forecaster_model": "anthropic/claude-fable-5-2",
   "slots": [
@@ -10,18 +10,16 @@
     "control_2",
     "challenger",
     "shadow_candidate_1",
-    "shadow_candidate_2",
-    "shadow_x_resolution_source",
-    "shadow_x_market_anchor"
+    "shadow_candidate_2"
   ],
-  "questions_forecast": 0,
+  "questions_forecast": 1,
   "errors": [],
   "minibench_skipped_for_budget": 0,
   "shadows_affordable": true,
-  "run_cost_usd": 0.0,
-  "run_cost_tracker_usd": 0,
+  "run_cost_usd": 0.6138,
+  "run_cost_tracker_usd": 1.116,
   "cost_unit": "billed estimate (tracker x COST_ESTIMATE_FACTOR)",
-  "cycle_spent_usd": 73.1584,
+  "cycle_spent_usd": 73.7722,
   "cycle_budget_usd": 250.0,
-  "cycle_start": "2026-12-27"
+  "cycle_start": "2026-12-24"
 }
